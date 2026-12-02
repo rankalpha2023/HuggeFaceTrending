@@ -1,0 +1,309 @@
+{
+  "category": "text-to-image",
+  "sort": "trending",
+  "totalItems": 114792,
+  "fetchedItems": 30,
+  "models": [
+    {
+      "author": "nvidia",
+      "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
+      "downloads": 3488,
+      "likes": 407,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-12-01T04:08:57.000Z",
+      "numParameters": 32634904896,
+      "repoType": "model"
+    },
+    {
+      "author": "inclusionAI",
+      "id": "inclusionAI/Ming-Image-0.2-Design",
+      "downloads": 1979,
+      "likes": 265,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-12-01T13:36:14.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "ostris",
+      "id": "ostris/ostris_h3_image_vae",
+      "downloads": 9471,
+      "likes": 72,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-11-25T21:26:55.000Z",
+      "numParameters": 584228408,
+      "repoType": "model"
+    },
+    {
+      "author": "Qwen",
+      "id": "Qwen/Qwen-Image-2.1",
+      "downloads": 288479,
+      "likes": 3678,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-09-30T02:14:09.000Z",
+      "numParameters": 7115124736,
+      "repoType": "model"
+    },
+    {
+      "author": "chatrlabs",
+      "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+      "downloads": 777535,
+      "likes": 881,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-11-30T20:12:29.000Z",
+      "numParameters": 7115124736,
+      "repoType": "model"
+    },
+    {
+      "author": "supermansundies",
+      "id": "supermansundies/Minimax-H3-Image-Pose-Transfer-Lora",
+      "downloads": 6053,
+      "likes": 77,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-11-25T06:39:24.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "MiniMaxAI",
+      "id": "MiniMaxAI/MiniMax-H3-Image",
+      "downloads": 1191825,
+      "likes": 1530,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-11-16T10:00:08.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "sensenova",
+      "id": "sensenova/SenseNova-U1.6-8B-MoT",
+      "downloads": 1363,
+      "likes": 89,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-11-27T20:55:29.000Z",
+      "numParameters": 17532854464,
+      "repoType": "model"
+    },
+    {
+      "author": "black-forest-labs",
+      "id": "black-forest-labs/FLUX.1-dev",
+      "downloads": 368247,
+      "likes": 16079,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-11-19T14:41:01.000Z",
+      "numParameters": 11901408320,
+      "repoType": "model"
+    },
+    {
+      "author": "krea",
+      "id": "krea/Krea-2-Raw",
+      "downloads": 102298,
+      "likes": 1519,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-07-24T15:50:25.000Z",
+      "numParameters": 12820073036,
+      "repoType": "model"
+    },
+    {
+      "author": "0ppxnhximxr",
+      "id": "0ppxnhximxr/SnapRef-Moss-PRE1",
+      "downloads": 280,
+      "likes": 38,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-12-01T20:27:57.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "Retro-Diffusion",
+      "id": "Retro-Diffusion/rd-flow-64",
+      "downloads": 5650,
+      "likes": 61,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-11-25T13:57:38.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "black-forest-labs",
+      "id": "black-forest-labs/FLUX.1-schnell",
+      "downloads": 295642,
+      "likes": 6946,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-11-19T14:49:47.000Z",
+      "numParameters": 11891178560,
+      "repoType": "model"
+    },
+    {
+      "author": "krea",
+      "id": "krea/Krea-2-Turbo",
+      "downloads": 86605,
+      "likes": 2119,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-07-24T15:50:26.000Z",
+      "numParameters": 12820073036,
+      "repoType": "model"
+    },
+    {
+      "author": "Comfy-Org",
+      "id": "Comfy-Org/MiniMax-H3-Image",
+      "downloads": 5720892,
+      "likes": 534,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-11-23T10:46:27.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "abenzerps",
+      "id": "abenzerps/Qwen-Image-2.1-Turbo-Quantized",
+      "downloads": 361017,
+      "likes": 5627,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-11-15T05:39:24.000Z",
+      "numParameters": 7115124736,
+      "repoType": "model"
+    },
+    {
+      "author": "0ppxnhximxr",
+      "id": "0ppxnhximxr/snapref-v2s",
+      "downloads": 8004,
+      "likes": 55,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-12-02T11:58:23.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "Comfy-Org",
+      "id": "Comfy-Org/Qwen-Image-2.1",
+      "downloads": 8815260,
+      "likes": 1336,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-10-29T23:54:55.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "linlinlinlinsdada",
+      "id": "linlinlinlinsdada/Jeveration",
+      "downloads": 899,
+      "likes": 98,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-11-19T06:25:09.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "OpenMOSS-Team",
+      "id": "OpenMOSS-Team/MOSS-Image-SFT",
+      "downloads": 13833,
+      "likes": 982,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-10-21T01:52:00.000Z",
+      "numParameters": 5082308624,
+      "repoType": "model"
+    },
+    {
+      "author": "Tongyi-MAI",
+      "id": "Tongyi-MAI/Z-Image-Turbo",
+      "downloads": 869138,
+      "likes": 5344,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-01-30T16:58:07.000Z",
+      "numParameters": 6154908736,
+      "repoType": "model"
+    },
+    {
+      "author": "Comfy-Org",
+      "id": "Comfy-Org/Krea-2",
+      "downloads": 5021849,
+      "likes": 897,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-11-02T10:31:06.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "Pinkstack",
+      "id": "Pinkstack/LiliPixel-V1-190M",
+      "downloads": 1003,
+      "likes": 70,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-11-26T10:41:57.000Z",
+      "numParameters": 190580500,
+      "repoType": "model"
+    },
+    {
+      "author": "PedroMarinhoDev",
+      "id": "PedroMarinhoDev/Nemotron-Labs-Image-ComfyUI",
+      "downloads": 0,
+      "likes": 16,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-11-25T19:37:21.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "AtomicChat",
+      "id": "AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF",
+      "downloads": 577949,
+      "likes": 880,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-10-28T09:59:52.000Z",
+      "numParameters": 8190735360,
+      "repoType": "model"
+    },
+    {
+      "author": "lodestones",
+      "id": "lodestones/Kromoss",
+      "downloads": 55893,
+      "likes": 439,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-11-17T10:25:16.000Z",
+      "numParameters": 5082308624,
+      "repoType": "model"
+    },
+    {
+      "author": "PrunaAI",
+      "id": "PrunaAI/P-Image-OSS-Comfy",
+      "downloads": 1631330,
+      "likes": 345,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-11-20T13:48:07.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "chatrlabs",
+      "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1",
+      "downloads": 97871,
+      "likes": 160,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-12-01T01:26:41.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "WLuLi",
+      "id": "WLuLi/AlphaAnything",
+      "downloads": 234,
+      "likes": 25,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2026-11-24T12:11:43.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "stabilityai",
+      "id": "stabilityai/stable-diffusion-xl-base-1.0",
+      "downloads": 4686869,
+      "likes": 8416,
+      "pipeline_tag": "text-to-image",
+      "lastModified": "2023-10-30T16:03:47.000Z",
+      "numParameters": 2567463684,
+      "repoType": "model"
+    }
+  ],
+  "fetchedAt": "2026-12-02T15:50:38.362Z"
+}
