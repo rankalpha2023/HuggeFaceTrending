@@ -1,0 +1,309 @@
+{
+  "category": "audio-classification",
+  "sort": "trending",
+  "totalItems": 5691,
+  "fetchedItems": 30,
+  "models": [
+    {
+      "author": "laion",
+      "id": "laion/humaneness-ears-base-medium",
+      "downloads": 0,
+      "likes": 12,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-10-07T15:24:32.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "sarulab-speech",
+      "id": "sarulab-speech/UTMOST",
+      "downloads": 83,
+      "likes": 10,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-03T07:02:47.000Z",
+      "numParameters": 424667380,
+      "repoType": "model"
+    },
+    {
+      "author": "laion",
+      "id": "laion/clap-htsat-fused",
+      "downloads": 8326452,
+      "likes": 108,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-01-12T00:41:49.000Z",
+      "numParameters": 153558316,
+      "repoType": "model"
+    },
+    {
+      "author": "Beagledata",
+      "id": "Beagledata/Turn-Detection-S1",
+      "downloads": 118,
+      "likes": 6,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-11-30T09:16:05.000Z",
+      "numParameters": 31719205488,
+      "repoType": "model"
+    },
+    {
+      "author": "alkove-ai",
+      "id": "alkove-ai/alkove-timbre-1",
+      "downloads": 7562,
+      "likes": 7,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-11-30T08:53:15.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "WhissleAI",
+      "id": "WhissleAI/arc-sound-dashcam",
+      "downloads": 0,
+      "likes": 3,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-03T19:36:19.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "decagon-ai",
+      "id": "decagon-ai/Decibel-30B-A3B-v0",
+      "downloads": 286,
+      "likes": 4,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-11-25T21:17:46.000Z",
+      "numParameters": 31719205488,
+      "repoType": "model"
+    },
+    {
+      "author": "MIT",
+      "id": "MIT/ast-finetuned-audioset-10-10-0.4593",
+      "downloads": 1576518,
+      "likes": 384,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2023-09-06T14:49:15.000Z",
+      "numParameters": 86594063,
+      "repoType": "model"
+    },
+    {
+      "author": "abacusai",
+      "id": "abacusai/Smaug-Audio-Decisions-0.7B",
+      "downloads": 449,
+      "likes": 12,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-11-02T14:07:40.000Z",
+      "numParameters": 744371512,
+      "repoType": "model"
+    },
+    {
+      "author": "pipecat-ai",
+      "id": "pipecat-ai/voice-reader",
+      "downloads": 4424,
+      "likes": 30,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-11-12T02:10:04.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "JYP2024",
+      "id": "JYP2024/wespeaker-mhfa-W2VB-OVSB",
+      "downloads": 0,
+      "likes": 4,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-11-25T12:46:45.000Z",
+      "numParameters": 534500142,
+      "repoType": "model"
+    },
+    {
+      "author": "IRedDragonICY",
+      "id": "IRedDragonICY/causal-sound-event-detection-hentak",
+      "downloads": 55,
+      "likes": 2,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-11-29T07:40:44.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "SpeechFlow",
+      "id": "SpeechFlow/spoken_language_identification",
+      "downloads": 36,
+      "likes": 12,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2023-03-24T09:33:37.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "m-a-p",
+      "id": "m-a-p/MERT-v1-95M",
+      "downloads": 73882,
+      "likes": 65,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2025-05-25T05:03:07.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "Aniemore",
+      "id": "Aniemore/wav2vec2-bert-tiny2-s-emotion-russian-resd",
+      "downloads": 86,
+      "likes": 3,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-08-01T02:26:31.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "audeering",
+      "id": "audeering/wav2vec2-large-robust-6-ft-age-gender",
+      "downloads": 28659,
+      "likes": 7,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2023-11-27T10:08:51.000Z",
+      "numParameters": 90809988,
+      "repoType": "model"
+    },
+    {
+      "author": "mispeech",
+      "id": "mispeech/ced-mini",
+      "downloads": 4050,
+      "likes": 5,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-03-30T12:31:07.000Z",
+      "numParameters": 9696783,
+      "repoType": "model"
+    },
+    {
+      "author": "mispeech",
+      "id": "mispeech/ced-small",
+      "downloads": 1118,
+      "likes": 4,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-03-30T12:32:03.000Z",
+      "numParameters": 21622671,
+      "repoType": "model"
+    },
+    {
+      "author": "mispeech",
+      "id": "mispeech/ced-base",
+      "downloads": 8745,
+      "likes": 21,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-03-30T12:33:12.000Z",
+      "numParameters": 85711887,
+      "repoType": "model"
+    },
+    {
+      "author": "mispeech",
+      "id": "mispeech/ced-tiny",
+      "downloads": 18862,
+      "likes": 6,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-03-30T12:32:45.000Z",
+      "numParameters": 5503311,
+      "repoType": "model"
+    },
+    {
+      "author": "funasr",
+      "id": "funasr/campplus",
+      "downloads": 4245,
+      "likes": 28,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-06-19T09:39:29.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "amiriparian",
+      "id": "amiriparian/ExHuBERT",
+      "downloads": 3773,
+      "likes": 20,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2024-12-15T23:25:42.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "mispeech",
+      "id": "mispeech/dasheng-base",
+      "downloads": 3806,
+      "likes": 13,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-10-25T08:51:11.000Z",
+      "numParameters": 85447936,
+      "repoType": "model"
+    },
+    {
+      "author": "AI-Music-Detection",
+      "id": "AI-Music-Detection/ai_music_detection_large_60s",
+      "downloads": 3892,
+      "likes": 9,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2024-12-14T22:55:53.000Z",
+      "numParameters": 90779906,
+      "repoType": "model"
+    },
+    {
+      "author": "OpenMuQ",
+      "id": "OpenMuQ/MuQ-large-msd-iter",
+      "downloads": 188110,
+      "likes": 28,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2025-08-15T10:45:28.000Z",
+      "numParameters": 333440416,
+      "repoType": "model"
+    },
+    {
+      "author": "OpenMuQ",
+      "id": "OpenMuQ/MuQ-MuLan-large",
+      "downloads": 113708,
+      "likes": 31,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2025-08-21T19:00:44.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "facebook",
+      "id": "facebook/audiobox-aesthetics",
+      "downloads": 408557,
+      "likes": 55,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2025-03-04T21:32:30.000Z",
+      "numParameters": 103859112,
+      "repoType": "model"
+    },
+    {
+      "author": "StanislavKo28",
+      "id": "StanislavKo28/music_moods_classification",
+      "downloads": 626,
+      "likes": 8,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-04-27T14:48:13.000Z",
+      "numParameters": 94572174,
+      "repoType": "model"
+    },
+    {
+      "author": "laion",
+      "id": "laion/Majestrino-1.00-voice-experts",
+      "downloads": 0,
+      "likes": 2,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-04-14T11:41:47.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "KaniTTS-research-team",
+      "id": "KaniTTS-research-team/audio_filter",
+      "downloads": 0,
+      "likes": 1,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-05-19T17:38:48.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    }
+  ],
+  "fetchedAt": "2026-12-03T20:20:06.116Z"
+}
