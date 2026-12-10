@@ -1,0 +1,309 @@
+{
+  "category": "video-classification",
+  "sort": "trending",
+  "totalItems": 2324,
+  "fetchedItems": 30,
+  "models": [
+    {
+      "author": "facebook",
+      "id": "facebook/vjepa2-vitl-fpc64-256",
+      "downloads": 359813,
+      "likes": 221,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2025-08-11T13:46:52.000Z",
+      "numParameters": 325971328,
+      "repoType": "model"
+    },
+    {
+      "author": "CAIR-HKISI",
+      "id": "CAIR-HKISI/SurgMotion",
+      "downloads": 22,
+      "likes": 26,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2026-07-20T09:23:49.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "galilai-group",
+      "id": "galilai-group/LeVJEPA-1.5-Large",
+      "downloads": 332,
+      "likes": 22,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2026-11-05T18:21:06.000Z",
+      "numParameters": 303099904,
+      "repoType": "model"
+    },
+    {
+      "author": "google",
+      "id": "google/videoprism-base-f16r288",
+      "downloads": 3105,
+      "likes": 112,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2025-07-29T20:33:19.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "StreamFormer",
+      "id": "StreamFormer/streamformer-timesformer",
+      "downloads": 279,
+      "likes": 6,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2025-08-10T09:59:29.000Z",
+      "numParameters": 130123008,
+      "repoType": "model"
+    },
+    {
+      "author": "Neuroethology",
+      "id": "Neuroethology/HiDRA",
+      "downloads": 76,
+      "likes": 1,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2026-10-11T04:29:54.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "qualcomm",
+      "id": "qualcomm/V-JEPA-2",
+      "downloads": 0,
+      "likes": 1,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2026-12-02T00:33:12.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "vector-institute",
+      "id": "vector-institute/mars",
+      "downloads": 82,
+      "likes": 1,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2026-11-17T23:29:45.000Z",
+      "numParameters": 67540874,
+      "repoType": "model"
+    },
+    {
+      "author": "Jack97",
+      "id": "Jack97/CaDet",
+      "downloads": 0,
+      "likes": 2,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2026-11-17T13:46:00.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "Sense-X",
+      "id": "Sense-X/uniformer_video",
+      "downloads": 0,
+      "likes": 9,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2022-02-09T03:49:34.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "keras-io",
+      "id": "keras-io/video-classification-cnn-rnn",
+      "downloads": 56,
+      "likes": 19,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2024-07-09T13:36:05.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "MCG-NJU",
+      "id": "MCG-NJU/videomae-base-short",
+      "downloads": 252,
+      "likes": 5,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2024-03-29T08:02:07.000Z",
+      "numParameters": 94210944,
+      "repoType": "model"
+    },
+    {
+      "author": "MCG-NJU",
+      "id": "MCG-NJU/videomae-base-finetuned-kinetics",
+      "downloads": 106491,
+      "likes": 52,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2024-03-29T08:01:51.000Z",
+      "numParameters": 86534800,
+      "repoType": "model"
+    },
+    {
+      "author": "MCG-NJU",
+      "id": "MCG-NJU/videomae-base-short-finetuned-kinetics",
+      "downloads": 82,
+      "likes": 3,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2023-04-22T11:33:28.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "MCG-NJU",
+      "id": "MCG-NJU/videomae-large",
+      "downloads": 4067,
+      "likes": 37,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2024-04-01T07:22:51.000Z",
+      "numParameters": 342996992,
+      "repoType": "model"
+    },
+    {
+      "author": "MCG-NJU",
+      "id": "MCG-NJU/videomae-large-finetuned-kinetics",
+      "downloads": 4258,
+      "likes": 14,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2024-03-29T07:39:53.000Z",
+      "numParameters": 304270736,
+      "repoType": "model"
+    },
+    {
+      "author": "MCG-NJU",
+      "id": "MCG-NJU/videomae-base-short-ssv2",
+      "downloads": 53,
+      "likes": 2,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2023-04-22T11:40:46.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "MCG-NJU",
+      "id": "MCG-NJU/videomae-base-short-finetuned-ssv2",
+      "downloads": 42,
+      "likes": 1,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2022-08-03T10:23:28.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "MCG-NJU",
+      "id": "MCG-NJU/videomae-base-ssv2",
+      "downloads": 156,
+      "likes": 2,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2025-02-16T03:09:03.000Z",
+      "numParameters": 94210944,
+      "repoType": "model"
+    },
+    {
+      "author": "MCG-NJU",
+      "id": "MCG-NJU/videomae-base-finetuned-ssv2",
+      "downloads": 1707,
+      "likes": 6,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2023-04-22T11:41:47.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "MCG-NJU",
+      "id": "MCG-NJU/videomae-base",
+      "downloads": 25497,
+      "likes": 59,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2024-03-29T08:02:16.000Z",
+      "numParameters": 94210944,
+      "repoType": "model"
+    },
+    {
+      "author": "microsoft",
+      "id": "microsoft/xclip-base-patch32",
+      "downloads": 61669,
+      "likes": 119,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2024-02-04T01:26:30.000Z",
+      "numParameters": 196585855,
+      "repoType": "model"
+    },
+    {
+      "author": "microsoft",
+      "id": "microsoft/xclip-base-patch32-16-frames",
+      "downloads": 19712,
+      "likes": 6,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2024-10-28T06:59:45.000Z",
+      "numParameters": 196589951,
+      "repoType": "model"
+    },
+    {
+      "author": "microsoft",
+      "id": "microsoft/xclip-base-patch16",
+      "downloads": 14530,
+      "likes": 7,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2024-10-28T06:59:56.000Z",
+      "numParameters": 194929426,
+      "repoType": "model"
+    },
+    {
+      "author": "microsoft",
+      "id": "microsoft/xclip-base-patch16-16-frames",
+      "downloads": 569,
+      "likes": 1,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2022-09-08T11:07:19.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "microsoft",
+      "id": "microsoft/xclip-large-patch14",
+      "downloads": 44252,
+      "likes": 16,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2024-10-28T06:59:35.000Z",
+      "numParameters": 575673934,
+      "repoType": "model"
+    },
+    {
+      "author": "microsoft",
+      "id": "microsoft/xclip-large-patch14-16-frames",
+      "downloads": 178,
+      "likes": 6,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2022-09-08T11:09:07.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "microsoft",
+      "id": "microsoft/xclip-base-patch16-hmdb-2-shot",
+      "downloads": 107,
+      "likes": 0,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2022-09-08T11:46:18.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "microsoft",
+      "id": "microsoft/xclip-base-patch16-hmdb-4-shot",
+      "downloads": 109,
+      "likes": 1,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2022-09-08T11:47:00.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "microsoft",
+      "id": "microsoft/xclip-base-patch16-hmdb-8-shot",
+      "downloads": 129,
+      "likes": 1,
+      "pipeline_tag": "video-classification",
+      "lastModified": "2022-09-08T11:47:18.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    }
+  ],
+  "fetchedAt": "2026-12-10T08:38:43.722Z"
+}
