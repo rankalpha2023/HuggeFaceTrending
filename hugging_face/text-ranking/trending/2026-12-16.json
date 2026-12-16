@@ -1,0 +1,309 @@
+{
+  "category": "text-ranking",
+  "sort": "trending",
+  "totalItems": 1706,
+  "fetchedItems": 30,
+  "models": [
+    {
+      "author": "zeroentropy",
+      "id": "zeroentropy/zerank-2-reranker",
+      "downloads": 5231,
+      "likes": 157,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-07-24T02:03:15.000Z",
+      "numParameters": 4022468096,
+      "repoType": "model"
+    },
+    {
+      "author": "Contrastive-LM",
+      "id": "Contrastive-LM/CLM-v0.1-8B",
+      "downloads": 681,
+      "likes": 754,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-09-24T21:37:19.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "Qwen",
+      "id": "Qwen/Qwen3-Reranker-0.6B",
+      "downloads": 1101246,
+      "likes": 443,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-04-16T08:55:59.000Z",
+      "numParameters": 595776512,
+      "repoType": "model"
+    },
+    {
+      "author": "hindsight-ai",
+      "id": "hindsight-ai/hs-rerank-1",
+      "downloads": 2432220,
+      "likes": 19,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-11-25T17:48:26.000Z",
+      "numParameters": 113794177,
+      "repoType": "model"
+    },
+    {
+      "author": "cross-encoder",
+      "id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+      "downloads": 49135255,
+      "likes": 334,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-08-09T15:22:24.000Z",
+      "numParameters": 22714113,
+      "repoType": "model"
+    },
+    {
+      "author": "jinaai",
+      "id": "jinaai/jina-reranker-v3.5",
+      "downloads": 43147,
+      "likes": 62,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-07-30T11:35:06.000Z",
+      "numParameters": 596836352,
+      "repoType": "model"
+    },
+    {
+      "author": "nvidia",
+      "id": "nvidia/Nemotron-3.5-Rerank-1B-BF16",
+      "downloads": 32129,
+      "likes": 24,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-12-09T09:43:00.000Z",
+      "numParameters": 1554712576,
+      "repoType": "model"
+    },
+    {
+      "author": "Qwen",
+      "id": "Qwen/Qwen3-Reranker-4B",
+      "downloads": 2140077,
+      "likes": 190,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-04-16T08:56:07.000Z",
+      "numParameters": 4021784576,
+      "repoType": "model"
+    },
+    {
+      "author": "tencent",
+      "id": "tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B",
+      "downloads": 1495,
+      "likes": 8,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-12-15T04:38:47.000Z",
+      "numParameters": 410155520,
+      "repoType": "model"
+    },
+    {
+      "author": "gwenlake",
+      "id": "gwenlake/alambic-l",
+      "downloads": 8,
+      "likes": 2,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-12-14T09:33:54.000Z",
+      "numParameters": 310031361,
+      "repoType": "model"
+    },
+    {
+      "author": "cross-encoder",
+      "id": "cross-encoder/ms-marco-MiniLM-L12-v2",
+      "downloads": 1095430,
+      "likes": 114,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2025-08-29T14:37:04.000Z",
+      "numParameters": 33360897,
+      "repoType": "model"
+    },
+    {
+      "author": "cross-encoder",
+      "id": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+      "downloads": 1882643,
+      "likes": 86,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2025-04-15T08:03:02.000Z",
+      "numParameters": 117641603,
+      "repoType": "model"
+    },
+    {
+      "author": "jinaai",
+      "id": "jinaai/jina-reranker-v2-base-multilingual",
+      "downloads": 724418,
+      "likes": 360,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2025-10-21T05:59:46.000Z",
+      "numParameters": 278437633,
+      "repoType": "model"
+    },
+    {
+      "author": "Qwen",
+      "id": "Qwen/Qwen3-Reranker-8B",
+      "downloads": 57476,
+      "likes": 294,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-04-16T08:56:16.000Z",
+      "numParameters": 8188548096,
+      "repoType": "model"
+    },
+    {
+      "author": "sdadas",
+      "id": "sdadas/polish-reranker-roberta-v3",
+      "downloads": 17913,
+      "likes": 14,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-09-22T15:11:55.000Z",
+      "numParameters": 442891265,
+      "repoType": "model"
+    },
+    {
+      "author": "ibm-granite",
+      "id": "ibm-granite/granite-embedding-reranker-english-r2",
+      "downloads": 9888,
+      "likes": 30,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2025-11-06T15:57:11.000Z",
+      "numParameters": 149605633,
+      "repoType": "model"
+    },
+    {
+      "author": "nvidia",
+      "id": "nvidia/llama-nemotron-rerank-1b-v2",
+      "downloads": 16028,
+      "likes": 69,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-08-26T18:10:29.000Z",
+      "numParameters": 1235816448,
+      "repoType": "model"
+    },
+    {
+      "author": "nvidia",
+      "id": "nvidia/llama-nemotron-rerank-vl-1b-v2",
+      "downloads": 3978,
+      "likes": 69,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-10-01T20:22:10.000Z",
+      "numParameters": 1678256576,
+      "repoType": "model"
+    },
+    {
+      "author": "KaLM-Embedding",
+      "id": "KaLM-Embedding/KaLM-Reranker-V1-Large",
+      "downloads": 160,
+      "likes": 10,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-12-09T02:12:34.000Z",
+      "numParameters": 7508928880,
+      "repoType": "model"
+    },
+    {
+      "author": "smarttasks",
+      "id": "smarttasks/bge-reranker-v2-m3-GGUF",
+      "downloads": 2819,
+      "likes": 3,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-07-15T04:31:31.000Z",
+      "numParameters": 567753729,
+      "repoType": "model"
+    },
+    {
+      "author": "KaLM-Embedding",
+      "id": "KaLM-Embedding/KaLM-Reranker-V1-Nano-R2",
+      "downloads": 664,
+      "likes": 5,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-12-09T02:14:01.000Z",
+      "numParameters": 786029296,
+      "repoType": "model"
+    },
+    {
+      "author": "KaLM-Embedding",
+      "id": "KaLM-Embedding/KaLM-Reranker-V1-Small-R2",
+      "downloads": 579,
+      "likes": 5,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-12-09T02:14:37.000Z",
+      "numParameters": 2115977456,
+      "repoType": "model"
+    },
+    {
+      "author": "KaLM-Embedding",
+      "id": "KaLM-Embedding/KaLM-Reranker-V1-Large-R2",
+      "downloads": 560,
+      "likes": 6,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-12-09T02:14:56.000Z",
+      "numParameters": 7508928880,
+      "repoType": "model"
+    },
+    {
+      "author": "nvidia",
+      "id": "nvidia/Nemotron-Labs-Agent-Context-Aware-Rerank-4B",
+      "downloads": 142,
+      "likes": 1,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-12-09T18:37:54.000Z",
+      "numParameters": 4021784576,
+      "repoType": "model"
+    },
+    {
+      "author": "Horizon-Labs",
+      "id": "Horizon-Labs/multilingual-reranker-base",
+      "downloads": 1443,
+      "likes": 3,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-11-30T21:57:58.000Z",
+      "numParameters": 307531009,
+      "repoType": "model"
+    },
+    {
+      "author": "t-firefly",
+      "id": "t-firefly/qwen3-vl-reranker-2b-rknn3-rk1820",
+      "downloads": 117,
+      "likes": 1,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-10-20T06:18:36.000Z",
+      "numParameters": 0,
+      "repoType": "model"
+    },
+    {
+      "author": "nvidia",
+      "id": "nvidia/Nemotron-3.5-Rerank-8B-NVFP4",
+      "downloads": 2712,
+      "likes": 8,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-12-09T09:47:42.000Z",
+      "numParameters": 8381159424,
+      "repoType": "model"
+    },
+    {
+      "author": "Yuanbao-Search",
+      "id": "Yuanbao-Search/Yuanbao-Reranker-0.6B",
+      "downloads": 1353,
+      "likes": 4,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-12-02T13:15:39.000Z",
+      "numParameters": 595776512,
+      "repoType": "model"
+    },
+    {
+      "author": "Yuanbao-Search",
+      "id": "Yuanbao-Search/Yuanbao-Reranker-4B",
+      "downloads": 975,
+      "likes": 2,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-12-02T13:15:29.000Z",
+      "numParameters": 4021784576,
+      "repoType": "model"
+    },
+    {
+      "author": "Yuanbao-Search",
+      "id": "Yuanbao-Search/Yuanbao-Reranker-8B",
+      "downloads": 515,
+      "likes": 2,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-12-02T13:14:57.000Z",
+      "numParameters": 8188548096,
+      "repoType": "model"
+    }
+  ],
+  "fetchedAt": "2026-12-16T09:01:10.107Z"
+}
