@@ -1,13 +1,13 @@
 {
   "category": "image-classification",
   "sort": "trending",
-  "totalItems": 31941,
+  "totalItems": 31863,
   "fetchedItems": 30,
   "models": [
     {
       "author": "pixai-labs",
       "id": "pixai-labs/pixai-tagger-v1.0",
-      "downloads": 10034,
+      "downloads": 9900,
       "likes": 223,
       "pipeline_tag": "image-classification",
       "lastModified": "2026-09-22T05:35:47.000Z",
@@ -25,16 +25,6 @@
       "repoType": "model"
     },
     {
-      "author": "buildborderless",
-      "id": "buildborderless/CommunityForensics-DeepfakeDet-ViT",
-      "downloads": 29353,
-      "likes": 22,
-      "pipeline_tag": "image-classification",
-      "lastModified": "2026-08-12T20:14:59.000Z",
-      "numParameters": 21811969,
-      "repoType": "model"
-    },
-    {
       "author": "rsinema",
       "id": "rsinema/aesthetic-scorer",
       "downloads": 0,
@@ -47,7 +37,7 @@
     {
       "author": "animetimm",
       "id": "animetimm/convnextv2_huge.dbv4-full",
-      "downloads": 644,
+      "downloads": 648,
       "likes": 51,
       "pipeline_tag": "image-classification",
       "lastModified": "2025-10-22T14:54:23.000Z",
@@ -57,7 +47,7 @@
     {
       "author": "timm",
       "id": "timm/tinynext_m.in1k",
-      "downloads": 354,
+      "downloads": 362,
       "likes": 2,
       "pipeline_tag": "image-classification",
       "lastModified": "2026-12-01T15:49:18.000Z",
@@ -67,7 +57,7 @@
     {
       "author": "anan19990108",
       "id": "anan19990108/regnetx-004-pycls-int8-onnx-tflite-qnn",
-      "downloads": 92,
+      "downloads": 105,
       "likes": 2,
       "pipeline_tag": "image-classification",
       "lastModified": "2026-12-15T02:30:49.000Z",
@@ -87,7 +77,7 @@
     {
       "author": "luisagreda-aidev",
       "id": "luisagreda-aidev/zenith-3d",
-      "downloads": 51,
+      "downloads": 59,
       "likes": 2,
       "pipeline_tag": "image-classification",
       "lastModified": "2026-12-14T04:19:49.000Z",
@@ -97,7 +87,7 @@
     {
       "author": "google",
       "id": "google/vit-base-patch16-224",
-      "downloads": 6212869,
+      "downloads": 5683564,
       "likes": 1043,
       "pipeline_tag": "image-classification",
       "lastModified": "2023-09-05T15:27:12.000Z",
@@ -107,7 +97,7 @@
     {
       "author": "google",
       "id": "google/vit-base-patch16-384",
-      "downloads": 120134,
+      "downloads": 120573,
       "likes": 51,
       "pipeline_tag": "image-classification",
       "lastModified": "2023-09-11T20:46:00.000Z",
@@ -117,11 +107,21 @@
     {
       "author": "microsoft",
       "id": "microsoft/resnet-18",
-      "downloads": 58292,
+      "downloads": 53361,
       "likes": 88,
       "pipeline_tag": "image-classification",
       "lastModified": "2024-04-08T11:06:50.000Z",
       "numParameters": 11699112,
+      "repoType": "model"
+    },
+    {
+      "author": "microsoft",
+      "id": "microsoft/resnet-50",
+      "downloads": 88519,
+      "likes": 524,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2024-02-13T21:24:05.000Z",
+      "numParameters": 25610152,
       "repoType": "model"
     },
     {
@@ -157,7 +157,7 @@
     {
       "author": "fancyfeast",
       "id": "fancyfeast/joytag",
-      "downloads": 1502,
+      "downloads": 1503,
       "likes": 128,
       "pipeline_tag": "image-classification",
       "lastModified": "2024-03-09T04:09:40.000Z",
@@ -167,7 +167,7 @@
     {
       "author": "timm",
       "id": "timm/mobilenetv4_conv_small.e1200_r224_in1k",
-      "downloads": 4262,
+      "downloads": 4316,
       "likes": 3,
       "pipeline_tag": "image-classification",
       "lastModified": "2025-01-21T21:57:15.000Z",
@@ -177,7 +177,7 @@
     {
       "author": "timm",
       "id": "timm/mobilenetv4_conv_small.e2400_r224_in1k",
-      "downloads": 421757,
+      "downloads": 425219,
       "likes": 14,
       "pipeline_tag": "image-classification",
       "lastModified": "2025-01-21T21:57:19.000Z",
@@ -185,9 +185,19 @@
       "repoType": "model"
     },
     {
+      "author": "nvidia",
+      "id": "nvidia/MambaVision-T-1K",
+      "downloads": 5537,
+      "likes": 43,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2025-03-27T18:37:59.000Z",
+      "numParameters": 31797992,
+      "repoType": "model"
+    },
+    {
       "author": "haywoodsloan",
       "id": "haywoodsloan/ai-image-detector-deploy",
-      "downloads": 5961,
+      "downloads": 6109,
       "likes": 28,
       "pipeline_tag": "image-classification",
       "lastModified": "2026-08-24T18:02:27.000Z",
@@ -197,7 +207,7 @@
     {
       "author": "ianpan",
       "id": "ianpan/bone-age",
-      "downloads": 600,
+      "downloads": 594,
       "likes": 3,
       "pipeline_tag": "image-classification",
       "lastModified": "2026-11-08T22:45:11.000Z",
@@ -205,9 +215,19 @@
       "repoType": "model"
     },
     {
+      "author": "buildborderless",
+      "id": "buildborderless/CommunityForensics-DeepfakeDet-ViT",
+      "downloads": 34030,
+      "likes": 22,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2026-08-12T20:14:59.000Z",
+      "numParameters": 21811969,
+      "repoType": "model"
+    },
+    {
       "author": "histai",
       "id": "histai/SPIDER-colorectal-model",
-      "downloads": 102,
+      "downloads": 104,
       "likes": 10,
       "pipeline_tag": "image-classification",
       "lastModified": "2025-03-07T09:03:55.000Z",
@@ -215,19 +235,9 @@
       "repoType": "model"
     },
     {
-      "author": "pixai-labs",
-      "id": "pixai-labs/pixai-tagger-v0.9",
-      "downloads": 0,
-      "likes": 218,
-      "pipeline_tag": "image-classification",
-      "lastModified": "2026-07-07T05:47:46.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "Camais03",
       "id": "Camais03/camie-tagger-v2",
-      "downloads": 501,
+      "downloads": 508,
       "likes": 88,
       "pipeline_tag": "image-classification",
       "lastModified": "2026-01-01T16:37:32.000Z",
@@ -245,9 +255,19 @@
       "repoType": "model"
     },
     {
+      "author": "cella110n",
+      "id": "cella110n/cl_tagger_v2",
+      "downloads": 0,
+      "likes": 43,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2026-06-21T07:08:46.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "WhirlwindAI",
       "id": "WhirlwindAI/GVM",
-      "downloads": 12,
+      "downloads": 14,
       "likes": 3,
       "pipeline_tag": "image-classification",
       "lastModified": "2026-06-26T17:33:29.000Z",
@@ -280,30 +300,10 @@
       "downloads": 0,
       "likes": 1,
       "pipeline_tag": "image-classification",
-      "lastModified": "2026-11-28T10:54:37.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "NurzatS",
-      "id": "NurzatS/Product_Image_Classification",
-      "downloads": 26,
-      "likes": 1,
-      "pipeline_tag": "image-classification",
-      "lastModified": "2026-08-20T06:58:14.000Z",
-      "numParameters": 85802501,
-      "repoType": "model"
-    },
-    {
-      "author": "Redstonexs",
-      "id": "Redstonexs/kagami-24k",
-      "downloads": 0,
-      "likes": 12,
-      "pipeline_tag": "image-classification",
-      "lastModified": "2026-08-27T07:21:12.000Z",
+      "lastModified": "2026-12-17T19:29:15.000Z",
       "numParameters": null,
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-17T01:11:10.104Z"
+  "fetchedAt": "2026-12-17T23:13:22.668Z"
 }

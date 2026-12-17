@@ -1,24 +1,14 @@
 {
   "category": "object-detection",
   "sort": "trending",
-  "totalItems": 8350,
+  "totalItems": 8362,
   "fetchedItems": 30,
   "models": [
     {
       "author": "Ultralytics",
-      "id": "Ultralytics/YOLOv8",
-      "downloads": 97612,
-      "likes": 409,
-      "pipeline_tag": "object-detection",
-      "lastModified": "2026-06-26T10:23:01.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "Ultralytics",
       "id": "Ultralytics/YOLO26",
-      "downloads": 32187,
-      "likes": 290,
+      "downloads": 32491,
+      "likes": 291,
       "pipeline_tag": "object-detection",
       "lastModified": "2026-09-06T10:42:49.000Z",
       "numParameters": null,
@@ -35,13 +25,13 @@
       "repoType": "model"
     },
     {
-      "author": "facebook",
-      "id": "facebook/detr-resnet-50",
-      "downloads": 180469,
-      "likes": 987,
+      "author": "Ultralytics",
+      "id": "Ultralytics/YOLOv8",
+      "downloads": 105792,
+      "likes": 409,
       "pipeline_tag": "object-detection",
-      "lastModified": "2024-04-10T13:56:31.000Z",
-      "numParameters": 41631008,
+      "lastModified": "2026-06-26T10:23:01.000Z",
+      "numParameters": null,
       "repoType": "model"
     },
     {
@@ -65,9 +55,19 @@
       "repoType": "model"
     },
     {
+      "author": "OralGPT",
+      "id": "OralGPT/OralDetect-Family",
+      "downloads": 0,
+      "likes": 16,
+      "pipeline_tag": "object-detection",
+      "lastModified": "2026-11-24T04:50:19.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "PaddlePaddle",
       "id": "PaddlePaddle/PP-DocLayoutV4",
-      "downloads": 5252,
+      "downloads": 5616,
       "likes": 25,
       "pipeline_tag": "object-detection",
       "lastModified": "2026-12-03T05:09:01.000Z",
@@ -77,7 +77,7 @@
     {
       "author": "Younicorn",
       "id": "Younicorn/yolo-world-l-ONNX",
-      "downloads": 102,
+      "downloads": 108,
       "likes": 2,
       "pipeline_tag": "object-detection",
       "lastModified": "2026-12-15T22:29:46.000Z",
@@ -87,7 +87,7 @@
     {
       "author": "krau",
       "id": "krau/anime-body-part-yolo26m",
-      "downloads": 121,
+      "downloads": 276,
       "likes": 2,
       "pipeline_tag": "object-detection",
       "lastModified": "2026-12-15T14:14:53.000Z",
@@ -95,9 +95,19 @@
       "repoType": "model"
     },
     {
+      "author": "facebook",
+      "id": "facebook/detr-resnet-50",
+      "downloads": 174730,
+      "likes": 987,
+      "pipeline_tag": "object-detection",
+      "lastModified": "2024-04-10T13:56:31.000Z",
+      "numParameters": 41631008,
+      "repoType": "model"
+    },
+    {
       "author": "microsoft",
       "id": "microsoft/table-transformer-structure-recognition",
-      "downloads": 1151043,
+      "downloads": 1159181,
       "likes": 236,
       "pipeline_tag": "object-detection",
       "lastModified": "2023-09-06T14:50:49.000Z",
@@ -145,13 +155,13 @@
       "repoType": "model"
     },
     {
-      "author": "NotShrirang",
-      "id": "NotShrirang/detr-for-engineering-drawing-object-detection",
-      "downloads": 36,
-      "likes": 1,
+      "author": "FathomNet",
+      "id": "FathomNet/trash-detector",
+      "downloads": 207,
+      "likes": 3,
       "pipeline_tag": "object-detection",
-      "lastModified": "2024-08-01T10:47:58.000Z",
-      "numParameters": 41608906,
+      "lastModified": "2026-07-06T17:40:47.000Z",
+      "numParameters": null,
       "repoType": "model"
     },
     {
@@ -177,7 +187,7 @@
     {
       "author": "Ultralytics",
       "id": "Ultralytics/YOLO11",
-      "downloads": 44969,
+      "downloads": 45986,
       "likes": 213,
       "pipeline_tag": "object-detection",
       "lastModified": "2026-06-26T10:23:00.000Z",
@@ -187,7 +197,7 @@
     {
       "author": "Garon16",
       "id": "Garon16/rtdetr_r50vd_russia_plate_detector",
-      "downloads": 41,
+      "downloads": 42,
       "likes": 1,
       "pipeline_tag": "object-detection",
       "lastModified": "2024-10-24T07:59:10.000Z",
@@ -197,7 +207,7 @@
     {
       "author": "Garon16",
       "id": "Garon16/rtdetr_r50vd_russia_plate_detector_lightning",
-      "downloads": 36,
+      "downloads": 40,
       "likes": 1,
       "pipeline_tag": "object-detection",
       "lastModified": "2024-10-26T19:34:20.000Z",
@@ -207,7 +217,7 @@
     {
       "author": "ustc-community",
       "id": "ustc-community/dfine-xlarge-obj2coco",
-      "downloads": 8358,
+      "downloads": 8256,
       "likes": 7,
       "pipeline_tag": "object-detection",
       "lastModified": "2025-05-05T11:38:46.000Z",
@@ -227,7 +237,7 @@
     {
       "author": "riddhimanrana",
       "id": "riddhimanrana/yolo11n-coreml",
-      "downloads": 24,
+      "downloads": 26,
       "likes": 1,
       "pipeline_tag": "object-detection",
       "lastModified": "2025-07-25T05:30:07.000Z",
@@ -237,7 +247,7 @@
     {
       "author": "corzent",
       "id": "corzent/yolo11x_watermark_detection",
-      "downloads": 2322,
+      "downloads": 2360,
       "likes": 19,
       "pipeline_tag": "object-detection",
       "lastModified": "2025-08-17T11:27:33.000Z",
@@ -267,7 +277,7 @@
     {
       "author": "corzent",
       "id": "corzent/yolov12x-dino3-watermark-detection",
-      "downloads": 337,
+      "downloads": 371,
       "likes": 6,
       "pipeline_tag": "object-detection",
       "lastModified": "2026-04-09T17:15:55.000Z",
@@ -277,7 +287,7 @@
     {
       "author": "melihuzunoglu",
       "id": "melihuzunoglu/ppe-detection",
-      "downloads": 460,
+      "downloads": 438,
       "likes": 9,
       "pipeline_tag": "object-detection",
       "lastModified": "2026-01-15T12:54:16.000Z",
@@ -287,23 +297,13 @@
     {
       "author": "mobilint",
       "id": "mobilint/YOLOv10s",
-      "downloads": 67,
+      "downloads": 68,
       "likes": 1,
       "pipeline_tag": "object-detection",
       "lastModified": "2026-12-15T12:45:20.000Z",
       "numParameters": null,
       "repoType": "model"
-    },
-    {
-      "author": "mobadam",
-      "id": "mobadam/football-player-detection",
-      "downloads": 267,
-      "likes": 1,
-      "pipeline_tag": "object-detection",
-      "lastModified": "2026-07-04T10:51:31.000Z",
-      "numParameters": null,
-      "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-17T01:11:29.017Z"
+  "fetchedAt": "2026-12-17T23:13:42.112Z"
 }

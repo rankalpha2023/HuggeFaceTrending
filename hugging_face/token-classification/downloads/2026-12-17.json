@@ -1,14 +1,14 @@
 {
   "category": "token-classification",
   "sort": "downloads",
-  "totalItems": 32257,
+  "totalItems": 32274,
   "fetchedItems": 30,
   "models": [
     {
       "author": "w11wo",
       "id": "w11wo/indonesian-roberta-base-posp-tagger",
-      "downloads": 3505552,
-      "likes": 15,
+      "downloads": 3509421,
+      "likes": 16,
       "pipeline_tag": "token-classification",
       "lastModified": "2024-02-19T11:03:26.000Z",
       "numParameters": 124075034,
@@ -17,7 +17,7 @@
     {
       "author": "StanfordAIMI",
       "id": "StanfordAIMI/stanford-deidentifier-base",
-      "downloads": 1459369,
+      "downloads": 1462821,
       "likes": 85,
       "pipeline_tag": "token-classification",
       "lastModified": "2024-10-09T17:55:36.000Z",
@@ -27,7 +27,7 @@
     {
       "author": "dslim",
       "id": "dslim/bert-base-NER",
-      "downloads": 1062064,
+      "downloads": 1062959,
       "likes": 744,
       "pipeline_tag": "token-classification",
       "lastModified": "2024-10-08T07:51:39.000Z",
@@ -35,19 +35,9 @@
       "repoType": "model"
     },
     {
-      "author": "oliverguhr",
-      "id": "oliverguhr/fullstop-punctuation-multilang-large",
-      "downloads": 646943,
-      "likes": 182,
-      "pipeline_tag": "token-classification",
-      "lastModified": "2023-11-16T09:35:35.000Z",
-      "numParameters": 558847496,
-      "repoType": "model"
-    },
-    {
       "author": "dbmdz",
       "id": "dbmdz/bert-large-cased-finetuned-conll03-english",
-      "downloads": 644537,
+      "downloads": 652092,
       "likes": 98,
       "pipeline_tag": "token-classification",
       "lastModified": "2023-09-06T22:17:56.000Z",
@@ -55,29 +45,19 @@
       "repoType": "model"
     },
     {
-      "author": "microsoft",
-      "id": "microsoft/llmlingua-2-bert-base-multilingual-cased-meetingbank",
-      "downloads": 638682,
-      "likes": 58,
+      "author": "oliverguhr",
+      "id": "oliverguhr/fullstop-punctuation-multilang-large",
+      "downloads": 646138,
+      "likes": 182,
       "pipeline_tag": "token-classification",
-      "lastModified": "2025-01-08T02:12:02.000Z",
-      "numParameters": 177341186,
-      "repoType": "model"
-    },
-    {
-      "author": "kredor",
-      "id": "kredor/punctuate-all",
-      "downloads": 628419,
-      "likes": 31,
-      "pipeline_tag": "token-classification",
-      "lastModified": "2024-04-26T05:37:58.000Z",
-      "numParameters": null,
+      "lastModified": "2023-11-16T09:35:35.000Z",
+      "numParameters": 558847496,
       "repoType": "model"
     },
     {
       "author": "segment-any-text",
       "id": "segment-any-text/sat-3l-sm",
-      "downloads": 621133,
+      "downloads": 629010,
       "likes": 16,
       "pipeline_tag": "token-classification",
       "lastModified": "2024-09-24T11:54:56.000Z",
@@ -85,9 +65,29 @@
       "repoType": "model"
     },
     {
+      "author": "kredor",
+      "id": "kredor/punctuate-all",
+      "downloads": 628328,
+      "likes": 31,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2024-04-26T05:37:58.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "microsoft",
+      "id": "microsoft/llmlingua-2-bert-base-multilingual-cased-meetingbank",
+      "downloads": 623069,
+      "likes": 58,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2025-01-08T02:12:02.000Z",
+      "numParameters": 177341186,
+      "repoType": "model"
+    },
+    {
       "author": "obi",
       "id": "obi/deid_roberta_i2b2",
-      "downloads": 372338,
+      "downloads": 371889,
       "likes": 40,
       "pipeline_tag": "token-classification",
       "lastModified": "2025-02-23T03:36:26.000Z",
@@ -97,7 +97,7 @@
     {
       "author": "microsoft",
       "id": "microsoft/llmlingua-2-xlm-roberta-large-meetingbank",
-      "downloads": 361854,
+      "downloads": 368217,
       "likes": 30,
       "pipeline_tag": "token-classification",
       "lastModified": "2025-01-08T02:12:15.000Z",
@@ -107,7 +107,7 @@
     {
       "author": "OpenMed",
       "id": "OpenMed/OpenMed-NER-DiseaseDetect-SuperClinical-434M",
-      "downloads": 344415,
+      "downloads": 341101,
       "likes": 15,
       "pipeline_tag": "token-classification",
       "lastModified": "2025-08-05T09:34:31.000Z",
@@ -117,7 +117,7 @@
     {
       "author": "OpenMed",
       "id": "OpenMed/OpenMed-NER-ChemicalDetect-PubMed-335M",
-      "downloads": 309407,
+      "downloads": 305731,
       "likes": 2,
       "pipeline_tag": "token-classification",
       "lastModified": "2025-08-05T09:32:36.000Z",
@@ -127,7 +127,7 @@
     {
       "author": "OpenMed",
       "id": "OpenMed/OpenMed-NER-PharmaDetect-SuperClinical-434M",
-      "downloads": 303704,
+      "downloads": 305058,
       "likes": 35,
       "pipeline_tag": "token-classification",
       "lastModified": "2025-08-05T09:31:25.000Z",
@@ -137,7 +137,7 @@
     {
       "author": "Babelscape",
       "id": "Babelscape/wikineural-multilingual-ner",
-      "downloads": 303307,
+      "downloads": 290276,
       "likes": 171,
       "pipeline_tag": "token-classification",
       "lastModified": "2023-05-23T08:47:23.000Z",
@@ -147,7 +147,7 @@
     {
       "author": "OpenMed",
       "id": "OpenMed/OpenMed-NER-DNADetect-SuperClinical-434M",
-      "downloads": 286452,
+      "downloads": 282592,
       "likes": 1,
       "pipeline_tag": "token-classification",
       "lastModified": "2025-08-05T09:35:08.000Z",
@@ -156,18 +156,8 @@
     },
     {
       "author": "OpenMed",
-      "id": "OpenMed/OpenMed-NER-AnatomyDetect-SuperClinical-434M",
-      "downloads": 281609,
-      "likes": 0,
-      "pipeline_tag": "token-classification",
-      "lastModified": "2025-08-05T09:42:45.000Z",
-      "numParameters": 434015235,
-      "repoType": "model"
-    },
-    {
-      "author": "OpenMed",
       "id": "OpenMed/OpenMed-NER-OrganismDetect-BioMed-335M",
-      "downloads": 281003,
+      "downloads": 277832,
       "likes": 1,
       "pipeline_tag": "token-classification",
       "lastModified": "2025-08-05T09:44:25.000Z",
@@ -175,9 +165,19 @@
       "repoType": "model"
     },
     {
+      "author": "OpenMed",
+      "id": "OpenMed/OpenMed-NER-AnatomyDetect-SuperClinical-434M",
+      "downloads": 277710,
+      "likes": 0,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2025-08-05T09:42:45.000Z",
+      "numParameters": 434015235,
+      "repoType": "model"
+    },
+    {
       "author": "flair",
       "id": "flair/ner-english",
-      "downloads": 250433,
+      "downloads": 257131,
       "likes": 36,
       "pipeline_tag": "token-classification",
       "lastModified": "2024-07-21T19:25:51.000Z",
@@ -187,7 +187,7 @@
     {
       "author": "OpenMed",
       "id": "OpenMed/OpenMed-NER-PharmaDetect-BigMed-278M",
-      "downloads": 246051,
+      "downloads": 246758,
       "likes": 6,
       "pipeline_tag": "token-classification",
       "lastModified": "2025-08-05T09:41:53.000Z",
@@ -195,19 +195,9 @@
       "repoType": "model"
     },
     {
-      "author": "OpenMed",
-      "id": "OpenMed/OpenMed-NER-ChemicalDetect-ModernMed-149M",
-      "downloads": 243345,
-      "likes": 0,
-      "pipeline_tag": "token-classification",
-      "lastModified": "2025-08-05T09:44:37.000Z",
-      "numParameters": 149607171,
-      "repoType": "model"
-    },
-    {
       "author": "flair",
       "id": "flair/ner-german-large",
-      "downloads": 243048,
+      "downloads": 244498,
       "likes": 45,
       "pipeline_tag": "token-classification",
       "lastModified": "2022-08-28T09:08:06.000Z",
@@ -216,8 +206,18 @@
     },
     {
       "author": "OpenMed",
+      "id": "OpenMed/OpenMed-NER-ChemicalDetect-ModernMed-149M",
+      "downloads": 244040,
+      "likes": 0,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2025-08-05T09:44:37.000Z",
+      "numParameters": 149607171,
+      "repoType": "model"
+    },
+    {
+      "author": "OpenMed",
       "id": "OpenMed/OpenMed-NER-BloodCancerDetect-TinyMed-65M",
-      "downloads": 242183,
+      "downloads": 242973,
       "likes": 1,
       "pipeline_tag": "token-classification",
       "lastModified": "2025-08-05T09:43:21.000Z",
@@ -227,7 +227,7 @@
     {
       "author": "OpenMed",
       "id": "OpenMed/OpenMed-NER-DiseaseDetect-BioMed-335M",
-      "downloads": 231348,
+      "downloads": 231764,
       "likes": 11,
       "pipeline_tag": "token-classification",
       "lastModified": "2025-08-05T09:41:31.000Z",
@@ -237,7 +237,7 @@
     {
       "author": "OpenMed",
       "id": "OpenMed/OpenMed-NER-AnatomyDetect-ElectraMed-109M",
-      "downloads": 230485,
+      "downloads": 231148,
       "likes": 2,
       "pipeline_tag": "token-classification",
       "lastModified": "2025-08-05T09:45:39.000Z",
@@ -247,7 +247,7 @@
     {
       "author": "OpenMed",
       "id": "OpenMed/OpenMed-NER-OncologyDetect-MultiMed-568M",
-      "downloads": 228581,
+      "downloads": 229968,
       "likes": 4,
       "pipeline_tag": "token-classification",
       "lastModified": "2025-08-05T09:35:55.000Z",
@@ -257,7 +257,7 @@
     {
       "author": "segment-any-text",
       "id": "segment-any-text/sat-12l-sm",
-      "downloads": 223071,
+      "downloads": 225041,
       "likes": 29,
       "pipeline_tag": "token-classification",
       "lastModified": "2024-09-24T12:01:22.000Z",
@@ -267,7 +267,7 @@
     {
       "author": "OpenMed",
       "id": "OpenMed/OpenMed-NER-DNADetect-SuperMedical-125M",
-      "downloads": 215489,
+      "downloads": 216433,
       "likes": 2,
       "pipeline_tag": "token-classification",
       "lastModified": "2025-08-05T09:46:01.000Z",
@@ -276,8 +276,18 @@
     },
     {
       "author": "OpenMed",
+      "id": "OpenMed/OpenMed-NER-ChemicalDetect-ModernMed-395M",
+      "downloads": 216001,
+      "likes": 0,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2025-08-05T09:42:30.000Z",
+      "numParameters": 395834371,
+      "repoType": "model"
+    },
+    {
+      "author": "OpenMed",
       "id": "OpenMed/OpenMed-NER-SpeciesDetect-ElectraMed-109M",
-      "downloads": 215070,
+      "downloads": 215804,
       "likes": 0,
       "pipeline_tag": "token-classification",
       "lastModified": "2025-08-05T09:42:49.000Z",
@@ -287,23 +297,13 @@
     {
       "author": "ml6team",
       "id": "ml6team/keyphrase-extraction-kbir-inspec",
-      "downloads": 214791,
+      "downloads": 215204,
       "likes": 134,
       "pipeline_tag": "token-classification",
       "lastModified": "2023-05-06T08:46:52.000Z",
       "numParameters": null,
       "repoType": "model"
-    },
-    {
-      "author": "OpenMed",
-      "id": "OpenMed/OpenMed-NER-ChemicalDetect-ModernMed-395M",
-      "downloads": 214708,
-      "likes": 0,
-      "pipeline_tag": "token-classification",
-      "lastModified": "2025-08-05T09:42:30.000Z",
-      "numParameters": 395834371,
-      "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-17T01:11:57.834Z"
+  "fetchedAt": "2026-12-17T23:14:11.611Z"
 }

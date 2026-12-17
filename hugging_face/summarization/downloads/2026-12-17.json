@@ -1,13 +1,13 @@
 {
   "category": "summarization",
   "sort": "downloads",
-  "totalItems": 3093,
+  "totalItems": 3095,
   "fetchedItems": 30,
   "models": [
     {
       "author": "facebook",
       "id": "facebook/bart-large-cnn",
-      "downloads": 1015422,
+      "downloads": 1022376,
       "likes": 1654,
       "pipeline_tag": "summarization",
       "lastModified": "2024-02-13T18:02:05.000Z",
@@ -17,7 +17,7 @@
     {
       "author": "pszemraj",
       "id": "pszemraj/long-t5-tglobal-base-sci-simplify",
-      "downloads": 147101,
+      "downloads": 139129,
       "likes": 10,
       "pipeline_tag": "summarization",
       "lastModified": "2025-12-29T03:43:02.000Z",
@@ -27,7 +27,7 @@
     {
       "author": "csebuetnlp",
       "id": "csebuetnlp/mT5_multilingual_XLSum",
-      "downloads": 114987,
+      "downloads": 119539,
       "likes": 334,
       "pipeline_tag": "summarization",
       "lastModified": "2022-08-13T13:15:36.000Z",
@@ -37,7 +37,7 @@
     {
       "author": "sshleifer",
       "id": "sshleifer/distilbart-cnn-12-6",
-      "downloads": 110093,
+      "downloads": 103250,
       "likes": 331,
       "pipeline_tag": "summarization",
       "lastModified": "2021-06-14T07:51:12.000Z",
@@ -47,7 +47,7 @@
     {
       "author": "google",
       "id": "google/pegasus-xsum",
-      "downloads": 87978,
+      "downloads": 88270,
       "likes": 227,
       "pipeline_tag": "summarization",
       "lastModified": "2023-01-24T16:42:49.000Z",
@@ -57,7 +57,7 @@
     {
       "author": "sshleifer",
       "id": "sshleifer/distilbart-xsum-12-6",
-      "downloads": 45586,
+      "downloads": 45796,
       "likes": 7,
       "pipeline_tag": "summarization",
       "lastModified": "2021-06-14T07:58:25.000Z",
@@ -65,19 +65,9 @@
       "repoType": "model"
     },
     {
-      "author": "philschmid",
-      "id": "philschmid/bart-large-cnn-samsum",
-      "downloads": 33119,
-      "likes": 268,
-      "pipeline_tag": "summarization",
-      "lastModified": "2022-12-23T19:48:57.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "d0rj",
       "id": "d0rj/rut5-base-summ",
-      "downloads": 33039,
+      "downloads": 32966,
       "likes": 27,
       "pipeline_tag": "summarization",
       "lastModified": "2026-12-07T09:01:00.000Z",
@@ -85,9 +75,19 @@
       "repoType": "model"
     },
     {
+      "author": "philschmid",
+      "id": "philschmid/bart-large-cnn-samsum",
+      "downloads": 32038,
+      "likes": 268,
+      "pipeline_tag": "summarization",
+      "lastModified": "2022-12-23T19:48:57.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "knkarthick",
       "id": "knkarthick/MEETING_SUMMARY",
-      "downloads": 31462,
+      "downloads": 31261,
       "likes": 199,
       "pipeline_tag": "summarization",
       "lastModified": "2023-03-27T15:08:14.000Z",
@@ -97,7 +97,7 @@
     {
       "author": "cnicu",
       "id": "cnicu/t5-small-booksum",
-      "downloads": 12056,
+      "downloads": 12317,
       "likes": 10,
       "pipeline_tag": "summarization",
       "lastModified": "2022-02-26T21:32:52.000Z",
@@ -107,7 +107,7 @@
     {
       "author": "cahya",
       "id": "cahya/t5-base-indonesian-summarization-cased",
-      "downloads": 10684,
+      "downloads": 11013,
       "likes": 8,
       "pipeline_tag": "summarization",
       "lastModified": "2022-11-19T20:41:24.000Z",
@@ -117,7 +117,7 @@
     {
       "author": "IlyaGusev",
       "id": "IlyaGusev/rut5_base_headline_gen_telegram",
-      "downloads": 9652,
+      "downloads": 9665,
       "likes": 9,
       "pipeline_tag": "summarization",
       "lastModified": "2021-12-18T19:27:52.000Z",
@@ -127,7 +127,7 @@
     {
       "author": "EbanLee",
       "id": "EbanLee/kobart-summary-v3",
-      "downloads": 8525,
+      "downloads": 8246,
       "likes": 22,
       "pipeline_tag": "summarization",
       "lastModified": "2025-03-13T00:51:44.000Z",
@@ -137,7 +137,7 @@
     {
       "author": "mrm8488",
       "id": "mrm8488/bert-mini2bert-mini-finetuned-cnn_daily_mail-summarization",
-      "downloads": 6288,
+      "downloads": 6844,
       "likes": 5,
       "pipeline_tag": "summarization",
       "lastModified": "2023-05-05T23:11:51.000Z",
@@ -147,7 +147,7 @@
     {
       "author": "pszemraj",
       "id": "pszemraj/led-large-book-summary",
-      "downloads": 6244,
+      "downloads": 6030,
       "likes": 121,
       "pipeline_tag": "summarization",
       "lastModified": "2025-12-29T03:38:09.000Z",
@@ -155,19 +155,9 @@
       "repoType": "model"
     },
     {
-      "author": "thanathorn",
-      "id": "thanathorn/mt5-cpe-kmutt-thai-sentence-sum",
-      "downloads": 5576,
-      "likes": 8,
-      "pipeline_tag": "summarization",
-      "lastModified": "2022-05-13T18:20:03.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "sshleifer",
       "id": "sshleifer/distilbart-cnn-6-6",
-      "downloads": 5531,
+      "downloads": 5614,
       "likes": 34,
       "pipeline_tag": "summarization",
       "lastModified": "2021-06-14T07:53:04.000Z",
@@ -177,17 +167,27 @@
     {
       "author": "Wespeaker",
       "id": "Wespeaker/wespeaker-voxceleb-resnet34-LM",
-      "downloads": 5443,
-      "likes": 11,
+      "downloads": 5549,
+      "likes": 12,
       "pipeline_tag": "summarization",
       "lastModified": "2024-05-06T06:08:41.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
+      "author": "thanathorn",
+      "id": "thanathorn/mt5-cpe-kmutt-thai-sentence-sum",
+      "downloads": 5270,
+      "likes": 8,
+      "pipeline_tag": "summarization",
+      "lastModified": "2022-05-13T18:20:03.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "Falconsai",
       "id": "Falconsai/text_summarization",
-      "downloads": 4854,
+      "downloads": 4780,
       "likes": 324,
       "pipeline_tag": "summarization",
       "lastModified": "2024-02-17T07:55:14.000Z",
@@ -197,7 +197,7 @@
     {
       "author": "facebook",
       "id": "facebook/bart-large-xsum",
-      "downloads": 4401,
+      "downloads": 4646,
       "likes": 37,
       "pipeline_tag": "summarization",
       "lastModified": "2023-01-24T16:28:59.000Z",
@@ -205,19 +205,9 @@
       "repoType": "model"
     },
     {
-      "author": "mradermacher",
-      "id": "mradermacher/NoticIA-7B-GGUF",
-      "downloads": 4401,
-      "likes": 2,
-      "pipeline_tag": "summarization",
-      "lastModified": "2025-01-01T23:58:34.000Z",
-      "numParameters": 7241748480,
-      "repoType": "model"
-    },
-    {
       "author": "Xenova",
       "id": "Xenova/distilbart-cnn-6-6",
-      "downloads": 4381,
+      "downloads": 4536,
       "likes": 10,
       "pipeline_tag": "summarization",
       "lastModified": "2025-07-22T00:11:07.000Z",
@@ -225,9 +215,19 @@
       "repoType": "model"
     },
     {
+      "author": "mradermacher",
+      "id": "mradermacher/NoticIA-7B-GGUF",
+      "downloads": 4411,
+      "likes": 2,
+      "pipeline_tag": "summarization",
+      "lastModified": "2025-01-01T23:58:34.000Z",
+      "numParameters": 7241748480,
+      "repoType": "model"
+    },
+    {
       "author": "google",
       "id": "google/bigbird-pegasus-large-pubmed",
-      "downloads": 4140,
+      "downloads": 4235,
       "likes": 46,
       "pipeline_tag": "summarization",
       "lastModified": "2023-01-24T16:36:47.000Z",
@@ -237,7 +237,7 @@
     {
       "author": "google",
       "id": "google/bigbird-pegasus-large-arxiv",
-      "downloads": 3673,
+      "downloads": 3713,
       "likes": 69,
       "pipeline_tag": "summarization",
       "lastModified": "2023-01-24T16:36:41.000Z",
@@ -247,7 +247,7 @@
     {
       "author": "google",
       "id": "google/pegasus-large",
-      "downloads": 3454,
+      "downloads": 3468,
       "likes": 111,
       "pipeline_tag": "summarization",
       "lastModified": "2023-01-24T16:42:31.000Z",
@@ -257,7 +257,7 @@
     {
       "author": "yuanhau",
       "id": "yuanhau/commit-messages-gguf",
-      "downloads": 3329,
+      "downloads": 3330,
       "likes": 0,
       "pipeline_tag": "summarization",
       "lastModified": "2026-11-29T11:27:33.000Z",
@@ -267,7 +267,7 @@
     {
       "author": "sshleifer",
       "id": "sshleifer/distilbart-xsum-12-1",
-      "downloads": 3305,
+      "downloads": 3240,
       "likes": 7,
       "pipeline_tag": "summarization",
       "lastModified": "2021-06-14T07:56:06.000Z",
@@ -277,7 +277,7 @@
     {
       "author": "phh",
       "id": "phh/Qwen3-0.6B-TLDR-Lora",
-      "downloads": 2702,
+      "downloads": 2739,
       "likes": 0,
       "pipeline_tag": "summarization",
       "lastModified": "2025-05-01T21:00:15.000Z",
@@ -287,7 +287,7 @@
     {
       "author": "google",
       "id": "google/pegasus-cnn_dailymail",
-      "downloads": 2676,
+      "downloads": 2645,
       "likes": 118,
       "pipeline_tag": "summarization",
       "lastModified": "2023-01-24T16:42:26.000Z",
@@ -297,7 +297,7 @@
     {
       "author": "mradermacher",
       "id": "mradermacher/Qwen3.5-0.8B-Estonian-GGUF",
-      "downloads": 2376,
+      "downloads": 2395,
       "likes": 0,
       "pipeline_tag": "summarization",
       "lastModified": "2026-11-27T10:14:33.000Z",
@@ -305,5 +305,5 @@
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-17T01:11:38.861Z"
+  "fetchedAt": "2026-12-17T23:13:52.308Z"
 }

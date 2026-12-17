@@ -1,14 +1,14 @@
 {
   "category": "fill-mask",
   "sort": "downloads",
-  "totalItems": 18686,
+  "totalItems": 18687,
   "fetchedItems": 30,
   "models": [
     {
       "author": "google-bert",
       "id": "google-bert/bert-base-uncased",
-      "downloads": 28081602,
-      "likes": 2850,
+      "downloads": 27509610,
+      "likes": 2851,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-02-19T11:06:12.000Z",
       "numParameters": 110106428,
@@ -17,7 +17,7 @@
     {
       "author": "FacebookAI",
       "id": "FacebookAI/roberta-base",
-      "downloads": 8735168,
+      "downloads": 9060093,
       "likes": 622,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-02-19T12:39:28.000Z",
@@ -27,7 +27,7 @@
     {
       "author": "FacebookAI",
       "id": "FacebookAI/xlm-roberta-base",
-      "downloads": 7462406,
+      "downloads": 7556211,
       "likes": 901,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-02-19T12:48:21.000Z",
@@ -37,7 +37,7 @@
     {
       "author": "microsoft",
       "id": "microsoft/mdeberta-v3-base",
-      "downloads": 5670896,
+      "downloads": 5706320,
       "likes": 252,
       "pipeline_tag": "fill-mask",
       "lastModified": "2023-04-06T05:32:33.000Z",
@@ -47,8 +47,8 @@
     {
       "author": "FacebookAI",
       "id": "FacebookAI/xlm-roberta-large",
-      "downloads": 3758648,
-      "likes": 540,
+      "downloads": 3862947,
+      "likes": 541,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-02-19T12:48:30.000Z",
       "numParameters": 561192082,
@@ -57,7 +57,7 @@
     {
       "author": "distilbert",
       "id": "distilbert/distilbert-base-uncased",
-      "downloads": 3487693,
+      "downloads": 3440977,
       "likes": 958,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-05-06T13:44:53.000Z",
@@ -67,7 +67,7 @@
     {
       "author": "google-bert",
       "id": "google-bert/bert-base-cased",
-      "downloads": 3122615,
+      "downloads": 3110540,
       "likes": 396,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-02-19T11:02:26.000Z",
@@ -77,7 +77,7 @@
     {
       "author": "FacebookAI",
       "id": "FacebookAI/roberta-large",
-      "downloads": 2937919,
+      "downloads": 3053965,
       "likes": 291,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-02-19T12:47:04.000Z",
@@ -87,7 +87,7 @@
     {
       "author": "answerdotai",
       "id": "answerdotai/ModernBERT-base",
-      "downloads": 2574377,
+      "downloads": 2569385,
       "likes": 1142,
       "pipeline_tag": "fill-mask",
       "lastModified": "2025-01-15T20:11:48.000Z",
@@ -97,8 +97,8 @@
     {
       "author": "emilyalsentzer",
       "id": "emilyalsentzer/Bio_ClinicalBERT",
-      "downloads": 2315565,
-      "likes": 448,
+      "downloads": 2300057,
+      "likes": 450,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-12-03T20:22:45.000Z",
       "numParameters": null,
@@ -107,7 +107,7 @@
     {
       "author": "google-bert",
       "id": "google-bert/bert-base-multilingual-uncased",
-      "downloads": 1671889,
+      "downloads": 1676594,
       "likes": 165,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-02-19T11:06:00.000Z",
@@ -115,19 +115,9 @@
       "repoType": "model"
     },
     {
-      "author": "microsoft",
-      "id": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
-      "downloads": 1665481,
-      "likes": 344,
-      "pipeline_tag": "fill-mask",
-      "lastModified": "2023-11-06T18:03:43.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "google-bert",
       "id": "google-bert/bert-base-multilingual-cased",
-      "downloads": 1653835,
+      "downloads": 1650721,
       "likes": 613,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-02-19T11:05:41.000Z",
@@ -137,17 +127,27 @@
     {
       "author": "microsoft",
       "id": "microsoft/deberta-v3-base",
-      "downloads": 1646901,
-      "likes": 464,
+      "downloads": 1614191,
+      "likes": 465,
       "pipeline_tag": "fill-mask",
       "lastModified": "2022-09-22T12:34:19.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
+      "author": "microsoft",
+      "id": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
+      "downloads": 1535406,
+      "likes": 344,
+      "pipeline_tag": "fill-mask",
+      "lastModified": "2023-11-06T18:03:43.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "distilbert",
       "id": "distilbert/distilroberta-base",
-      "downloads": 1404661,
+      "downloads": 1401845,
       "likes": 183,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-02-19T11:09:58.000Z",
@@ -157,7 +157,7 @@
     {
       "author": "neuralmind",
       "id": "neuralmind/bert-large-portuguese-cased",
-      "downloads": 1160831,
+      "downloads": 1179733,
       "likes": 74,
       "pipeline_tag": "fill-mask",
       "lastModified": "2021-05-20T01:31:09.000Z",
@@ -167,7 +167,7 @@
     {
       "author": "nlpaueb",
       "id": "nlpaueb/legal-bert-base-uncased",
-      "downloads": 1121520,
+      "downloads": 1127449,
       "likes": 327,
       "pipeline_tag": "fill-mask",
       "lastModified": "2022-04-28T14:42:50.000Z",
@@ -177,7 +177,7 @@
     {
       "author": "almanach",
       "id": "almanach/camembert-base",
-      "downloads": 910211,
+      "downloads": 888922,
       "likes": 110,
       "pipeline_tag": "fill-mask",
       "lastModified": "2025-06-23T14:02:30.000Z",
@@ -187,7 +187,7 @@
     {
       "author": "google-bert",
       "id": "google-bert/bert-large-uncased",
-      "downloads": 775036,
+      "downloads": 785678,
       "likes": 149,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-02-19T11:06:54.000Z",
@@ -197,7 +197,7 @@
     {
       "author": "neuralmind",
       "id": "neuralmind/bert-base-portuguese-cased",
-      "downloads": 762552,
+      "downloads": 773287,
       "likes": 250,
       "pipeline_tag": "fill-mask",
       "lastModified": "2022-06-14T14:37:09.000Z",
@@ -205,19 +205,9 @@
       "repoType": "model"
     },
     {
-      "author": "Musixmatch",
-      "id": "Musixmatch/umberto-commoncrawl-cased-v1",
-      "downloads": 579362,
-      "likes": 20,
-      "pipeline_tag": "fill-mask",
-      "lastModified": "2026-12-06T23:24:20.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "microsoft",
       "id": "microsoft/deberta-v3-large",
-      "downloads": 566376,
+      "downloads": 560531,
       "likes": 301,
       "pipeline_tag": "fill-mask",
       "lastModified": "2023-03-19T06:24:32.000Z",
@@ -225,19 +215,9 @@
       "repoType": "model"
     },
     {
-      "author": "biohub",
-      "id": "biohub/esm2_t33_650M_UR50D",
-      "downloads": 557829,
-      "likes": 100,
-      "pipeline_tag": "fill-mask",
-      "lastModified": "2023-03-21T15:05:12.000Z",
-      "numParameters": 652358616,
-      "repoType": "model"
-    },
-    {
       "author": "aubmindlab",
       "id": "aubmindlab/bert-base-arabertv02",
-      "downloads": 545215,
+      "downloads": 547831,
       "likes": 53,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-03-26T14:39:39.000Z",
@@ -245,19 +225,29 @@
       "repoType": "model"
     },
     {
-      "author": "answerdotai",
-      "id": "answerdotai/ModernBERT-large",
-      "downloads": 497524,
-      "likes": 509,
+      "author": "Musixmatch",
+      "id": "Musixmatch/umberto-commoncrawl-cased-v1",
+      "downloads": 547764,
+      "likes": 20,
       "pipeline_tag": "fill-mask",
-      "lastModified": "2025-01-15T20:11:27.000Z",
-      "numParameters": 395881664,
+      "lastModified": "2026-12-06T23:24:20.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "biohub",
+      "id": "biohub/esm2_t33_650M_UR50D",
+      "downloads": 511288,
+      "likes": 100,
+      "pipeline_tag": "fill-mask",
+      "lastModified": "2023-03-21T15:05:12.000Z",
+      "numParameters": 652358616,
       "repoType": "model"
     },
     {
       "author": "albert",
       "id": "albert/albert-base-v2",
-      "downloads": 491734,
+      "downloads": 496766,
       "likes": 151,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-02-19T10:58:14.000Z",
@@ -265,9 +255,19 @@
       "repoType": "model"
     },
     {
+      "author": "answerdotai",
+      "id": "answerdotai/ModernBERT-large",
+      "downloads": 494361,
+      "likes": 509,
+      "pipeline_tag": "fill-mask",
+      "lastModified": "2025-01-15T20:11:27.000Z",
+      "numParameters": 395881664,
+      "repoType": "model"
+    },
+    {
       "author": "distilbert",
       "id": "distilbert/distilbert-base-multilingual-cased",
-      "downloads": 437700,
+      "downloads": 435500,
       "likes": 254,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-05-06T13:46:54.000Z",
@@ -277,7 +277,7 @@
     {
       "author": "dccuchile",
       "id": "dccuchile/bert-base-spanish-wwm-uncased",
-      "downloads": 417350,
+      "downloads": 418567,
       "likes": 77,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-01-18T01:46:43.000Z",
@@ -287,7 +287,7 @@
     {
       "author": "tohoku-nlp",
       "id": "tohoku-nlp/bert-base-japanese-whole-word-masking",
-      "downloads": 403282,
+      "downloads": 404435,
       "likes": 76,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-02-22T00:57:37.000Z",
@@ -297,7 +297,7 @@
     {
       "author": "google-bert",
       "id": "google-bert/bert-base-german-cased",
-      "downloads": 399457,
+      "downloads": 400105,
       "likes": 83,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-02-19T11:03:41.000Z",
@@ -305,5 +305,5 @@
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-17T01:11:09.397Z"
+  "fetchedAt": "2026-12-17T23:13:21.983Z"
 }

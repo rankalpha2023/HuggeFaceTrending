@@ -1,14 +1,14 @@
 {
   "category": "sentence-similarity",
   "sort": "downloads",
-  "totalItems": 21093,
+  "totalItems": 21109,
   "fetchedItems": 30,
   "models": [
     {
       "author": "sentence-transformers",
       "id": "sentence-transformers/all-MiniLM-L6-v2",
-      "downloads": 146640726,
-      "likes": 5934,
+      "downloads": 146274392,
+      "likes": 5941,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2026-06-01T06:29:13.000Z",
       "numParameters": 22713728,
@@ -17,8 +17,8 @@
     {
       "author": "BAAI",
       "id": "BAAI/bge-m3",
-      "downloads": 34481335,
-      "likes": 3698,
+      "downloads": 33720640,
+      "likes": 3700,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2024-07-03T14:50:10.000Z",
       "numParameters": null,
@@ -27,7 +27,7 @@
     {
       "author": "sentence-transformers",
       "id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
-      "downloads": 23376645,
+      "downloads": 23499790,
       "likes": 1408,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2026-01-28T10:02:26.000Z",
@@ -37,7 +37,7 @@
     {
       "author": "sentence-transformers",
       "id": "sentence-transformers/all-mpnet-base-v2",
-      "downloads": 16934166,
+      "downloads": 16807475,
       "likes": 1333,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2025-08-19T10:14:25.000Z",
@@ -47,8 +47,8 @@
     {
       "author": "Alibaba-NLP",
       "id": "Alibaba-NLP/gte-multilingual-base",
-      "downloads": 14255259,
-      "likes": 391,
+      "downloads": 14871060,
+      "likes": 393,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2026-11-21T09:29:11.000Z",
       "numParameters": 305369089,
@@ -57,8 +57,8 @@
     {
       "author": "intfloat",
       "id": "intfloat/multilingual-e5-small",
-      "downloads": 10721016,
-      "likes": 445,
+      "downloads": 10729565,
+      "likes": 448,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2026-04-02T02:16:05.000Z",
       "numParameters": 117654272,
@@ -67,8 +67,8 @@
     {
       "author": "sentence-transformers",
       "id": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
-      "downloads": 8631301,
-      "likes": 496,
+      "downloads": 8650447,
+      "likes": 498,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2025-08-19T10:29:38.000Z",
       "numParameters": 278044162,
@@ -77,8 +77,8 @@
     {
       "author": "nomic-ai",
       "id": "nomic-ai/nomic-embed-text-v1.5",
-      "downloads": 8573706,
-      "likes": 922,
+      "downloads": 8548653,
+      "likes": 923,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2026-04-07T14:17:02.000Z",
       "numParameters": 136731648,
@@ -87,8 +87,8 @@
     {
       "author": "Snowflake",
       "id": "Snowflake/snowflake-arctic-embed-l-v2.0",
-      "downloads": 7107451,
-      "likes": 264,
+      "downloads": 7091453,
+      "likes": 265,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2025-07-28T14:00:58.000Z",
       "numParameters": 567754752,
@@ -97,8 +97,8 @@
     {
       "author": "intfloat",
       "id": "intfloat/multilingual-e5-base",
-      "downloads": 5098417,
-      "likes": 407,
+      "downloads": 5157328,
+      "likes": 408,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2026-04-02T02:13:31.000Z",
       "numParameters": 278044162,
@@ -107,7 +107,7 @@
     {
       "author": "Alibaba-NLP",
       "id": "Alibaba-NLP/gte-large-en-v1.5",
-      "downloads": 3466365,
+      "downloads": 3599936,
       "likes": 246,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2026-11-21T09:29:26.000Z",
@@ -117,8 +117,8 @@
     {
       "author": "Qdrant",
       "id": "Qdrant/bge-small-en-v1.5-onnx-Q",
-      "downloads": 2805585,
-      "likes": 6,
+      "downloads": 2800802,
+      "likes": 7,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2026-09-24T09:15:59.000Z",
       "numParameters": null,
@@ -127,17 +127,27 @@
     {
       "author": "sentence-transformers",
       "id": "sentence-transformers/all-MiniLM-L12-v2",
-      "downloads": 2574948,
-      "likes": 339,
+      "downloads": 2556861,
+      "likes": 341,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2026-03-31T16:05:12.000Z",
       "numParameters": 33360512,
       "repoType": "model"
     },
     {
+      "author": "sentence-transformers",
+      "id": "sentence-transformers/paraphrase-mpnet-base-v2",
+      "downloads": 2028991,
+      "likes": 54,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2025-08-19T10:24:29.000Z",
+      "numParameters": 109486978,
+      "repoType": "model"
+    },
+    {
       "author": "thenlper",
       "id": "thenlper/gte-small",
-      "downloads": 2197594,
+      "downloads": 1983853,
       "likes": 198,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2024-11-16T08:17:33.000Z",
@@ -146,18 +156,8 @@
     },
     {
       "author": "sentence-transformers",
-      "id": "sentence-transformers/paraphrase-mpnet-base-v2",
-      "downloads": 2037606,
-      "likes": 54,
-      "pipeline_tag": "sentence-similarity",
-      "lastModified": "2025-08-19T10:24:29.000Z",
-      "numParameters": 109486978,
-      "repoType": "model"
-    },
-    {
-      "author": "sentence-transformers",
       "id": "sentence-transformers/paraphrase-MiniLM-L3-v2",
-      "downloads": 1857744,
+      "downloads": 1893269,
       "likes": 30,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2025-03-06T13:26:46.000Z",
@@ -167,7 +167,7 @@
     {
       "author": "sentence-transformers",
       "id": "sentence-transformers/distiluse-base-multilingual-cased-v1",
-      "downloads": 1772661,
+      "downloads": 1782798,
       "likes": 135,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2025-03-06T13:32:06.000Z",
@@ -177,7 +177,7 @@
     {
       "author": "jhgan",
       "id": "jhgan/ko-sroberta-multitask",
-      "downloads": 1764180,
+      "downloads": 1752891,
       "likes": 152,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2026-06-16T00:32:36.000Z",
@@ -187,7 +187,7 @@
     {
       "author": "intfloat",
       "id": "intfloat/e5-small-v2",
-      "downloads": 1533866,
+      "downloads": 1507408,
       "likes": 127,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2025-02-17T03:24:44.000Z",
@@ -195,29 +195,19 @@
       "repoType": "model"
     },
     {
-      "author": "sentence-transformers",
-      "id": "sentence-transformers/paraphrase-MiniLM-L6-v2",
-      "downloads": 1307352,
-      "likes": 149,
+      "author": "google",
+      "id": "google/embeddinggemma-300m",
+      "downloads": 1302945,
+      "likes": 2148,
       "pipeline_tag": "sentence-similarity",
-      "lastModified": "2025-03-06T13:26:35.000Z",
-      "numParameters": 22713728,
-      "repoType": "model"
-    },
-    {
-      "author": "Qdrant",
-      "id": "Qdrant/all-MiniLM-L6-v2-onnx",
-      "downloads": 1269159,
-      "likes": 14,
-      "pipeline_tag": "sentence-similarity",
-      "lastModified": "2026-09-30T10:54:52.000Z",
-      "numParameters": null,
+      "lastModified": "2025-09-25T15:11:17.000Z",
+      "numParameters": 302863104,
       "repoType": "model"
     },
     {
       "author": "nomic-ai",
       "id": "nomic-ai/nomic-embed-text-v1",
-      "downloads": 1268431,
+      "downloads": 1286920,
       "likes": 590,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2026-04-07T14:16:41.000Z",
@@ -225,19 +215,29 @@
       "repoType": "model"
     },
     {
-      "author": "google",
-      "id": "google/embeddinggemma-300m",
-      "downloads": 1258393,
-      "likes": 2147,
+      "author": "Qdrant",
+      "id": "Qdrant/all-MiniLM-L6-v2-onnx",
+      "downloads": 1273277,
+      "likes": 14,
       "pipeline_tag": "sentence-similarity",
-      "lastModified": "2025-09-25T15:11:17.000Z",
-      "numParameters": 302863104,
+      "lastModified": "2026-09-30T10:54:52.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "sentence-transformers",
+      "id": "sentence-transformers/paraphrase-MiniLM-L6-v2",
+      "downloads": 1245119,
+      "likes": 149,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2025-03-06T13:26:35.000Z",
+      "numParameters": 22713728,
       "repoType": "model"
     },
     {
       "author": "sentence-transformers",
       "id": "sentence-transformers/multi-qa-mpnet-base-dot-v1",
-      "downloads": 1175962,
+      "downloads": 1152499,
       "likes": 194,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2025-08-19T10:21:26.000Z",
@@ -247,7 +247,7 @@
     {
       "author": "deepvk",
       "id": "deepvk/USER2-base",
-      "downloads": 1110928,
+      "downloads": 1115156,
       "likes": 31,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2026-03-26T08:40:22.000Z",
@@ -257,7 +257,7 @@
     {
       "author": "Qdrant",
       "id": "Qdrant/multilingual-e5-large-onnx",
-      "downloads": 1086232,
+      "downloads": 1076684,
       "likes": 4,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2026-09-24T09:17:37.000Z",
@@ -267,7 +267,7 @@
     {
       "author": "intfloat",
       "id": "intfloat/e5-base-v2",
-      "downloads": 989390,
+      "downloads": 1005014,
       "likes": 160,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2025-02-17T03:25:40.000Z",
@@ -277,7 +277,7 @@
     {
       "author": "onnx-community",
       "id": "onnx-community/embeddinggemma-300m-ONNX",
-      "downloads": 954758,
+      "downloads": 982752,
       "likes": 75,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2025-09-04T15:43:56.000Z",
@@ -287,7 +287,7 @@
     {
       "author": "sentence-transformers",
       "id": "sentence-transformers/LaBSE",
-      "downloads": 928676,
+      "downloads": 964106,
       "likes": 356,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2025-03-06T13:40:25.000Z",
@@ -297,7 +297,7 @@
     {
       "author": "Qdrant",
       "id": "Qdrant/bm25",
-      "downloads": 918072,
+      "downloads": 917104,
       "likes": 43,
       "pipeline_tag": "sentence-similarity",
       "lastModified": "2026-08-20T23:23:38.000Z",
@@ -305,5 +305,5 @@
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-17T01:11:36.760Z"
+  "fetchedAt": "2026-12-17T23:13:50.035Z"
 }

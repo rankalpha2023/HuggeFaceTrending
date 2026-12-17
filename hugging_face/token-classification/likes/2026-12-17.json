@@ -1,14 +1,14 @@
 {
   "category": "token-classification",
   "sort": "likes",
-  "totalItems": 32257,
+  "totalItems": 32274,
   "fetchedItems": 30,
   "models": [
     {
       "author": "openai",
       "id": "openai/privacy-filter",
-      "downloads": 157355,
-      "likes": 1856,
+      "downloads": 154970,
+      "likes": 1858,
       "pipeline_tag": "token-classification",
       "lastModified": "2026-04-22T16:50:17.000Z",
       "numParameters": 1399486865,
@@ -17,7 +17,7 @@
     {
       "author": "dslim",
       "id": "dslim/bert-base-NER",
-      "downloads": 1062064,
+      "downloads": 1062959,
       "likes": 744,
       "pipeline_tag": "token-classification",
       "lastModified": "2024-10-08T07:51:39.000Z",
@@ -27,7 +27,7 @@
     {
       "author": "iiiorg",
       "id": "iiiorg/piiranha-v1-detect-personal-information",
-      "downloads": 189898,
+      "downloads": 181360,
       "likes": 252,
       "pipeline_tag": "token-classification",
       "lastModified": "2025-11-01T04:01:28.000Z",
@@ -37,7 +37,7 @@
     {
       "author": "blaze999",
       "id": "blaze999/Medical-NER",
-      "downloads": 18575,
+      "downloads": 19434,
       "likes": 231,
       "pipeline_tag": "token-classification",
       "lastModified": "2024-04-08T06:15:22.000Z",
@@ -47,7 +47,7 @@
     {
       "author": "d4data",
       "id": "d4data/biomedical-ner-all",
-      "downloads": 141047,
+      "downloads": 142909,
       "likes": 198,
       "pipeline_tag": "token-classification",
       "lastModified": "2023-07-02T07:28:28.000Z",
@@ -57,7 +57,7 @@
     {
       "author": "nationaldesignstudio",
       "id": "nationaldesignstudio/rampart",
-      "downloads": 29294,
+      "downloads": 29489,
       "likes": 191,
       "pipeline_tag": "token-classification",
       "lastModified": "2026-06-30T19:45:17.000Z",
@@ -67,7 +67,7 @@
     {
       "author": "FacebookAI",
       "id": "FacebookAI/xlm-roberta-large-finetuned-conll03-english",
-      "downloads": 60196,
+      "downloads": 64580,
       "likes": 185,
       "pipeline_tag": "token-classification",
       "lastModified": "2024-02-19T12:48:53.000Z",
@@ -77,7 +77,7 @@
     {
       "author": "oliverguhr",
       "id": "oliverguhr/fullstop-punctuation-multilang-large",
-      "downloads": 646943,
+      "downloads": 646138,
       "likes": 182,
       "pipeline_tag": "token-classification",
       "lastModified": "2023-11-16T09:35:35.000Z",
@@ -87,8 +87,8 @@
     {
       "author": "urchade",
       "id": "urchade/gliner_multi_pii-v1",
-      "downloads": 109633,
-      "likes": 181,
+      "downloads": 109695,
+      "likes": 182,
       "pipeline_tag": "token-classification",
       "lastModified": "2024-04-20T16:16:50.000Z",
       "numParameters": null,
@@ -97,7 +97,7 @@
     {
       "author": "urchade",
       "id": "urchade/gliner_multi-v2.1",
-      "downloads": 26232,
+      "downloads": 25985,
       "likes": 175,
       "pipeline_tag": "token-classification",
       "lastModified": "2025-12-08T01:16:10.000Z",
@@ -107,7 +107,7 @@
     {
       "author": "nvidia",
       "id": "nvidia/gliner-PII",
-      "downloads": 17024,
+      "downloads": 17606,
       "likes": 173,
       "pipeline_tag": "token-classification",
       "lastModified": "2025-12-07T21:51:24.000Z",
@@ -117,7 +117,7 @@
     {
       "author": "Babelscape",
       "id": "Babelscape/wikineural-multilingual-ner",
-      "downloads": 303307,
+      "downloads": 290276,
       "likes": 171,
       "pipeline_tag": "token-classification",
       "lastModified": "2023-05-23T08:47:23.000Z",
@@ -127,7 +127,7 @@
     {
       "author": "knowledgator",
       "id": "knowledgator/gliformer-large-v1",
-      "downloads": 4161,
+      "downloads": 4253,
       "likes": 171,
       "pipeline_tag": "token-classification",
       "lastModified": "2026-09-18T18:31:25.000Z",
@@ -137,7 +137,7 @@
     {
       "author": "dslim",
       "id": "dslim/bert-large-NER",
-      "downloads": 155042,
+      "downloads": 148982,
       "likes": 163,
       "pipeline_tag": "token-classification",
       "lastModified": "2024-10-08T07:52:08.000Z",
@@ -147,7 +147,7 @@
     {
       "author": "knowledgator",
       "id": "knowledgator/gliner-multitask-large-v0.5",
-      "downloads": 634,
+      "downloads": 644,
       "likes": 142,
       "pipeline_tag": "token-classification",
       "lastModified": "2026-04-29T09:03:58.000Z",
@@ -157,7 +157,7 @@
     {
       "author": "ckiplab",
       "id": "ckiplab/bert-base-chinese-ner",
-      "downloads": 33972,
+      "downloads": 34136,
       "likes": 135,
       "pipeline_tag": "token-classification",
       "lastModified": "2022-05-10T03:28:12.000Z",
@@ -165,9 +165,19 @@
       "repoType": "model"
     },
     {
+      "author": "fastino",
+      "id": "fastino/gliner2-privacy-filter-PII-multi",
+      "downloads": 208510,
+      "likes": 135,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2026-12-08T21:48:52.000Z",
+      "numParameters": 307098645,
+      "repoType": "model"
+    },
+    {
       "author": "ml6team",
       "id": "ml6team/keyphrase-extraction-kbir-inspec",
-      "downloads": 214791,
+      "downloads": 215204,
       "likes": 134,
       "pipeline_tag": "token-classification",
       "lastModified": "2023-05-06T08:46:52.000Z",
@@ -175,19 +185,9 @@
       "repoType": "model"
     },
     {
-      "author": "fastino",
-      "id": "fastino/gliner2-privacy-filter-PII-multi",
-      "downloads": 200993,
-      "likes": 133,
-      "pipeline_tag": "token-classification",
-      "lastModified": "2026-12-08T21:48:52.000Z",
-      "numParameters": 307098645,
-      "repoType": "model"
-    },
-    {
       "author": "urchade",
       "id": "urchade/gliner_multi",
-      "downloads": 312,
+      "downloads": 299,
       "likes": 132,
       "pipeline_tag": "token-classification",
       "lastModified": "2024-04-10T10:13:48.000Z",
@@ -197,7 +197,7 @@
     {
       "author": "tanaos",
       "id": "tanaos/tanaos-text-anonymizer-v1",
-      "downloads": 114,
+      "downloads": 113,
       "likes": 130,
       "pipeline_tag": "token-classification",
       "lastModified": "2026-03-27T07:41:38.000Z",
@@ -207,7 +207,7 @@
     {
       "author": "bigcode",
       "id": "bigcode/starpii",
-      "downloads": 140,
+      "downloads": 151,
       "likes": 126,
       "pipeline_tag": "token-classification",
       "lastModified": "2023-07-24T09:43:04.000Z",
@@ -217,7 +217,7 @@
     {
       "author": "Jean-Baptiste",
       "id": "Jean-Baptiste/camembert-ner",
-      "downloads": 90573,
+      "downloads": 89880,
       "likes": 121,
       "pipeline_tag": "token-classification",
       "lastModified": "2023-06-01T01:32:51.000Z",
@@ -227,7 +227,7 @@
     {
       "author": "numind",
       "id": "numind/NuNER_Zero",
-      "downloads": 13873,
+      "downloads": 13953,
       "likes": 119,
       "pipeline_tag": "token-classification",
       "lastModified": "2025-02-26T13:28:29.000Z",
@@ -237,7 +237,7 @@
     {
       "author": "perplexity-ai",
       "id": "perplexity-ai/PII-Tracer",
-      "downloads": 9089,
+      "downloads": 9000,
       "likes": 102,
       "pipeline_tag": "token-classification",
       "lastModified": "2026-09-22T17:28:05.000Z",
@@ -247,7 +247,7 @@
     {
       "author": "flair",
       "id": "flair/ner-english-ontonotes-large",
-      "downloads": 129717,
+      "downloads": 130428,
       "likes": 101,
       "pipeline_tag": "token-classification",
       "lastModified": "2021-05-08T15:35:21.000Z",
@@ -257,7 +257,7 @@
     {
       "author": "zilliz",
       "id": "zilliz/semantic-highlight-bilingual-v1",
-      "downloads": 469,
+      "downloads": 456,
       "likes": 100,
       "pipeline_tag": "token-classification",
       "lastModified": "2026-01-15T06:32:52.000Z",
@@ -267,7 +267,7 @@
     {
       "author": "dbmdz",
       "id": "dbmdz/bert-large-cased-finetuned-conll03-english",
-      "downloads": 644537,
+      "downloads": 652092,
       "likes": 98,
       "pipeline_tag": "token-classification",
       "lastModified": "2023-09-06T22:17:56.000Z",
@@ -277,7 +277,7 @@
     {
       "author": "urchade",
       "id": "urchade/gliner_base",
-      "downloads": 2682,
+      "downloads": 2655,
       "likes": 87,
       "pipeline_tag": "token-classification",
       "lastModified": "2024-04-10T10:10:19.000Z",
@@ -287,7 +287,7 @@
     {
       "author": "Davlan",
       "id": "Davlan/bert-base-multilingual-cased-ner-hrl",
-      "downloads": 101937,
+      "downloads": 100053,
       "likes": 85,
       "pipeline_tag": "token-classification",
       "lastModified": "2024-11-11T12:32:14.000Z",
@@ -297,7 +297,7 @@
     {
       "author": "StanfordAIMI",
       "id": "StanfordAIMI/stanford-deidentifier-base",
-      "downloads": 1459369,
+      "downloads": 1462821,
       "likes": 85,
       "pipeline_tag": "token-classification",
       "lastModified": "2024-10-09T17:55:36.000Z",
@@ -305,5 +305,5 @@
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-17T01:11:57.135Z"
+  "fetchedAt": "2026-12-17T23:14:10.863Z"
 }

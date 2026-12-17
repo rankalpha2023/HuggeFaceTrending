@@ -1,44 +1,44 @@
 {
   "category": "image-text-to-text",
   "sort": "downloads",
-  "totalItems": 55880,
+  "totalItems": 56154,
   "fetchedItems": 30,
   "models": [
     {
       "author": "unsloth",
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
-      "downloads": 33426285,
-      "likes": 4143,
+      "downloads": 34959868,
+      "likes": 4256,
       "pipeline_tag": "image-text-to-text",
       "lastModified": "2026-12-09T11:43:14.000Z",
       "numParameters": 56376690560,
       "repoType": "model"
     },
     {
+      "author": "AtomicChat",
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "downloads": 13846172,
+      "likes": 4198,
+      "pipeline_tag": "image-text-to-text",
+      "lastModified": "2026-12-17T08:11:56.000Z",
+      "numParameters": 26817024,
+      "repoType": "model"
+    },
+    {
       "author": "microsoft",
       "id": "microsoft/Florence-2-base",
-      "downloads": 13523827,
-      "likes": 428,
+      "downloads": 12949176,
+      "likes": 430,
       "pipeline_tag": "image-text-to-text",
       "lastModified": "2025-08-04T17:36:57.000Z",
       "numParameters": 231567705,
       "repoType": "model"
     },
     {
-      "author": "AtomicChat",
-      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "downloads": 13017502,
-      "likes": 4039,
-      "pipeline_tag": "image-text-to-text",
-      "lastModified": "2026-12-14T18:06:28.000Z",
-      "numParameters": 26817024,
-      "repoType": "model"
-    },
-    {
       "author": "unsloth",
       "id": "unsloth/Inkling-2-Mini-GGUF",
-      "downloads": 9278516,
-      "likes": 2313,
+      "downloads": 9758751,
+      "likes": 2320,
       "pipeline_tag": "image-text-to-text",
       "lastModified": "2026-11-23T16:29:50.000Z",
       "numParameters": 26070390272,
@@ -47,8 +47,8 @@
     {
       "author": "unsloth",
       "id": "unsloth/Qwen3.8-Flash-Next-GGUF",
-      "downloads": 8484698,
-      "likes": 1891,
+      "downloads": 8830631,
+      "likes": 1898,
       "pipeline_tag": "image-text-to-text",
       "lastModified": "2026-11-13T10:49:42.000Z",
       "numParameters": 176943899520,
@@ -57,38 +57,38 @@
     {
       "author": "ISTA-DASLab",
       "id": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
-      "downloads": 8354329,
-      "likes": 1277,
+      "downloads": 8435625,
+      "likes": 1279,
       "pipeline_tag": "image-text-to-text",
       "lastModified": "2026-09-29T10:28:23.000Z",
       "numParameters": 176943899520,
       "repoType": "model"
     },
     {
-      "author": "OpenUncensored",
-      "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
-      "downloads": 7538632,
-      "likes": 679,
-      "pipeline_tag": "image-text-to-text",
-      "lastModified": "2026-12-04T05:33:16.000Z",
-      "numParameters": 55518065792,
-      "repoType": "model"
-    },
-    {
       "author": "SC117",
       "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-      "downloads": 7272867,
-      "likes": 1410,
+      "downloads": 7815924,
+      "likes": 1485,
       "pipeline_tag": "image-text-to-text",
       "lastModified": "2026-12-16T04:30:40.000Z",
       "numParameters": 34531328,
       "repoType": "model"
     },
     {
+      "author": "OpenUncensored",
+      "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+      "downloads": 7720794,
+      "likes": 686,
+      "pipeline_tag": "image-text-to-text",
+      "lastModified": "2026-12-04T05:33:16.000Z",
+      "numParameters": 55518065792,
+      "repoType": "model"
+    },
+    {
       "author": "unsloth",
       "id": "unsloth/gemma-4-26B-A4B-it-GGUF",
-      "downloads": 6188503,
-      "likes": 1411,
+      "downloads": 6110273,
+      "likes": 1416,
       "pipeline_tag": "image-text-to-text",
       "lastModified": "2026-07-17T13:00:49.000Z",
       "numParameters": 25233142046,
@@ -97,18 +97,28 @@
     {
       "author": "AtomicChat",
       "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "downloads": 5387618,
-      "likes": 1381,
+      "downloads": 5678240,
+      "likes": 1387,
       "pipeline_tag": "image-text-to-text",
       "lastModified": "2026-12-14T18:06:34.000Z",
       "numParameters": 26070385152,
       "repoType": "model"
     },
     {
+      "author": "ISTA-DASLab",
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "downloads": 5480647,
+      "likes": 2452,
+      "pipeline_tag": "image-text-to-text",
+      "lastModified": "2026-12-16T10:00:54.000Z",
+      "numParameters": 20480458752,
+      "repoType": "model"
+    },
+    {
       "author": "huihui-ai",
       "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
-      "downloads": 5293060,
-      "likes": 2912,
+      "downloads": 5356604,
+      "likes": 2923,
       "pipeline_tag": "image-text-to-text",
       "lastModified": "2026-11-15T22:14:39.000Z",
       "numParameters": 27320697856,
@@ -117,27 +127,17 @@
     {
       "author": "google",
       "id": "google/gemma-4-31B-it",
-      "downloads": 5065676,
-      "likes": 4498,
+      "downloads": 5062967,
+      "likes": 4505,
       "pipeline_tag": "image-text-to-text",
       "lastModified": "2026-07-20T16:42:18.000Z",
       "numParameters": 31273088876,
       "repoType": "model"
     },
     {
-      "author": "ISTA-DASLab",
-      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "downloads": 5044120,
-      "likes": 2367,
-      "pipeline_tag": "image-text-to-text",
-      "lastModified": "2026-12-16T10:00:54.000Z",
-      "numParameters": 20480458752,
-      "repoType": "model"
-    },
-    {
       "author": "synthetic0x",
       "id": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
-      "downloads": 4724956,
+      "downloads": 4994532,
       "likes": 347,
       "pipeline_tag": "image-text-to-text",
       "lastModified": "2026-12-05T04:50:33.000Z",
@@ -147,7 +147,7 @@
     {
       "author": "Qwen",
       "id": "Qwen/Qwen3.8-27B-FP8",
-      "downloads": 4392991,
+      "downloads": 4187304,
       "likes": 991,
       "pipeline_tag": "image-text-to-text",
       "lastModified": "2026-11-07T04:42:31.000Z",
@@ -155,39 +155,49 @@
       "repoType": "model"
     },
     {
-      "author": "Qwen",
-      "id": "Qwen/Qwen3.5-9B",
-      "downloads": 4289804,
-      "likes": 2518,
-      "pipeline_tag": "image-text-to-text",
-      "lastModified": "2026-03-02T00:51:43.000Z",
-      "numParameters": 9653104368,
-      "repoType": "model"
-    },
-    {
       "author": "zai-org",
       "id": "zai-org/GLM-5.3-Flash",
-      "downloads": 4090457,
-      "likes": 3329,
+      "downloads": 3885452,
+      "likes": 3333,
       "pipeline_tag": "image-text-to-text",
       "lastModified": "2026-10-15T06:32:52.000Z",
       "numParameters": 321323031390,
       "repoType": "model"
     },
     {
+      "author": "Qwen",
+      "id": "Qwen/Qwen3.5-9B",
+      "downloads": 3865451,
+      "likes": 2528,
+      "pipeline_tag": "image-text-to-text",
+      "lastModified": "2026-03-02T00:51:43.000Z",
+      "numParameters": 9653104368,
+      "repoType": "model"
+    },
+    {
       "author": "baidu",
       "id": "baidu/Unlimited-OCR",
-      "downloads": 3783686,
-      "likes": 4975,
+      "downloads": 3679529,
+      "likes": 4990,
       "pipeline_tag": "image-text-to-text",
       "lastModified": "2026-12-01T02:19:47.000Z",
       "numParameters": 3336106240,
       "repoType": "model"
     },
     {
+      "author": "Qwen",
+      "id": "Qwen/Qwen3.8-27B",
+      "downloads": 3476499,
+      "likes": 21620,
+      "pipeline_tag": "image-text-to-text",
+      "lastModified": "2026-11-07T04:42:17.000Z",
+      "numParameters": 27781427952,
+      "repoType": "model"
+    },
+    {
       "author": "SC117",
       "id": "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
-      "downloads": 3502094,
+      "downloads": 3475875,
       "likes": 1113,
       "pipeline_tag": "image-text-to-text",
       "lastModified": "2026-12-14T13:05:51.000Z",
@@ -197,8 +207,8 @@
     {
       "author": "Qwen",
       "id": "Qwen/Qwen3.5-4B",
-      "downloads": 3452885,
-      "likes": 1364,
+      "downloads": 3471465,
+      "likes": 1367,
       "pipeline_tag": "image-text-to-text",
       "lastModified": "2026-03-02T00:52:52.000Z",
       "numParameters": 4659865088,
@@ -207,8 +217,8 @@
     {
       "author": "agentionai",
       "id": "agentionai/Qwen3.8-Flash-Next-Gyro-GGUF",
-      "downloads": 3410702,
-      "likes": 291,
+      "downloads": 3466665,
+      "likes": 292,
       "pipeline_tag": "image-text-to-text",
       "lastModified": "2026-12-06T20:26:32.000Z",
       "numParameters": 125743653760,
@@ -217,7 +227,7 @@
     {
       "author": "unsloth",
       "id": "unsloth/Qwen3.6-35B-A3B-MTP-GGUF",
-      "downloads": 3396436,
+      "downloads": 3426745,
       "likes": 1082,
       "pipeline_tag": "image-text-to-text",
       "lastModified": "2026-05-20T08:48:17.000Z",
@@ -225,20 +235,10 @@
       "repoType": "model"
     },
     {
-      "author": "Qwen",
-      "id": "Qwen/Qwen3.6-35B-A3B",
-      "downloads": 3303344,
-      "likes": 3247,
-      "pipeline_tag": "image-text-to-text",
-      "lastModified": "2026-11-07T04:41:52.000Z",
-      "numParameters": 35951822704,
-      "repoType": "model"
-    },
-    {
       "author": "unsloth",
       "id": "unsloth/Qwen3.5-9B-GGUF",
-      "downloads": 3287493,
-      "likes": 1196,
+      "downloads": 3408365,
+      "likes": 1201,
       "pipeline_tag": "image-text-to-text",
       "lastModified": "2026-03-02T14:08:36.000Z",
       "numParameters": 8953803264,
@@ -246,19 +246,39 @@
     },
     {
       "author": "Qwen",
-      "id": "Qwen/Qwen3.8-27B",
-      "downloads": 3226837,
-      "likes": 21591,
+      "id": "Qwen/Qwen3.6-35B-A3B",
+      "downloads": 3311427,
+      "likes": 3249,
       "pipeline_tag": "image-text-to-text",
-      "lastModified": "2026-11-07T04:42:17.000Z",
-      "numParameters": 27781427952,
+      "lastModified": "2026-11-07T04:41:52.000Z",
+      "numParameters": 35951822704,
+      "repoType": "model"
+    },
+    {
+      "author": "Qwen",
+      "id": "Qwen/Qwen3-VL-8B-Instruct",
+      "downloads": 3105375,
+      "likes": 1250,
+      "pipeline_tag": "image-text-to-text",
+      "lastModified": "2025-10-15T16:16:59.000Z",
+      "numParameters": 8767123696,
+      "repoType": "model"
+    },
+    {
+      "author": "ukisai",
+      "id": "ukisai/Swift-1.5-Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
+      "downloads": 3096818,
+      "likes": 311,
+      "pipeline_tag": "image-text-to-text",
+      "lastModified": "2026-11-16T14:36:26.000Z",
+      "numParameters": 176943899520,
       "repoType": "model"
     },
     {
       "author": "google",
       "id": "google/gemma-4-26B-A4B-it",
-      "downloads": 3100319,
-      "likes": 1930,
+      "downloads": 3069039,
+      "likes": 1934,
       "pipeline_tag": "image-text-to-text",
       "lastModified": "2026-07-20T16:42:12.000Z",
       "numParameters": 25805936206,
@@ -266,38 +286,18 @@
     },
     {
       "author": "Qwen",
-      "id": "Qwen/Qwen3-VL-8B-Instruct",
-      "downloads": 3077352,
-      "likes": 1247,
-      "pipeline_tag": "image-text-to-text",
-      "lastModified": "2025-10-15T16:16:59.000Z",
-      "numParameters": 8767123696,
-      "repoType": "model"
-    },
-    {
-      "author": "Qwen",
       "id": "Qwen/Qwen3-VL-8B-Instruct-GGUF",
-      "downloads": 3055076,
-      "likes": 237,
+      "downloads": 3037813,
+      "likes": 240,
       "pipeline_tag": "image-text-to-text",
       "lastModified": "2025-11-01T03:21:00.000Z",
       "numParameters": 8190735360,
       "repoType": "model"
     },
     {
-      "author": "ukisai",
-      "id": "ukisai/Swift-1.5-Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
-      "downloads": 3026476,
-      "likes": 310,
-      "pipeline_tag": "image-text-to-text",
-      "lastModified": "2026-11-16T14:36:26.000Z",
-      "numParameters": 176943899520,
-      "repoType": "model"
-    },
-    {
       "author": "Qwen",
       "id": "Qwen/Qwen2.5-VL-7B-Instruct",
-      "downloads": 2940192,
+      "downloads": 2872934,
       "likes": 1757,
       "pipeline_tag": "image-text-to-text",
       "lastModified": "2025-04-06T16:23:01.000Z",
@@ -305,5 +305,5 @@
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-17T01:11:17.880Z"
+  "fetchedAt": "2026-12-17T23:13:30.596Z"
 }

@@ -1,14 +1,14 @@
 {
   "category": "automatic-speech-recognition",
   "sort": "likes",
-  "totalItems": 42438,
+  "totalItems": 42502,
   "fetchedItems": 30,
   "models": [
     {
       "author": "openai",
       "id": "openai/whisper-large-v3",
-      "downloads": 3180592,
-      "likes": 6564,
+      "downloads": 3175771,
+      "likes": 6571,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2024-08-12T10:20:10.000Z",
       "numParameters": 1543490560,
@@ -17,8 +17,8 @@
     {
       "author": "pyannote",
       "id": "pyannote/speaker-diarization-3.1",
-      "downloads": 5741669,
-      "likes": 6158,
+      "downloads": 5777953,
+      "likes": 6176,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2024-05-10T19:43:23.000Z",
       "numParameters": null,
@@ -27,8 +27,8 @@
     {
       "author": "pyannote",
       "id": "pyannote/speaker-diarization-community-1",
-      "downloads": 4954627,
-      "likes": 5982,
+      "downloads": 4984307,
+      "likes": 6044,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2025-09-29T08:43:24.000Z",
       "numParameters": null,
@@ -37,7 +37,7 @@
     {
       "author": "openai",
       "id": "openai/whisper-large-v3-turbo",
-      "downloads": 4385520,
+      "downloads": 4395258,
       "likes": 3546,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2024-10-04T14:51:11.000Z",
@@ -47,7 +47,7 @@
     {
       "author": "openai",
       "id": "openai/whisper-large-v2",
-      "downloads": 98582,
+      "downloads": 101023,
       "likes": 1821,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2024-02-29T10:57:50.000Z",
@@ -67,7 +67,7 @@
     {
       "author": "microsoft",
       "id": "microsoft/Phi-4-multimodal-instruct",
-      "downloads": 81902,
+      "downloads": 78581,
       "likes": 1620,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2025-12-10T20:18:10.000Z",
@@ -77,8 +77,8 @@
     {
       "author": "nvidia",
       "id": "nvidia/parakeet-tdt-0.6b-v2",
-      "downloads": 123957,
-      "likes": 1591,
+      "downloads": 123724,
+      "likes": 1592,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2026-11-19T22:38:38.000Z",
       "numParameters": null,
@@ -87,7 +87,7 @@
     {
       "author": "pyannote",
       "id": "pyannote/speaker-diarization",
-      "downloads": 644118,
+      "downloads": 663540,
       "likes": 1387,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2024-05-10T19:38:20.000Z",
@@ -97,8 +97,8 @@
     {
       "author": "nvidia",
       "id": "nvidia/parakeet-tdt-0.6b-v3",
-      "downloads": 540750,
-      "likes": 1346,
+      "downloads": 526901,
+      "likes": 1348,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2026-08-05T21:46:17.000Z",
       "numParameters": 627057286,
@@ -107,7 +107,7 @@
     {
       "author": "microsoft",
       "id": "microsoft/VibeVoice-ASR",
-      "downloads": 713371,
+      "downloads": 718274,
       "likes": 1331,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2026-01-27T13:12:22.000Z",
@@ -117,8 +117,8 @@
     {
       "author": "nvidia",
       "id": "nvidia/nemotron-3.5-asr-streaming-0.6b",
-      "downloads": 481169,
-      "likes": 1302,
+      "downloads": 516320,
+      "likes": 1303,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2026-09-10T16:49:07.000Z",
       "numParameters": 637997088,
@@ -127,8 +127,8 @@
     {
       "author": "Qwen",
       "id": "Qwen/Qwen3-ASR-1.7B",
-      "downloads": 2116391,
-      "likes": 1278,
+      "downloads": 2101621,
+      "likes": 1279,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2026-01-30T03:00:12.000Z",
       "numParameters": 2349217408,
@@ -137,8 +137,8 @@
     {
       "author": "CohereLabs",
       "id": "CohereLabs/cohere-transcribe-03-2026",
-      "downloads": 75338,
-      "likes": 1276,
+      "downloads": 78146,
+      "likes": 1277,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2026-12-07T14:19:18.000Z",
       "numParameters": 2065804048,
@@ -147,17 +147,27 @@
     {
       "author": "CohereLabs",
       "id": "CohereLabs/cohere-transcribe-2.0",
-      "downloads": 36710,
-      "likes": 1151,
+      "downloads": 40276,
+      "likes": 1184,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2026-12-14T16:53:16.000Z",
       "numParameters": 2147302279,
       "repoType": "model"
     },
     {
+      "author": "nvidia",
+      "id": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+      "downloads": 67074,
+      "likes": 1047,
+      "pipeline_tag": "automatic-speech-recognition",
+      "lastModified": "2026-12-04T18:21:22.000Z",
+      "numParameters": 33697781029,
+      "repoType": "model"
+    },
+    {
       "author": "mistralai",
       "id": "mistralai/Voxtral-Mini-4B-Realtime-2602",
-      "downloads": 1363215,
+      "downloads": 1400366,
       "likes": 1046,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2026-12-16T10:44:52.000Z",
@@ -165,19 +175,9 @@
       "repoType": "model"
     },
     {
-      "author": "nvidia",
-      "id": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
-      "downloads": 64144,
-      "likes": 1046,
-      "pipeline_tag": "automatic-speech-recognition",
-      "lastModified": "2026-12-04T18:21:22.000Z",
-      "numParameters": 33697781029,
-      "repoType": "model"
-    },
-    {
       "author": "facebook",
       "id": "facebook/seamless-m4t-v2-large",
-      "downloads": 433016,
+      "downloads": 422848,
       "likes": 1033,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2024-01-04T12:48:26.000Z",
@@ -187,8 +187,8 @@
     {
       "author": "Systran",
       "id": "Systran/faster-whisper-large-v3",
-      "downloads": 1888370,
-      "likes": 718,
+      "downloads": 1928588,
+      "likes": 719,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2023-11-23T09:41:12.000Z",
       "numParameters": null,
@@ -197,38 +197,38 @@
     {
       "author": "openai",
       "id": "openai/whisper-small",
-      "downloads": 5485657,
-      "likes": 649,
+      "downloads": 5524636,
+      "likes": 650,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2024-02-29T10:57:38.000Z",
       "numParameters": 241734912,
       "repoType": "model"
     },
     {
-      "author": "nvidia",
-      "id": "nvidia/nemotron-speech-streaming-en-0.6b",
-      "downloads": 64159,
-      "likes": 640,
-      "pipeline_tag": "automatic-speech-recognition",
-      "lastModified": "2026-08-05T21:45:11.000Z",
-      "numParameters": 618084865,
-      "repoType": "model"
-    },
-    {
       "author": "CohereLabs",
       "id": "CohereLabs/cohere-transcribe-2.0-nano",
-      "downloads": 26796,
-      "likes": 640,
+      "downloads": 28665,
+      "likes": 648,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2026-12-14T16:53:17.000Z",
       "numParameters": 456018823,
       "repoType": "model"
     },
     {
+      "author": "nvidia",
+      "id": "nvidia/nemotron-speech-streaming-en-0.6b",
+      "downloads": 61480,
+      "likes": 641,
+      "pipeline_tag": "automatic-speech-recognition",
+      "lastModified": "2026-08-05T21:45:11.000Z",
+      "numParameters": 618084865,
+      "repoType": "model"
+    },
+    {
       "author": "Cactus-Compute",
       "id": "Cactus-Compute/whistle",
-      "downloads": 37150,
-      "likes": 575,
+      "downloads": 36527,
+      "likes": 576,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2026-11-18T15:18:48.000Z",
       "numParameters": null,
@@ -237,7 +237,7 @@
     {
       "author": "openai",
       "id": "openai/whisper-large",
-      "downloads": 8722,
+      "downloads": 8650,
       "likes": 557,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2024-02-29T10:57:46.000Z",
@@ -247,7 +247,7 @@
     {
       "author": "Edge0",
       "id": "Edge0/Audio8-ASR-Infinite",
-      "downloads": 348,
+      "downloads": 337,
       "likes": 533,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2026-09-24T03:39:57.000Z",
@@ -257,7 +257,7 @@
     {
       "author": "FunAudioLLM",
       "id": "FunAudioLLM/SenseVoiceSmall",
-      "downloads": 25830,
+      "downloads": 29867,
       "likes": 521,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2026-12-16T09:32:07.000Z",
@@ -267,7 +267,7 @@
     {
       "author": "distil-whisper",
       "id": "distil-whisper/distil-large-v2",
-      "downloads": 7507,
+      "downloads": 7653,
       "likes": 517,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2026-11-26T12:19:06.000Z",
@@ -287,7 +287,7 @@
     {
       "author": "netease-youdao",
       "id": "netease-youdao/Confucius4-R2T2",
-      "downloads": 33485,
+      "downloads": 33456,
       "likes": 494,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2026-11-06T09:58:18.000Z",
@@ -297,7 +297,7 @@
     {
       "author": "jonatasgrosman",
       "id": "jonatasgrosman/wav2vec2-large-xlsr-53-english",
-      "downloads": 124752,
+      "downloads": 123814,
       "likes": 477,
       "pipeline_tag": "automatic-speech-recognition",
       "lastModified": "2023-03-25T10:56:55.000Z",
@@ -305,5 +305,5 @@
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-17T01:11:02.062Z"
+  "fetchedAt": "2026-12-17T23:13:14.793Z"
 }

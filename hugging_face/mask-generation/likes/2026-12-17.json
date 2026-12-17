@@ -1,14 +1,14 @@
 {
   "category": "mask-generation",
   "sort": "likes",
-  "totalItems": 440,
+  "totalItems": 442,
   "fetchedItems": 30,
   "models": [
     {
       "author": "facebook",
       "id": "facebook/sam3",
-      "downloads": 1161994,
-      "likes": 8873,
+      "downloads": 1139636,
+      "likes": 8946,
       "pipeline_tag": "mask-generation",
       "lastModified": "2025-11-20T22:05:08.000Z",
       "numParameters": 859922360,
@@ -17,8 +17,8 @@
     {
       "author": "facebook",
       "id": "facebook/sam3.1",
-      "downloads": 68104,
-      "likes": 1954,
+      "downloads": 68014,
+      "likes": 1971,
       "pipeline_tag": "mask-generation",
       "lastModified": "2026-03-27T17:40:55.000Z",
       "numParameters": null,
@@ -27,7 +27,7 @@
     {
       "author": "facebook",
       "id": "facebook/sam-vit-huge",
-      "downloads": 209199,
+      "downloads": 208716,
       "likes": 200,
       "pipeline_tag": "mask-generation",
       "lastModified": "2024-01-11T19:23:32.000Z",
@@ -37,8 +37,8 @@
     {
       "author": "facebook",
       "id": "facebook/sam-vit-base",
-      "downloads": 557133,
-      "likes": 176,
+      "downloads": 562367,
+      "likes": 177,
       "pipeline_tag": "mask-generation",
       "lastModified": "2024-01-11T19:23:17.000Z",
       "numParameters": 93735728,
@@ -47,7 +47,7 @@
     {
       "author": "tiiuae",
       "id": "tiiuae/Falcon-Perception",
-      "downloads": 2906,
+      "downloads": 2851,
       "likes": 156,
       "pipeline_tag": "mask-generation",
       "lastModified": "2026-08-20T10:20:58.000Z",
@@ -57,7 +57,7 @@
     {
       "author": "facebook",
       "id": "facebook/sam2.1-hiera-large",
-      "downloads": 403812,
+      "downloads": 399083,
       "likes": 154,
       "pipeline_tag": "mask-generation",
       "lastModified": "2025-08-15T21:19:57.000Z",
@@ -67,7 +67,7 @@
     {
       "author": "facebook",
       "id": "facebook/sam2-hiera-large",
-      "downloads": 16902,
+      "downloads": 16394,
       "likes": 148,
       "pipeline_tag": "mask-generation",
       "lastModified": "2025-08-15T21:22:23.000Z",
@@ -77,7 +77,7 @@
     {
       "author": "finegrain",
       "id": "finegrain/finegrain-box-segmenter",
-      "downloads": 14015,
+      "downloads": 14014,
       "likes": 131,
       "pipeline_tag": "mask-generation",
       "lastModified": "2024-09-11T07:04:37.000Z",
@@ -87,7 +87,7 @@
     {
       "author": "Comfy-Org",
       "id": "Comfy-Org/BiRefNet",
-      "downloads": 476807,
+      "downloads": 489137,
       "likes": 74,
       "pipeline_tag": "mask-generation",
       "lastModified": "2026-10-28T02:38:00.000Z",
@@ -97,7 +97,7 @@
     {
       "author": "yonigozlan",
       "id": "yonigozlan/EdgeTAM-hf",
-      "downloads": 8042,
+      "downloads": 8143,
       "likes": 72,
       "pipeline_tag": "mask-generation",
       "lastModified": "2025-11-06T04:05:20.000Z",
@@ -117,8 +117,8 @@
     {
       "author": "unsloth",
       "id": "unsloth/sam3.1",
-      "downloads": 8245,
-      "likes": 47,
+      "downloads": 8357,
+      "likes": 48,
       "pipeline_tag": "mask-generation",
       "lastModified": "2026-10-20T06:43:36.000Z",
       "numParameters": 840376374,
@@ -137,7 +137,7 @@
     {
       "author": "onnx-community",
       "id": "onnx-community/sam3-tracker-ONNX",
-      "downloads": 1119,
+      "downloads": 1133,
       "likes": 42,
       "pipeline_tag": "mask-generation",
       "lastModified": "2025-11-19T16:24:02.000Z",
@@ -147,7 +147,7 @@
     {
       "author": "OpenIXCLab",
       "id": "OpenIXCLab/SeC-4B",
-      "downloads": 261,
+      "downloads": 267,
       "likes": 38,
       "pipeline_tag": "mask-generation",
       "lastModified": "2025-07-22T02:48:12.000Z",
@@ -155,9 +155,19 @@
       "repoType": "model"
     },
     {
+      "author": "Comfy-Org",
+      "id": "Comfy-Org/BiRefNet-v2",
+      "downloads": 29834,
+      "likes": 36,
+      "pipeline_tag": "mask-generation",
+      "lastModified": "2026-12-09T12:40:33.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "facebook",
       "id": "facebook/sam-vit-large",
-      "downloads": 33696,
+      "downloads": 34456,
       "likes": 35,
       "pipeline_tag": "mask-generation",
       "lastModified": "2024-01-11T19:23:46.000Z",
@@ -167,7 +177,7 @@
     {
       "author": "apple",
       "id": "apple/coreml-sam2-large",
-      "downloads": 58,
+      "downloads": 67,
       "likes": 35,
       "pipeline_tag": "mask-generation",
       "lastModified": "2024-09-13T14:49:30.000Z",
@@ -177,7 +187,7 @@
     {
       "author": "facebook",
       "id": "facebook/sam2.1-hiera-tiny",
-      "downloads": 154391,
+      "downloads": 154623,
       "likes": 34,
       "pipeline_tag": "mask-generation",
       "lastModified": "2025-08-15T21:18:13.000Z",
@@ -185,19 +195,9 @@
       "repoType": "model"
     },
     {
-      "author": "Comfy-Org",
-      "id": "Comfy-Org/BiRefNet-v2",
-      "downloads": 26206,
-      "likes": 34,
-      "pipeline_tag": "mask-generation",
-      "lastModified": "2026-12-09T12:40:33.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "Zigeng",
       "id": "Zigeng/SlimSAM-uniform-77",
-      "downloads": 14730,
+      "downloads": 14810,
       "likes": 32,
       "pipeline_tag": "mask-generation",
       "lastModified": "2024-11-08T07:55:33.000Z",
@@ -207,7 +207,7 @@
     {
       "author": "Xenova",
       "id": "Xenova/slimsam-77-uniform",
-      "downloads": 90005,
+      "downloads": 91146,
       "likes": 31,
       "pipeline_tag": "mask-generation",
       "lastModified": "2026-03-18T23:10:20.000Z",
@@ -217,7 +217,7 @@
     {
       "author": "facebook",
       "id": "facebook/sam2-hiera-tiny",
-      "downloads": 5424,
+      "downloads": 5459,
       "likes": 31,
       "pipeline_tag": "mask-generation",
       "lastModified": "2025-08-15T21:20:41.000Z",
@@ -237,7 +237,7 @@
     {
       "author": "apple",
       "id": "apple/coreml-sam2.1-large",
-      "downloads": 413,
+      "downloads": 447,
       "likes": 25,
       "pipeline_tag": "mask-generation",
       "lastModified": "2024-10-01T11:49:38.000Z",
@@ -247,7 +247,7 @@
     {
       "author": "wanglab",
       "id": "wanglab/medsam-vit-base",
-      "downloads": 14447,
+      "downloads": 13813,
       "likes": 24,
       "pipeline_tag": "mask-generation",
       "lastModified": "2023-05-03T07:03:04.000Z",
@@ -257,7 +257,7 @@
     {
       "author": "facebook",
       "id": "facebook/sam2.1-hiera-small",
-      "downloads": 184330,
+      "downloads": 196211,
       "likes": 23,
       "pipeline_tag": "mask-generation",
       "lastModified": "2025-08-15T21:18:57.000Z",
@@ -267,7 +267,7 @@
     {
       "author": "jadechoghari",
       "id": "jadechoghari/robustsam-vit-huge",
-      "downloads": 47,
+      "downloads": 48,
       "likes": 20,
       "pipeline_tag": "mask-generation",
       "lastModified": "2024-08-16T20:57:16.000Z",
@@ -277,7 +277,7 @@
     {
       "author": "apple",
       "id": "apple/coreml-sam2-tiny",
-      "downloads": 375,
+      "downloads": 391,
       "likes": 20,
       "pipeline_tag": "mask-generation",
       "lastModified": "2024-09-12T10:59:15.000Z",
@@ -287,7 +287,7 @@
     {
       "author": "facebook",
       "id": "facebook/sam2.1-hiera-base-plus",
-      "downloads": 41913,
+      "downloads": 41132,
       "likes": 20,
       "pipeline_tag": "mask-generation",
       "lastModified": "2025-08-15T21:19:27.000Z",
@@ -297,7 +297,7 @@
     {
       "author": "vil-uob",
       "id": "vil-uob/sam3-litetext-s0",
-      "downloads": 3770,
+      "downloads": 3690,
       "likes": 20,
       "pipeline_tag": "mask-generation",
       "lastModified": "2026-05-08T16:09:57.000Z",
@@ -305,5 +305,5 @@
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-17T01:11:27.630Z"
+  "fetchedAt": "2026-12-17T23:13:40.653Z"
 }

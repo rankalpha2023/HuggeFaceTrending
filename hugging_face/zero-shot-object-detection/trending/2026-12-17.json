@@ -5,9 +5,19 @@
   "fetchedItems": 30,
   "models": [
     {
+      "author": "google",
+      "id": "google/owlv2-base-patch16-ensemble",
+      "downloads": 1196415,
+      "likes": 143,
+      "pipeline_tag": "zero-shot-object-detection",
+      "lastModified": "2024-10-31T14:55:13.000Z",
+      "numParameters": 154966791,
+      "repoType": "model"
+    },
+    {
       "author": "IDEA-Research",
       "id": "IDEA-Research/grounding-dino-tiny",
-      "downloads": 617137,
+      "downloads": 620434,
       "likes": 125,
       "pipeline_tag": "zero-shot-object-detection",
       "lastModified": "2024-05-12T09:03:39.000Z",
@@ -15,19 +25,19 @@
       "repoType": "model"
     },
     {
-      "author": "google",
-      "id": "google/owlv2-base-patch16-ensemble",
-      "downloads": 1197972,
-      "likes": 141,
+      "author": "IDEA-Research",
+      "id": "IDEA-Research/grounding-dino-base",
+      "downloads": 1469525,
+      "likes": 223,
       "pipeline_tag": "zero-shot-object-detection",
-      "lastModified": "2024-10-31T14:55:13.000Z",
-      "numParameters": 154966791,
+      "lastModified": "2024-05-12T09:03:22.000Z",
+      "numParameters": 232810880,
       "repoType": "model"
     },
     {
       "author": "openvision",
       "id": "openvision/yoloe26-n-seg",
-      "downloads": 118,
+      "downloads": 152,
       "likes": 4,
       "pipeline_tag": "zero-shot-object-detection",
       "lastModified": "2026-01-15T11:43:58.000Z",
@@ -37,7 +47,7 @@
     {
       "author": "northlight-ai",
       "id": "northlight-ai/owlv2-multilingual-base-patch16-onnx",
-      "downloads": 37,
+      "downloads": 46,
       "likes": 1,
       "pipeline_tag": "zero-shot-object-detection",
       "lastModified": "2026-12-02T22:23:58.000Z",
@@ -47,7 +57,7 @@
     {
       "author": "google",
       "id": "google/owlvit-base-patch32",
-      "downloads": 133838,
+      "downloads": 137929,
       "likes": 152,
       "pipeline_tag": "zero-shot-object-detection",
       "lastModified": "2023-12-12T13:47:41.000Z",
@@ -57,7 +67,7 @@
     {
       "author": "google",
       "id": "google/owlvit-base-patch16",
-      "downloads": 5010,
+      "downloads": 5026,
       "likes": 15,
       "pipeline_tag": "zero-shot-object-detection",
       "lastModified": "2023-12-12T13:41:12.000Z",
@@ -67,7 +77,7 @@
     {
       "author": "google",
       "id": "google/owlvit-large-patch14",
-      "downloads": 2587,
+      "downloads": 2571,
       "likes": 28,
       "pipeline_tag": "zero-shot-object-detection",
       "lastModified": "2023-12-12T13:41:07.000Z",
@@ -77,7 +87,7 @@
     {
       "author": "hf-tiny-model-private",
       "id": "hf-tiny-model-private/tiny-random-OwlViTForObjectDetection",
-      "downloads": 42,
+      "downloads": 43,
       "likes": 0,
       "pipeline_tag": "zero-shot-object-detection",
       "lastModified": "2023-03-29T19:16:07.000Z",
@@ -87,7 +97,7 @@
     {
       "author": "juhi7ag",
       "id": "juhi7ag/idea-model",
-      "downloads": 48,
+      "downloads": 49,
       "likes": 0,
       "pipeline_tag": "zero-shot-object-detection",
       "lastModified": "2023-07-28T11:09:03.000Z",
@@ -95,19 +105,9 @@
       "repoType": "model"
     },
     {
-      "author": "IDEA-Research",
-      "id": "IDEA-Research/grounding-dino-base",
-      "downloads": 1449119,
-      "likes": 222,
-      "pipeline_tag": "zero-shot-object-detection",
-      "lastModified": "2024-05-12T09:03:22.000Z",
-      "numParameters": 232810880,
-      "repoType": "model"
-    },
-    {
       "author": "google",
       "id": "google/owlv2-base-patch16",
-      "downloads": 14651,
+      "downloads": 14283,
       "likes": 34,
       "pipeline_tag": "zero-shot-object-detection",
       "lastModified": "2024-04-15T16:59:02.000Z",
@@ -117,7 +117,7 @@
     {
       "author": "google",
       "id": "google/owlv2-base-patch16-finetuned",
-      "downloads": 82709,
+      "downloads": 83000,
       "likes": 3,
       "pipeline_tag": "zero-shot-object-detection",
       "lastModified": "2024-10-31T14:56:18.000Z",
@@ -127,7 +127,7 @@
     {
       "author": "google",
       "id": "google/owlv2-large-patch14",
-      "downloads": 2184,
+      "downloads": 2214,
       "likes": 10,
       "pipeline_tag": "zero-shot-object-detection",
       "lastModified": "2024-10-31T14:56:11.000Z",
@@ -137,7 +137,7 @@
     {
       "author": "google",
       "id": "google/owlv2-large-patch14-ensemble",
-      "downloads": 69398,
+      "downloads": 68552,
       "likes": 47,
       "pipeline_tag": "zero-shot-object-detection",
       "lastModified": "2024-10-31T14:56:27.000Z",
@@ -147,7 +147,7 @@
     {
       "author": "google",
       "id": "google/owlv2-large-patch14-finetuned",
-      "downloads": 255,
+      "downloads": 262,
       "likes": 7,
       "pipeline_tag": "zero-shot-object-detection",
       "lastModified": "2023-12-12T13:40:36.000Z",
@@ -157,7 +157,7 @@
     {
       "author": "Xenova",
       "id": "Xenova/owlvit-base-patch32",
-      "downloads": 10498,
+      "downloads": 10580,
       "likes": 1,
       "pipeline_tag": "zero-shot-object-detection",
       "lastModified": "2025-07-08T14:38:40.000Z",
@@ -167,7 +167,7 @@
     {
       "author": "Xenova",
       "id": "Xenova/owlvit-base-patch16",
-      "downloads": 158,
+      "downloads": 159,
       "likes": 0,
       "pipeline_tag": "zero-shot-object-detection",
       "lastModified": "2025-07-08T14:38:21.000Z",
@@ -177,7 +177,7 @@
     {
       "author": "Xenova",
       "id": "Xenova/owlvit-large-patch14",
-      "downloads": 98,
+      "downloads": 100,
       "likes": 0,
       "pipeline_tag": "zero-shot-object-detection",
       "lastModified": "2025-07-08T14:38:07.000Z",
@@ -187,7 +187,7 @@
     {
       "author": "fxmarty",
       "id": "fxmarty/owlvit-tiny-non-contiguous-weight",
-      "downloads": 536,
+      "downloads": 560,
       "likes": 0,
       "pipeline_tag": "zero-shot-object-detection",
       "lastModified": "2024-01-16T12:35:42.000Z",
@@ -197,7 +197,7 @@
     {
       "author": "Xenova",
       "id": "Xenova/owlv2-base-patch16-ensemble",
-      "downloads": 3682,
+      "downloads": 3733,
       "likes": 0,
       "pipeline_tag": "zero-shot-object-detection",
       "lastModified": "2025-07-08T14:37:55.000Z",
@@ -207,7 +207,7 @@
     {
       "author": "Xenova",
       "id": "Xenova/owlv2-base-patch16",
-      "downloads": 175,
+      "downloads": 180,
       "likes": 0,
       "pipeline_tag": "zero-shot-object-detection",
       "lastModified": "2025-07-08T14:37:44.000Z",
@@ -217,7 +217,7 @@
     {
       "author": "Xenova",
       "id": "Xenova/owlv2-base-patch16-finetuned",
-      "downloads": 129,
+      "downloads": 134,
       "likes": 0,
       "pipeline_tag": "zero-shot-object-detection",
       "lastModified": "2025-07-08T14:36:54.000Z",
@@ -305,5 +305,5 @@
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-17T01:12:09.041Z"
+  "fetchedAt": "2026-12-17T23:14:23.042Z"
 }

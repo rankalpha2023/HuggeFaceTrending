@@ -1,13 +1,13 @@
 {
   "category": "audio-classification",
   "sort": "trending",
-  "totalItems": 5849,
+  "totalItems": 5854,
   "fetchedItems": 30,
   "models": [
     {
       "author": "FunAudioLLM",
       "id": "FunAudioLLM/Qwen-Audio-3.1-Jev",
-      "downloads": 1827,
+      "downloads": 1936,
       "likes": 133,
       "pipeline_tag": "audio-classification",
       "lastModified": "2026-12-16T13:30:02.000Z",
@@ -15,29 +15,9 @@
       "repoType": "model"
     },
     {
-      "author": "Suraj527",
-      "id": "Suraj527/srota-turn",
-      "downloads": 463,
-      "likes": 9,
-      "pipeline_tag": "audio-classification",
-      "lastModified": "2026-12-16T06:48:57.000Z",
-      "numParameters": 199778562,
-      "repoType": "model"
-    },
-    {
-      "author": "neuphonic",
-      "id": "neuphonic/neudecide",
-      "downloads": 561,
-      "likes": 92,
-      "pipeline_tag": "audio-classification",
-      "lastModified": "2026-10-09T13:41:08.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "FunAudioLLM",
       "id": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
-      "downloads": 3389,
+      "downloads": 3557,
       "likes": 39,
       "pipeline_tag": "audio-classification",
       "lastModified": "2026-12-16T11:27:14.000Z",
@@ -47,7 +27,7 @@
     {
       "author": "PolyAI",
       "id": "PolyAI/Dialog-DCN-1-1.7B",
-      "downloads": 131,
+      "downloads": 193,
       "likes": 6,
       "pipeline_tag": "audio-classification",
       "lastModified": "2026-12-12T15:02:51.000Z",
@@ -55,9 +35,29 @@
       "repoType": "model"
     },
     {
+      "author": "neuphonic",
+      "id": "neuphonic/neudecide",
+      "downloads": 589,
+      "likes": 92,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-10-09T13:41:08.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "desert-ant-labs",
+      "id": "desert-ant-labs/groove",
+      "downloads": 45,
+      "likes": 6,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-16T19:59:41.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "PolyAI",
       "id": "PolyAI/Dialog-DCN-1-7B",
-      "downloads": 263,
+      "downloads": 275,
       "likes": 6,
       "pipeline_tag": "audio-classification",
       "lastModified": "2026-12-14T09:24:29.000Z",
@@ -67,7 +67,7 @@
     {
       "author": "Idiap",
       "id": "Idiap/Optio-Qwen2-Audio-7B",
-      "downloads": 10,
+      "downloads": 28,
       "likes": 4,
       "pipeline_tag": "audio-classification",
       "lastModified": "2026-12-15T11:25:55.000Z",
@@ -75,9 +75,19 @@
       "repoType": "model"
     },
     {
+      "author": "Suraj527",
+      "id": "Suraj527/srota-turn",
+      "downloads": 509,
+      "likes": 9,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-16T06:48:57.000Z",
+      "numParameters": 199778562,
+      "repoType": "model"
+    },
+    {
       "author": "Idiap",
       "id": "Idiap/Optio-Qwen3-Omni-30B-A3B",
-      "downloads": 14,
+      "downloads": 32,
       "likes": 3,
       "pipeline_tag": "audio-classification",
       "lastModified": "2026-12-15T11:12:12.000Z",
@@ -87,7 +97,7 @@
     {
       "author": "sarulab-speech",
       "id": "sarulab-speech/UTMOST",
-      "downloads": 1580,
+      "downloads": 1658,
       "likes": 15,
       "pipeline_tag": "audio-classification",
       "lastModified": "2026-12-03T07:02:47.000Z",
@@ -95,29 +105,9 @@
       "repoType": "model"
     },
     {
-      "author": "decagon-ai",
-      "id": "decagon-ai/Decibel-30B-A3B-v0",
-      "downloads": 519,
-      "likes": 7,
-      "pipeline_tag": "audio-classification",
-      "lastModified": "2026-11-25T21:17:46.000Z",
-      "numParameters": 31719205488,
-      "repoType": "model"
-    },
-    {
-      "author": "desert-ant-labs",
-      "id": "desert-ant-labs/groove",
-      "downloads": 45,
-      "likes": 3,
-      "pipeline_tag": "audio-classification",
-      "lastModified": "2026-12-16T19:59:41.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "thetemirbolatov",
       "id": "thetemirbolatov/kora-v1",
-      "downloads": 118,
+      "downloads": 124,
       "likes": 3,
       "pipeline_tag": "audio-classification",
       "lastModified": "2026-11-28T11:34:39.000Z",
@@ -127,7 +117,7 @@
     {
       "author": "PolyAI",
       "id": "PolyAI/Dialog-DCN-1-30B-A3B",
-      "downloads": 233,
+      "downloads": 241,
       "likes": 2,
       "pipeline_tag": "audio-classification",
       "lastModified": "2026-12-14T09:24:35.000Z",
@@ -137,7 +127,7 @@
     {
       "author": "masterofaudio2077",
       "id": "masterofaudio2077/Lisan_v2_Dialect_Classification",
-      "downloads": 53,
+      "downloads": 65,
       "likes": 2,
       "pipeline_tag": "audio-classification",
       "lastModified": "2026-12-13T20:50:53.000Z",
@@ -147,7 +137,7 @@
     {
       "author": "audeering",
       "id": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
-      "downloads": 259343,
+      "downloads": 262654,
       "likes": 177,
       "pipeline_tag": "audio-classification",
       "lastModified": "2024-09-19T08:07:19.000Z",
@@ -157,8 +147,8 @@
     {
       "author": "laion",
       "id": "laion/clap-htsat-fused",
-      "downloads": 6260607,
-      "likes": 117,
+      "downloads": 6683086,
+      "likes": 118,
       "pipeline_tag": "audio-classification",
       "lastModified": "2026-01-12T00:41:49.000Z",
       "numParameters": 153558316,
@@ -167,7 +157,7 @@
     {
       "author": "m-a-p",
       "id": "m-a-p/MERT-v1-330M",
-      "downloads": 68248,
+      "downloads": 66100,
       "likes": 102,
       "pipeline_tag": "audio-classification",
       "lastModified": "2025-05-25T05:04:41.000Z",
@@ -177,7 +167,7 @@
     {
       "author": "xbgoose",
       "id": "xbgoose/hubert-large-speech-emotion-recognition-russian-dusha-finetuned",
-      "downloads": 167284,
+      "downloads": 167594,
       "likes": 19,
       "pipeline_tag": "audio-classification",
       "lastModified": "2024-04-26T20:07:32.000Z",
@@ -187,7 +177,7 @@
     {
       "author": "facebook",
       "id": "facebook/mms-lid-126",
-      "downloads": 11817,
+      "downloads": 11874,
       "likes": 37,
       "pipeline_tag": "audio-classification",
       "lastModified": "2023-06-13T10:15:48.000Z",
@@ -197,7 +187,7 @@
     {
       "author": "mispeech",
       "id": "mispeech/ced-tiny",
-      "downloads": 14456,
+      "downloads": 14501,
       "likes": 7,
       "pipeline_tag": "audio-classification",
       "lastModified": "2026-03-30T12:32:45.000Z",
@@ -205,29 +195,29 @@
       "repoType": "model"
     },
     {
-      "author": "qualcomm",
-      "id": "qualcomm/YamNet",
-      "downloads": 468,
-      "likes": 8,
+      "author": "shikhar7ssu",
+      "id": "shikhar7ssu/OpenBEATs-ICME",
+      "downloads": 11,
+      "likes": 1,
       "pipeline_tag": "audio-classification",
-      "lastModified": "2026-12-16T00:45:45.000Z",
+      "lastModified": "2026-01-26T13:46:18.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
-      "author": "FireRedTeam",
-      "id": "FireRedTeam/FireRedLID",
-      "downloads": 818,
-      "likes": 30,
+      "author": "shikhar7ssu",
+      "id": "shikhar7ssu/OpenBEATs-ICME-SOUND",
+      "downloads": 13,
+      "likes": 1,
       "pipeline_tag": "audio-classification",
-      "lastModified": "2026-03-13T03:44:22.000Z",
+      "lastModified": "2026-01-26T13:46:31.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
       "author": "aufklarer",
       "id": "aufklarer/Qwen3-ForcedAligner-0.6B-4bit",
-      "downloads": 11589,
+      "downloads": 11532,
       "likes": 2,
       "pipeline_tag": "audio-classification",
       "lastModified": "2026-04-12T08:09:35.000Z",
@@ -247,7 +237,7 @@
     {
       "author": "AbijahKaj",
       "id": "AbijahKaj/whisper-telephony-amd",
-      "downloads": 1695,
+      "downloads": 1707,
       "likes": 5,
       "pipeline_tag": "audio-classification",
       "lastModified": "2026-04-30T14:33:44.000Z",
@@ -257,7 +247,7 @@
     {
       "author": "ahamino",
       "id": "ahamino/wav2vec2-msp-dim-emotion-coreml",
-      "downloads": 5,
+      "downloads": 6,
       "likes": 1,
       "pipeline_tag": "audio-classification",
       "lastModified": "2026-07-03T14:52:26.000Z",
@@ -277,11 +267,21 @@
     {
       "author": "AlphaAvatar",
       "id": "AlphaAvatar/persona-speaker-vector-onnx",
-      "downloads": 55,
+      "downloads": 56,
       "likes": 1,
       "pipeline_tag": "audio-classification",
       "lastModified": "2026-11-11T06:55:24.000Z",
       "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "zencastr",
+      "id": "zencastr/laughter-detection",
+      "downloads": 3364,
+      "likes": 7,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-09-28T21:29:59.000Z",
+      "numParameters": 89974274,
       "repoType": "model"
     },
     {
@@ -297,7 +297,7 @@
     {
       "author": "adimyth",
       "id": "adimyth/indic-smart-turn",
-      "downloads": 46,
+      "downloads": 47,
       "likes": 1,
       "pipeline_tag": "audio-classification",
       "lastModified": "2026-10-13T06:51:00.000Z",
@@ -305,5 +305,5 @@
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-17T01:10:55.039Z"
+  "fetchedAt": "2026-12-17T23:13:07.544Z"
 }

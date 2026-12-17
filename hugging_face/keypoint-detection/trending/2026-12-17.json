@@ -1,34 +1,24 @@
 {
   "category": "keypoint-detection",
   "sort": "trending",
-  "totalItems": 629,
+  "totalItems": 630,
   "fetchedItems": 30,
   "models": [
     {
       "author": "abundancerobots",
       "id": "abundancerobots/orion",
-      "downloads": 92,
-      "likes": 8,
+      "downloads": 115,
+      "likes": 9,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2026-12-10T01:56:11.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
-      "author": "litert-community",
-      "id": "litert-community/MediaPipe-PoseLandmarker-Heavy",
-      "downloads": 5454,
-      "likes": 5,
-      "pipeline_tag": "keypoint-detection",
-      "lastModified": "2026-11-19T20:33:35.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "facebook",
       "id": "facebook/sapiens2-pose-1b",
-      "downloads": 120956,
-      "likes": 14,
+      "downloads": 118958,
+      "likes": 15,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2026-06-10T18:34:31.000Z",
       "numParameters": 1519780164,
@@ -36,21 +26,21 @@
     },
     {
       "author": "litert-community",
-      "id": "litert-community/RTMPose-Hand-LiteRT",
-      "downloads": 165,
-      "likes": 3,
+      "id": "litert-community/MediaPipe-PoseLandmarker-Heavy",
+      "downloads": 5758,
+      "likes": 5,
       "pipeline_tag": "keypoint-detection",
-      "lastModified": "2026-09-08T08:54:26.000Z",
+      "lastModified": "2026-11-19T20:33:35.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
-      "author": "kehong",
-      "id": "kehong/MoCapAnythingV2-weights",
-      "downloads": 0,
-      "likes": 11,
+      "author": "litert-community",
+      "id": "litert-community/RTMPose-Hand-LiteRT",
+      "downloads": 168,
+      "likes": 3,
       "pipeline_tag": "keypoint-detection",
-      "lastModified": "2026-09-04T08:45:27.000Z",
+      "lastModified": "2026-09-08T08:54:26.000Z",
       "numParameters": null,
       "repoType": "model"
     },
@@ -77,7 +67,7 @@
     {
       "author": "triq0",
       "id": "triq0/lifeguard-drone-pose",
-      "downloads": 974,
+      "downloads": 995,
       "likes": 1,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2026-11-30T00:43:31.000Z",
@@ -85,19 +75,9 @@
       "repoType": "model"
     },
     {
-      "author": "dronefreak",
-      "id": "dronefreak/DeepHAR-Human3.6M-3D-Pose",
-      "downloads": 37,
-      "likes": 1,
-      "pipeline_tag": "keypoint-detection",
-      "lastModified": "2026-12-07T18:59:55.000Z",
-      "numParameters": 16721938,
-      "repoType": "model"
-    },
-    {
       "author": "ETH-CVG",
       "id": "ETH-CVG/flexglue",
-      "downloads": 44,
+      "downloads": 47,
       "likes": 1,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2026-12-15T10:39:41.000Z",
@@ -107,7 +87,7 @@
     {
       "author": "mobilint",
       "id": "mobilint/YOLO26l_pose",
-      "downloads": 0,
+      "downloads": 5,
       "likes": 1,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2026-12-16T19:10:00.000Z",
@@ -217,7 +197,7 @@
     {
       "author": "stevenbucaille",
       "id": "stevenbucaille/superpoint",
-      "downloads": 214,
+      "downloads": 252,
       "likes": 2,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2024-09-05T19:42:45.000Z",
@@ -227,7 +207,7 @@
     {
       "author": "qualcomm",
       "id": "qualcomm/HRNetPose",
-      "downloads": 336,
+      "downloads": 340,
       "likes": 10,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2026-12-16T00:45:43.000Z",
@@ -237,7 +217,7 @@
     {
       "author": "qualcomm",
       "id": "qualcomm/LiteHRNet",
-      "downloads": 237,
+      "downloads": 247,
       "likes": 17,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2026-12-16T00:43:50.000Z",
@@ -247,7 +227,7 @@
     {
       "author": "qualcomm",
       "id": "qualcomm/MediaPipe-Pose-Estimation",
-      "downloads": 859,
+      "downloads": 889,
       "likes": 115,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2026-12-16T00:43:23.000Z",
@@ -267,7 +247,7 @@
     {
       "author": "magic-leap-community",
       "id": "magic-leap-community/superpoint",
-      "downloads": 16154,
+      "downloads": 10393,
       "likes": 28,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2025-01-01T19:30:19.000Z",
@@ -287,7 +267,7 @@
     {
       "author": "nielsr",
       "id": "nielsr/vitpose-base-simple",
-      "downloads": 63,
+      "downloads": 61,
       "likes": 1,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2024-08-28T15:49:17.000Z",
@@ -297,13 +277,33 @@
     {
       "author": "qualcomm",
       "id": "qualcomm/Posenet-Mobilenet",
-      "downloads": 70,
+      "downloads": 72,
       "likes": 5,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2026-12-16T00:44:17.000Z",
       "numParameters": null,
       "repoType": "model"
+    },
+    {
+      "author": "nielsr",
+      "id": "nielsr/vitpose-original-checkpoints",
+      "downloads": 0,
+      "likes": 0,
+      "pipeline_tag": "keypoint-detection",
+      "lastModified": "2025-01-12T14:05:44.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "facebook",
+      "id": "facebook/sapiens-pose-1b-torchscript",
+      "downloads": 6653,
+      "likes": 16,
+      "pipeline_tag": "keypoint-detection",
+      "lastModified": "2024-10-07T19:30:42.000Z",
+      "numParameters": null,
+      "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-17T01:11:24.851Z"
+  "fetchedAt": "2026-12-17T23:13:37.789Z"
 }

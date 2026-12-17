@@ -1,14 +1,14 @@
 {
   "category": "audio-text-to-text",
   "sort": "trending",
-  "totalItems": 524,
+  "totalItems": 530,
   "fetchedItems": 30,
   "models": [
     {
       "author": "fishaudio",
       "id": "fishaudio/realtime1-mini-thinker",
-      "downloads": 1128,
-      "likes": 281,
+      "downloads": 1418,
+      "likes": 322,
       "pipeline_tag": "audio-text-to-text",
       "lastModified": "2026-12-14T14:15:02.000Z",
       "numParameters": 36169431552,
@@ -17,8 +17,8 @@
     {
       "author": "salesforce-sovereign-intelligence",
       "id": "salesforce-sovereign-intelligence/SOV-Omni-1-Mini",
-      "downloads": 797,
-      "likes": 154,
+      "downloads": 837,
+      "likes": 156,
       "pipeline_tag": "audio-text-to-text",
       "lastModified": "2026-12-02T23:53:59.000Z",
       "numParameters": 31387279676,
@@ -27,7 +27,7 @@
     {
       "author": "LiquidAI",
       "id": "LiquidAI/d1-Omni-2B",
-      "downloads": 7018,
+      "downloads": 6901,
       "likes": 157,
       "pipeline_tag": "audio-text-to-text",
       "lastModified": "2026-12-02T22:35:40.000Z",
@@ -35,29 +35,29 @@
       "repoType": "model"
     },
     {
-      "author": "LiquidAI",
-      "id": "LiquidAI/d1-Omni-2B-GGUF",
-      "downloads": 152277,
-      "likes": 52,
-      "pipeline_tag": "audio-text-to-text",
-      "lastModified": "2026-11-03T07:42:28.000Z",
-      "numParameters": 1728801600,
-      "repoType": "model"
-    },
-    {
       "author": "ggml-org",
       "id": "ggml-org/Realtime1-Mini-Thinker-GGUF",
-      "downloads": 10854,
-      "likes": 5,
+      "downloads": 17083,
+      "likes": 6,
       "pipeline_tag": "audio-text-to-text",
       "lastModified": "2026-12-15T00:17:28.000Z",
       "numParameters": 34676863616,
       "repoType": "model"
     },
     {
+      "author": "LiquidAI",
+      "id": "LiquidAI/d1-Omni-2B-GGUF",
+      "downloads": 145714,
+      "likes": 54,
+      "pipeline_tag": "audio-text-to-text",
+      "lastModified": "2026-12-17T10:49:38.000Z",
+      "numParameters": 1728801600,
+      "repoType": "model"
+    },
+    {
       "author": "adventists-ai",
       "id": "adventists-ai/DuplexJev-27B",
-      "downloads": 324,
+      "downloads": 369,
       "likes": 8,
       "pipeline_tag": "audio-text-to-text",
       "lastModified": "2026-12-08T06:04:52.000Z",
@@ -65,13 +65,23 @@
       "repoType": "model"
     },
     {
-      "author": "Qwen",
-      "id": "Qwen/Qwen2-Audio-7B-Instruct",
-      "downloads": 142250,
-      "likes": 574,
+      "author": "prithivMLmods",
+      "id": "prithivMLmods/realtime1-mini-thinker-GGUF",
+      "downloads": 5645,
+      "likes": 3,
       "pipeline_tag": "audio-text-to-text",
-      "lastModified": "2025-01-12T02:05:48.000Z",
-      "numParameters": 8397094912,
+      "lastModified": "2026-12-15T15:08:51.000Z",
+      "numParameters": 35521504384,
+      "repoType": "model"
+    },
+    {
+      "author": "nvidia",
+      "id": "nvidia/audio-flamingo-3",
+      "downloads": 290,
+      "likes": 162,
+      "pipeline_tag": "audio-text-to-text",
+      "lastModified": "2025-11-28T20:08:23.000Z",
+      "numParameters": null,
       "repoType": "model"
     },
     {
@@ -87,7 +97,7 @@
     {
       "author": "OpenMOSS-Team",
       "id": "OpenMOSS-Team/MOSS-Audio-8B-Instruct",
-      "downloads": 1973,
+      "downloads": 1964,
       "likes": 61,
       "pipeline_tag": "audio-text-to-text",
       "lastModified": "2026-09-25T07:46:36.000Z",
@@ -97,7 +107,7 @@
     {
       "author": "OpenMOSS-Team",
       "id": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
-      "downloads": 72561,
+      "downloads": 67825,
       "likes": 546,
       "pipeline_tag": "audio-text-to-text",
       "lastModified": "2026-10-31T07:25:28.000Z",
@@ -105,9 +115,19 @@
       "repoType": "model"
     },
     {
+      "author": "m-e-acc",
+      "id": "m-e-acc/platos-ears",
+      "downloads": 0,
+      "likes": 5,
+      "pipeline_tag": "audio-text-to-text",
+      "lastModified": "2026-11-29T22:05:59.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "ElDiabolo",
       "id": "ElDiabolo/BioAcoustics-Gemma-4-E4B-SoundWel",
-      "downloads": 72,
+      "downloads": 75,
       "likes": 2,
       "pipeline_tag": "audio-text-to-text",
       "lastModified": "2026-12-12T00:36:42.000Z",
@@ -117,7 +137,7 @@
     {
       "author": "AXERA-TECH",
       "id": "AXERA-TECH/Babelfish-30B-A3B-AX8860-llama.cpp",
-      "downloads": 35,
+      "downloads": 356,
       "likes": 2,
       "pipeline_tag": "audio-text-to-text",
       "lastModified": "2026-12-16T06:25:40.000Z",
@@ -127,7 +147,7 @@
     {
       "author": "pratikgx",
       "id": "pratikgx/realtime1-mini-thinker-mlx-4bit",
-      "downloads": 150,
+      "downloads": 202,
       "likes": 2,
       "pipeline_tag": "audio-text-to-text",
       "lastModified": "2026-12-14T21:22:50.000Z",
@@ -136,18 +156,8 @@
     },
     {
       "author": "prithivMLmods",
-      "id": "prithivMLmods/realtime1-mini-thinker-GGUF",
-      "downloads": 5504,
-      "likes": 2,
-      "pipeline_tag": "audio-text-to-text",
-      "lastModified": "2026-12-15T15:08:51.000Z",
-      "numParameters": 35521504384,
-      "repoType": "model"
-    },
-    {
-      "author": "prithivMLmods",
       "id": "prithivMLmods/realtime1-mini-thinker-NVFP4",
-      "downloads": 34,
+      "downloads": 55,
       "likes": 2,
       "pipeline_tag": "audio-text-to-text",
       "lastModified": "2026-12-15T15:05:38.000Z",
@@ -157,7 +167,7 @@
     {
       "author": "Qwen",
       "id": "Qwen/Qwen2-Audio-7B",
-      "downloads": 4379,
+      "downloads": 4634,
       "likes": 180,
       "pipeline_tag": "audio-text-to-text",
       "lastModified": "2024-11-20T09:21:08.000Z",
@@ -165,19 +175,19 @@
       "repoType": "model"
     },
     {
-      "author": "sarvamai",
-      "id": "sarvamai/shuka-1",
-      "downloads": 347,
-      "likes": 100,
+      "author": "Qwen",
+      "id": "Qwen/Qwen2-Audio-7B-Instruct",
+      "downloads": 141946,
+      "likes": 574,
       "pipeline_tag": "audio-text-to-text",
-      "lastModified": "2025-03-14T15:56:31.000Z",
-      "numParameters": 8725780480,
+      "lastModified": "2025-01-12T02:05:48.000Z",
+      "numParameters": 8397094912,
       "repoType": "model"
     },
     {
       "author": "fixie-ai",
       "id": "fixie-ai/ultravox-v0_4-llama-3_1-70b",
-      "downloads": 68,
+      "downloads": 69,
       "likes": 5,
       "pipeline_tag": "audio-text-to-text",
       "lastModified": "2025-05-06T23:21:51.000Z",
@@ -187,8 +197,8 @@
     {
       "author": "fixie-ai",
       "id": "fixie-ai/ultravox-v0_4_1-llama-3_1-8b",
-      "downloads": 168,
-      "likes": 100,
+      "downloads": 166,
+      "likes": 99,
       "pipeline_tag": "audio-text-to-text",
       "lastModified": "2025-05-06T23:22:10.000Z",
       "numParameters": 50345984,
@@ -197,7 +207,7 @@
     {
       "author": "FriendliAI",
       "id": "FriendliAI/ultravox-v0_5-llama-3_2-1b",
-      "downloads": 43,
+      "downloads": 40,
       "likes": 1,
       "pipeline_tag": "audio-text-to-text",
       "lastModified": "2025-04-15T03:58:24.000Z",
@@ -207,7 +217,7 @@
     {
       "author": "zhuexe",
       "id": "zhuexe/ultravox-v0_5-llama-3_3-70b-tempfix",
-      "downloads": 31,
+      "downloads": 23,
       "likes": 1,
       "pipeline_tag": "audio-text-to-text",
       "lastModified": "2025-05-02T21:40:04.000Z",
@@ -217,7 +227,7 @@
     {
       "author": "thucdangvan020999",
       "id": "thucdangvan020999/ultravox_llama32_1b_reasoning_finetuning",
-      "downloads": 38,
+      "downloads": 26,
       "likes": 2,
       "pipeline_tag": "audio-text-to-text",
       "lastModified": "2025-05-28T09:19:14.000Z",
@@ -225,19 +235,9 @@
       "repoType": "model"
     },
     {
-      "author": "nvidia",
-      "id": "nvidia/audio-flamingo-3",
-      "downloads": 291,
-      "likes": 161,
-      "pipeline_tag": "audio-text-to-text",
-      "lastModified": "2025-11-28T20:08:23.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "AtAndDev",
       "id": "AtAndDev/UVOX-Qwen3-4B-Instruct-2507",
-      "downloads": 80,
+      "downloads": 81,
       "likes": 1,
       "pipeline_tag": "audio-text-to-text",
       "lastModified": "2025-10-20T19:29:24.000Z",
@@ -247,7 +247,7 @@
     {
       "author": "AtAndDev",
       "id": "AtAndDev/UVOX-5k-Llama-3.2-1B-Instruct",
-      "downloads": 43,
+      "downloads": 74,
       "likes": 1,
       "pipeline_tag": "audio-text-to-text",
       "lastModified": "2025-10-20T19:34:32.000Z",
@@ -257,7 +257,7 @@
     {
       "author": "AtAndDev",
       "id": "AtAndDev/UVOX-90k-Llama-3.2-1B-Instruct",
-      "downloads": 40,
+      "downloads": 73,
       "likes": 1,
       "pipeline_tag": "audio-text-to-text",
       "lastModified": "2025-10-21T12:57:10.000Z",
@@ -267,7 +267,7 @@
     {
       "author": "nvidia",
       "id": "nvidia/music-flamingo-hf",
-      "downloads": 29518,
+      "downloads": 28611,
       "likes": 115,
       "pipeline_tag": "audio-text-to-text",
       "lastModified": "2026-10-05T09:17:01.000Z",
@@ -277,33 +277,33 @@
     {
       "author": "nvidia",
       "id": "nvidia/music-flamingo-2601-hf",
-      "downloads": 4695,
-      "likes": 136,
+      "downloads": 4776,
+      "likes": 135,
       "pipeline_tag": "audio-text-to-text",
       "lastModified": "2026-04-09T15:20:00.000Z",
       "numParameters": 8267215360,
       "repoType": "model"
     },
     {
-      "author": "OpenMOSS-Team",
-      "id": "OpenMOSS-Team/MOSS-Music-8B-Thinking",
-      "downloads": 870,
-      "likes": 50,
+      "author": "stepfun-ai",
+      "id": "stepfun-ai/Step-Audio-R1.1",
+      "downloads": 2612,
+      "likes": 194,
       "pipeline_tag": "audio-text-to-text",
-      "lastModified": "2026-12-03T07:02:22.000Z",
-      "numParameters": 9052463488,
+      "lastModified": "2026-02-14T09:35:25.000Z",
+      "numParameters": 33487033600,
       "repoType": "model"
     },
     {
-      "author": "OpenMOSS-Team",
-      "id": "OpenMOSS-Team/MOSS-Music-8B-Instruct",
-      "downloads": 3661,
-      "likes": 57,
+      "author": "ACE-Music",
+      "id": "ACE-Music/acestep-transcriber",
+      "downloads": 13652,
+      "likes": 67,
       "pipeline_tag": "audio-text-to-text",
-      "lastModified": "2026-12-03T07:04:12.000Z",
-      "numParameters": 9052463488,
+      "lastModified": "2026-02-03T06:33:32.000Z",
+      "numParameters": 10732225408,
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-17T01:10:57.130Z"
+  "fetchedAt": "2026-12-17T23:13:09.700Z"
 }

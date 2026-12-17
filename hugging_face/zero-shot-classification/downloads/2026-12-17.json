@@ -1,14 +1,14 @@
 {
   "category": "zero-shot-classification",
   "sort": "downloads",
-  "totalItems": 1130,
+  "totalItems": 1137,
   "fetchedItems": 30,
   "models": [
     {
       "author": "facebook",
       "id": "facebook/bart-large-mnli",
-      "downloads": 2609593,
-      "likes": 1641,
+      "downloads": 2537450,
+      "likes": 1643,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2023-09-05T14:49:34.000Z",
       "numParameters": 407344133,
@@ -17,7 +17,7 @@
     {
       "author": "MoritzLaurer",
       "id": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
-      "downloads": 738371,
+      "downloads": 739483,
       "likes": 229,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2024-04-11T13:47:27.000Z",
@@ -27,8 +27,8 @@
     {
       "author": "MoritzLaurer",
       "id": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
-      "downloads": 706533,
-      "likes": 406,
+      "downloads": 711238,
+      "likes": 408,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2024-04-11T13:49:19.000Z",
       "numParameters": 278812163,
@@ -37,7 +37,7 @@
     {
       "author": "cross-encoder",
       "id": "cross-encoder/nli-deberta-v3-small",
-      "downloads": 310348,
+      "downloads": 306323,
       "likes": 18,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2025-04-15T08:18:25.000Z",
@@ -47,7 +47,7 @@
     {
       "author": "MoritzLaurer",
       "id": "MoritzLaurer/deberta-v3-large-zeroshot-v2.0",
-      "downloads": 282686,
+      "downloads": 284226,
       "likes": 146,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2024-04-11T13:42:28.000Z",
@@ -57,7 +57,7 @@
     {
       "author": "cross-encoder",
       "id": "cross-encoder/nli-deberta-v3-base",
-      "downloads": 225700,
+      "downloads": 229011,
       "likes": 53,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2025-04-11T09:56:48.000Z",
@@ -67,7 +67,7 @@
     {
       "author": "MoritzLaurer",
       "id": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
-      "downloads": 220730,
+      "downloads": 224787,
       "likes": 331,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2024-01-08T12:37:16.000Z",
@@ -77,8 +77,8 @@
     {
       "author": "HAL-X-AI",
       "id": "HAL-X-AI/THX-02",
-      "downloads": 212502,
-      "likes": 81,
+      "downloads": 201463,
+      "likes": 82,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2026-11-13T17:51:38.000Z",
       "numParameters": 4539265536,
@@ -87,7 +87,7 @@
     {
       "author": "joeddav",
       "id": "joeddav/xlm-roberta-large-xnli",
-      "downloads": 149762,
+      "downloads": 150048,
       "likes": 297,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2024-10-16T21:59:20.000Z",
@@ -97,7 +97,7 @@
     {
       "author": "cross-encoder",
       "id": "cross-encoder/nli-MiniLM2-L6-H768",
-      "downloads": 131274,
+      "downloads": 130498,
       "likes": 16,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2025-04-15T08:00:19.000Z",
@@ -107,8 +107,8 @@
     {
       "author": "typeform",
       "id": "typeform/distilbert-base-uncased-mnli",
-      "downloads": 125197,
-      "likes": 61,
+      "downloads": 125902,
+      "likes": 64,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2023-03-22T08:49:00.000Z",
       "numParameters": 66955779,
@@ -117,7 +117,7 @@
     {
       "author": "MoritzLaurer",
       "id": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
-      "downloads": 73617,
+      "downloads": 72497,
       "likes": 135,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2024-04-11T13:49:10.000Z",
@@ -127,7 +127,7 @@
     {
       "author": "MoritzLaurer",
       "id": "MoritzLaurer/bge-m3-zeroshot-v2.0",
-      "downloads": 50721,
+      "downloads": 48964,
       "likes": 72,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2024-04-22T11:09:02.000Z",
@@ -136,18 +136,8 @@
     },
     {
       "author": "cross-encoder",
-      "id": "cross-encoder/nli-deberta-v3-xsmall",
-      "downloads": 40386,
-      "likes": 7,
-      "pipeline_tag": "zero-shot-classification",
-      "lastModified": "2025-04-11T09:26:22.000Z",
-      "numParameters": 70831619,
-      "repoType": "model"
-    },
-    {
-      "author": "cross-encoder",
       "id": "cross-encoder/nli-deberta-v3-large",
-      "downloads": 40029,
+      "downloads": 39702,
       "likes": 47,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2025-04-15T07:48:35.000Z",
@@ -155,9 +145,19 @@
       "repoType": "model"
     },
     {
+      "author": "cross-encoder",
+      "id": "cross-encoder/nli-deberta-v3-xsmall",
+      "downloads": 39574,
+      "likes": 7,
+      "pipeline_tag": "zero-shot-classification",
+      "lastModified": "2025-04-11T09:26:22.000Z",
+      "numParameters": 70831619,
+      "repoType": "model"
+    },
+    {
       "author": "MoritzLaurer",
       "id": "MoritzLaurer/deberta-v3-base-zeroshot-v2.0",
-      "downloads": 35393,
+      "downloads": 35561,
       "likes": 19,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2024-04-11T13:42:07.000Z",
@@ -167,7 +167,7 @@
     {
       "author": "Xenova",
       "id": "Xenova/nli-deberta-v3-xsmall",
-      "downloads": 32621,
+      "downloads": 33522,
       "likes": 1,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2025-07-14T03:22:06.000Z",
@@ -177,17 +177,17 @@
     {
       "author": "omlab",
       "id": "omlab/VLX-Decide-1.0-2B",
-      "downloads": 28841,
-      "likes": 25,
+      "downloads": 28970,
+      "likes": 26,
       "pipeline_tag": "zero-shot-classification",
-      "lastModified": "2026-12-10T06:39:34.000Z",
+      "lastModified": "2026-12-17T10:23:50.000Z",
       "numParameters": 2213241664,
       "repoType": "model"
     },
     {
       "author": "MoritzLaurer",
       "id": "MoritzLaurer/deberta-v3-xsmall-zeroshot-v1.1-all-33",
-      "downloads": 26457,
+      "downloads": 26901,
       "likes": 11,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2024-05-07T14:42:09.000Z",
@@ -197,7 +197,7 @@
     {
       "author": "cross-encoder",
       "id": "cross-encoder/nli-distilroberta-base",
-      "downloads": 18491,
+      "downloads": 18568,
       "likes": 28,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2025-04-11T09:02:20.000Z",
@@ -207,17 +207,17 @@
     {
       "author": "omlab",
       "id": "omlab/VLX-Decide-1.0-27B",
-      "downloads": 18154,
+      "downloads": 18177,
       "likes": 10,
       "pipeline_tag": "zero-shot-classification",
-      "lastModified": "2026-12-10T06:39:37.000Z",
+      "lastModified": "2026-12-17T10:24:27.000Z",
       "numParameters": 26085330160,
       "repoType": "model"
     },
     {
       "author": "Xenova",
       "id": "Xenova/bart-large-mnli",
-      "downloads": 15701,
+      "downloads": 15416,
       "likes": 6,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2025-07-11T15:52:29.000Z",
@@ -227,7 +227,7 @@
     {
       "author": "cointegrated",
       "id": "cointegrated/rubert-base-cased-nli-threeway",
-      "downloads": 13407,
+      "downloads": 14317,
       "likes": 39,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2024-04-05T09:31:57.000Z",
@@ -237,7 +237,7 @@
     {
       "author": "sileod",
       "id": "sileod/deberta-v3-base-tasksource-nli",
-      "downloads": 13337,
+      "downloads": 13061,
       "likes": 132,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2024-08-13T21:12:51.000Z",
@@ -245,29 +245,9 @@
       "repoType": "model"
     },
     {
-      "author": "MoritzLaurer",
-      "id": "MoritzLaurer/deberta-v3-large-zeroshot-v1.1-all-33",
-      "downloads": 12957,
-      "likes": 58,
-      "pipeline_tag": "zero-shot-classification",
-      "lastModified": "2024-04-01T15:10:33.000Z",
-      "numParameters": 435063810,
-      "repoType": "model"
-    },
-    {
-      "author": "MoritzLaurer",
-      "id": "MoritzLaurer/deberta-v3-base-zeroshot-v1.1-all-33",
-      "downloads": 12793,
-      "likes": 31,
-      "pipeline_tag": "zero-shot-classification",
-      "lastModified": "2024-06-03T10:27:59.000Z",
-      "numParameters": 184423682,
-      "repoType": "model"
-    },
-    {
       "author": "ggml-org",
       "id": "ggml-org/Bespoke-Nimble-9B-v3-GGUF",
-      "downloads": 12759,
+      "downloads": 12729,
       "likes": 12,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2026-10-19T10:57:07.000Z",
@@ -275,9 +255,29 @@
       "repoType": "model"
     },
     {
+      "author": "MoritzLaurer",
+      "id": "MoritzLaurer/deberta-v3-base-zeroshot-v1.1-all-33",
+      "downloads": 12718,
+      "likes": 31,
+      "pipeline_tag": "zero-shot-classification",
+      "lastModified": "2024-06-03T10:27:59.000Z",
+      "numParameters": 184423682,
+      "repoType": "model"
+    },
+    {
+      "author": "MoritzLaurer",
+      "id": "MoritzLaurer/deberta-v3-large-zeroshot-v1.1-all-33",
+      "downloads": 12339,
+      "likes": 58,
+      "pipeline_tag": "zero-shot-classification",
+      "lastModified": "2024-04-01T15:10:33.000Z",
+      "numParameters": 435063810,
+      "repoType": "model"
+    },
+    {
       "author": "Xenova",
       "id": "Xenova/mobilebert-uncased-mnli",
-      "downloads": 12032,
+      "downloads": 12074,
       "likes": 3,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2025-07-11T15:52:15.000Z",
@@ -287,7 +287,7 @@
     {
       "author": "MoritzLaurer",
       "id": "MoritzLaurer/DeBERTa-v3-xsmall-mnli-fever-anli-ling-binary",
-      "downloads": 10890,
+      "downloads": 11079,
       "likes": 7,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2024-04-11T13:48:16.000Z",
@@ -297,7 +297,7 @@
     {
       "author": "MoritzLaurer",
       "id": "MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli",
-      "downloads": 10309,
+      "downloads": 10756,
       "likes": 52,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2024-04-22T11:03:52.000Z",
@@ -305,5 +305,5 @@
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-17T01:12:06.250Z"
+  "fetchedAt": "2026-12-17T23:14:20.181Z"
 }

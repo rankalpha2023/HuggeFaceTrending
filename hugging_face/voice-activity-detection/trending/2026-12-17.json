@@ -1,14 +1,14 @@
 {
   "category": "voice-activity-detection",
   "sort": "trending",
-  "totalItems": 475,
+  "totalItems": 483,
   "fetchedItems": 30,
   "models": [
     {
       "author": "pyannote",
       "id": "pyannote/segmentation-3.0",
-      "downloads": 4083867,
-      "likes": 3133,
+      "downloads": 4105757,
+      "likes": 3138,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2024-05-10T19:35:46.000Z",
       "numParameters": null,
@@ -17,8 +17,8 @@
     {
       "author": "nvidia",
       "id": "nvidia/Nemotron-3-Diarization",
-      "downloads": 205505,
-      "likes": 833,
+      "downloads": 204184,
+      "likes": 834,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2026-11-10T10:42:18.000Z",
       "numParameters": 99226504,
@@ -27,7 +27,7 @@
     {
       "author": "inworld",
       "id": "inworld/sava",
-      "downloads": 3445,
+      "downloads": 3538,
       "likes": 90,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2026-11-14T02:13:43.000Z",
@@ -35,9 +35,19 @@
       "repoType": "model"
     },
     {
+      "author": "tetiai",
+      "id": "tetiai/euphon-vad-r",
+      "downloads": 570,
+      "likes": 5,
+      "pipeline_tag": "voice-activity-detection",
+      "lastModified": "2026-12-17T20:44:31.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "pyannote",
       "id": "pyannote/brouhaha",
-      "downloads": 35541,
+      "downloads": 33873,
       "likes": 39,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2022-11-15T09:10:27.000Z",
@@ -47,31 +57,11 @@
     {
       "author": "FireRedTeam",
       "id": "FireRedTeam/FireRedVAD",
-      "downloads": 2344,
+      "downloads": 2393,
       "likes": 82,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2026-03-13T03:40:54.000Z",
       "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "ai-coustics",
-      "id": "ai-coustics/vad-voice-focus",
-      "downloads": 63350,
-      "likes": 19,
-      "pipeline_tag": "voice-activity-detection",
-      "lastModified": "2026-12-03T13:24:08.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "cloud0day3",
-      "id": "cloud0day3/kuroko",
-      "downloads": 332,
-      "likes": 9,
-      "pipeline_tag": "voice-activity-detection",
-      "lastModified": "2026-12-07T10:54:36.000Z",
-      "numParameters": 14945451,
       "repoType": "model"
     },
     {
@@ -81,26 +71,6 @@
       "likes": 7,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2026-12-02T03:49:59.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "speech-uk",
-      "id": "speech-uk/frame-vad-marblenet-v2.0-ft-uk-ru-en",
-      "downloads": 0,
-      "likes": 2,
-      "pipeline_tag": "voice-activity-detection",
-      "lastModified": "2026-12-09T23:43:57.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "pyannote",
-      "id": "pyannote/segmentation",
-      "downloads": 867719,
-      "likes": 733,
-      "pipeline_tag": "voice-activity-detection",
-      "lastModified": "2024-05-10T19:38:44.000Z",
       "numParameters": null,
       "repoType": "model"
     },
@@ -117,7 +87,7 @@
     {
       "author": "pyannote",
       "id": "pyannote/speaker-diarization-precision",
-      "downloads": 598,
+      "downloads": 584,
       "likes": 32,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2026-09-18T15:47:42.000Z",
@@ -127,7 +97,7 @@
     {
       "author": "videosdk-live",
       "id": "videosdk-live/Namo-Turn-Detector-v1-Turkish",
-      "downloads": 59,
+      "downloads": 56,
       "likes": 1,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2025-10-15T07:39:37.000Z",
@@ -137,7 +107,7 @@
     {
       "author": "BUT-FIT",
       "id": "BUT-FIT/diarizen-wavlm-large-s80-md-v2",
-      "downloads": 1921,
+      "downloads": 1953,
       "likes": 31,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2026-08-31T12:55:56.000Z",
@@ -157,21 +127,11 @@
     {
       "author": "cstr",
       "id": "cstr/marblenet-vad-GGUF",
-      "downloads": 51,
+      "downloads": 54,
       "likes": 3,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2026-04-27T19:34:23.000Z",
       "numParameters": 111378,
-      "repoType": "model"
-    },
-    {
-      "author": "desert-ant-labs",
-      "id": "desert-ant-labs/who",
-      "downloads": 914,
-      "likes": 31,
-      "pipeline_tag": "voice-activity-detection",
-      "lastModified": "2026-12-16T19:59:46.000Z",
-      "numParameters": null,
       "repoType": "model"
     },
     {
@@ -187,7 +147,7 @@
     {
       "author": "loom-ai-org",
       "id": "loom-ai-org/marblenet-vad-v2-loom",
-      "downloads": 44,
+      "downloads": 45,
       "likes": 1,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2026-12-01T23:12:39.000Z",
@@ -195,13 +155,23 @@
       "repoType": "model"
     },
     {
-      "author": "Ranjit",
-      "id": "Ranjit/indic-turn-former",
-      "downloads": 0,
-      "likes": 1,
+      "author": "ai-coustics",
+      "id": "ai-coustics/vad-voice-focus",
+      "downloads": 65802,
+      "likes": 19,
       "pipeline_tag": "voice-activity-detection",
-      "lastModified": "2026-12-05T11:17:41.000Z",
+      "lastModified": "2026-12-03T13:24:08.000Z",
       "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "cloud0day3",
+      "id": "cloud0day3/kuroko",
+      "downloads": 304,
+      "likes": 9,
+      "pipeline_tag": "voice-activity-detection",
+      "lastModified": "2026-12-07T10:54:36.000Z",
+      "numParameters": 14945451,
       "repoType": "model"
     },
     {
@@ -211,16 +181,6 @@
       "likes": 1,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2026-12-10T00:45:51.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "tetiai",
-      "id": "tetiai/euphon-vad-r",
-      "downloads": 541,
-      "likes": 2,
-      "pipeline_tag": "voice-activity-detection",
-      "lastModified": "2026-12-16T14:52:53.000Z",
       "numParameters": null,
       "repoType": "model"
     },
@@ -247,7 +207,7 @@
     {
       "author": "espnet",
       "id": "espnet/Yushi_Ueda_mini_librispeech_diar_train_diar_raw_max_epoch20_valid.acc.best",
-      "downloads": 15,
+      "downloads": 16,
       "likes": 0,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2026-09-18T04:19:14.000Z",
@@ -261,6 +221,16 @@
       "likes": 17,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2020-12-21T22:38:05.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "pyannote",
+      "id": "pyannote/segmentation",
+      "downloads": 886309,
+      "likes": 733,
+      "pipeline_tag": "voice-activity-detection",
+      "lastModified": "2024-05-10T19:38:44.000Z",
       "numParameters": null,
       "repoType": "model"
     },
@@ -287,7 +257,7 @@
     {
       "author": "philschmid",
       "id": "philschmid/pyannote-speaker-diarization-endpoint",
-      "downloads": 46,
+      "downloads": 49,
       "likes": 20,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2022-11-22T07:17:22.000Z",
@@ -297,13 +267,43 @@
     {
       "author": "anilbs",
       "id": "anilbs/segmentation",
-      "downloads": 18,
+      "downloads": 17,
       "likes": 2,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2022-11-01T18:54:22.000Z",
       "numParameters": null,
       "repoType": "model"
+    },
+    {
+      "author": "philschmid",
+      "id": "philschmid/pyannote-segmentation",
+      "downloads": 239,
+      "likes": 10,
+      "pipeline_tag": "voice-activity-detection",
+      "lastModified": "2022-11-08T17:15:47.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "d4data",
+      "id": "d4data/Indian-voice-cloning",
+      "downloads": 0,
+      "likes": 1,
+      "pipeline_tag": "voice-activity-detection",
+      "lastModified": "2023-07-01T16:18:24.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "popcornell",
+      "id": "popcornell/pyannote-segmentation-chime6-mixer6",
+      "downloads": 34,
+      "likes": 1,
+      "pipeline_tag": "voice-activity-detection",
+      "lastModified": "2023-04-04T10:15:41.000Z",
+      "numParameters": null,
+      "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-17T01:12:02.748Z"
+  "fetchedAt": "2026-12-17T23:14:16.640Z"
 }

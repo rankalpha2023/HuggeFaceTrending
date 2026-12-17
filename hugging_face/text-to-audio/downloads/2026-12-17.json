@@ -1,13 +1,13 @@
 {
   "category": "text-to-audio",
   "sort": "downloads",
-  "totalItems": 3910,
+  "totalItems": 3917,
   "fetchedItems": 30,
   "models": [
     {
       "author": "facebook",
       "id": "facebook/musicgen-medium",
-      "downloads": 2010406,
+      "downloads": 2020952,
       "likes": 180,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2023-11-17T15:25:23.000Z",
@@ -17,8 +17,8 @@
     {
       "author": "Comfy-Org",
       "id": "Comfy-Org/ACE-Step-1.5",
-      "downloads": 1259555,
-      "likes": 209,
+      "downloads": 1309098,
+      "likes": 210,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2026-10-28T02:14:02.000Z",
       "numParameters": null,
@@ -27,7 +27,7 @@
     {
       "author": "audio-cpp",
       "id": "audio-cpp/MiniMax-Music3-GGUF",
-      "downloads": 619259,
+      "downloads": 618619,
       "likes": 57,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2026-10-06T03:35:26.000Z",
@@ -37,7 +37,7 @@
     {
       "author": "audio-cpp",
       "id": "audio-cpp/Yue2-3B-GGUF",
-      "downloads": 232564,
+      "downloads": 227694,
       "likes": 111,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2026-12-16T19:50:54.000Z",
@@ -47,7 +47,7 @@
     {
       "author": "audio-cpp",
       "id": "audio-cpp/SoulX-Singer-GGUF",
-      "downloads": 155296,
+      "downloads": 160814,
       "likes": 11,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2026-11-17T00:45:29.000Z",
@@ -57,7 +57,7 @@
     {
       "author": "CaptainArni",
       "id": "CaptainArni/audio.cpp-gguf",
-      "downloads": 149880,
+      "downloads": 149438,
       "likes": 2,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2026-09-05T19:40:26.000Z",
@@ -67,7 +67,7 @@
     {
       "author": "audio-cpp",
       "id": "audio-cpp/Magenta-RealTime-2-GGUF",
-      "downloads": 135451,
+      "downloads": 134814,
       "likes": 0,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2026-10-28T05:36:30.000Z",
@@ -77,8 +77,8 @@
     {
       "author": "ACE-Music",
       "id": "ACE-Music/Ace-Step1.5",
-      "downloads": 125140,
-      "likes": 1027,
+      "downloads": 127391,
+      "likes": 1028,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2026-02-03T11:37:37.000Z",
       "numParameters": null,
@@ -87,7 +87,7 @@
     {
       "author": "facebook",
       "id": "facebook/musicgen-small",
-      "downloads": 106360,
+      "downloads": 109345,
       "likes": 531,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2023-11-17T13:56:10.000Z",
@@ -97,38 +97,38 @@
     {
       "author": "stabilityai",
       "id": "stabilityai/stable-audio-3-medium",
-      "downloads": 104415,
-      "likes": 785,
+      "downloads": 103045,
+      "likes": 795,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2026-10-06T19:37:26.000Z",
       "numParameters": 2305495793,
       "repoType": "model"
     },
     {
-      "author": "goldhub",
-      "id": "goldhub/YuE2-RS-FTW-4.6B",
-      "downloads": 78812,
-      "likes": 418,
-      "pipeline_tag": "text-to-audio",
-      "lastModified": "2026-12-14T05:09:52.000Z",
-      "numParameters": 4637404224,
-      "repoType": "model"
-    },
-    {
       "author": "Comfy-Org",
       "id": "Comfy-Org/ACE-Music-V1-Flash",
-      "downloads": 69087,
-      "likes": 186,
+      "downloads": 95249,
+      "likes": 207,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2026-12-11T19:12:45.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
+      "author": "goldhub",
+      "id": "goldhub/YuE2-RS-FTW-4.6B",
+      "downloads": 89123,
+      "likes": 423,
+      "pipeline_tag": "text-to-audio",
+      "lastModified": "2026-12-14T05:09:52.000Z",
+      "numParameters": 4637404224,
+      "repoType": "model"
+    },
+    {
       "author": "stabilityai",
       "id": "stabilityai/stable-audio-3-small-sfx",
-      "downloads": 67629,
-      "likes": 620,
+      "downloads": 67181,
+      "likes": 629,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2026-10-06T19:37:57.000Z",
       "numParameters": 567573761,
@@ -137,7 +137,7 @@
     {
       "author": "stabilityai",
       "id": "stabilityai/stable-audio-3-optimized",
-      "downloads": 63560,
+      "downloads": 65582,
       "likes": 68,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2026-10-30T00:22:06.000Z",
@@ -147,7 +147,7 @@
     {
       "author": "Comfy-Org",
       "id": "Comfy-Org/ACE-Step",
-      "downloads": 61530,
+      "downloads": 63813,
       "likes": 93,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2026-10-28T02:13:30.000Z",
@@ -155,9 +155,19 @@
       "repoType": "model"
     },
     {
+      "author": "audio-cpp",
+      "id": "audio-cpp/ACE-Music-V1-Flash-GGUF",
+      "downloads": 53234,
+      "likes": 27,
+      "pipeline_tag": "text-to-audio",
+      "lastModified": "2026-12-17T07:08:11.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "google",
       "id": "google/magenta-realtime-2",
-      "downloads": 44109,
+      "downloads": 44886,
       "likes": 285,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2026-12-07T16:31:55.000Z",
@@ -165,19 +175,9 @@
       "repoType": "model"
     },
     {
-      "author": "audio-cpp",
-      "id": "audio-cpp/ACE-Music-V1-Flash-GGUF",
-      "downloads": 42284,
-      "likes": 23,
-      "pipeline_tag": "text-to-audio",
-      "lastModified": "2026-12-16T16:31:04.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "goldhub",
       "id": "goldhub/YuE2-RS-Finetunes",
-      "downloads": 33217,
+      "downloads": 30745,
       "likes": 13,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2026-12-14T06:08:34.000Z",
@@ -187,7 +187,7 @@
     {
       "author": "goldhub",
       "id": "goldhub/Ruach_Studio_Models_v2",
-      "downloads": 27799,
+      "downloads": 28255,
       "likes": 17,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2026-12-10T16:03:22.000Z",
@@ -197,37 +197,17 @@
     {
       "author": "stabilityai",
       "id": "stabilityai/stable-audio-3-small-music",
-      "downloads": 23734,
-      "likes": 309,
+      "downloads": 23873,
+      "likes": 311,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2026-10-06T19:38:31.000Z",
       "numParameters": 567573761,
       "repoType": "model"
     },
     {
-      "author": "stabilityai",
-      "id": "stabilityai/stable-audio-open-1.0",
-      "downloads": 22248,
-      "likes": 2190,
-      "pipeline_tag": "text-to-audio",
-      "lastModified": "2025-06-19T21:53:23.000Z",
-      "numParameters": 1213448210,
-      "repoType": "model"
-    },
-    {
-      "author": "ACE-Music",
-      "id": "ACE-Music/acestep-5Hz-lm-0.6B",
-      "downloads": 21939,
-      "likes": 21,
-      "pipeline_tag": "text-to-audio",
-      "lastModified": "2026-02-03T06:30:22.000Z",
-      "numParameters": 662884352,
-      "repoType": "model"
-    },
-    {
       "author": "scragnog",
       "id": "scragnog/HeartMuLa-GGUF",
-      "downloads": 20849,
+      "downloads": 22904,
       "likes": 0,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2026-11-12T21:40:51.000Z",
@@ -235,19 +215,29 @@
       "repoType": "model"
     },
     {
-      "author": "stabilityai",
-      "id": "stabilityai/stable-audio-open-small",
-      "downloads": 20327,
-      "likes": 414,
+      "author": "ACE-Music",
+      "id": "ACE-Music/acestep-5Hz-lm-0.6B",
+      "downloads": 22317,
+      "likes": 21,
       "pipeline_tag": "text-to-audio",
-      "lastModified": "2026-11-05T19:04:49.000Z",
-      "numParameters": 497239458,
+      "lastModified": "2026-02-03T06:30:22.000Z",
+      "numParameters": 662884352,
+      "repoType": "model"
+    },
+    {
+      "author": "stabilityai",
+      "id": "stabilityai/stable-audio-open-1.0",
+      "downloads": 21630,
+      "likes": 2199,
+      "pipeline_tag": "text-to-audio",
+      "lastModified": "2025-06-19T21:53:23.000Z",
+      "numParameters": 1213448210,
       "repoType": "model"
     },
     {
       "author": "ngquocvinh",
       "id": "ngquocvinh/YuE2-3B-GGUF",
-      "downloads": 19790,
+      "downloads": 19841,
       "likes": 4,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2026-09-13T14:08:01.000Z",
@@ -255,9 +245,19 @@
       "repoType": "model"
     },
     {
+      "author": "stabilityai",
+      "id": "stabilityai/stable-audio-open-small",
+      "downloads": 19318,
+      "likes": 416,
+      "pipeline_tag": "text-to-audio",
+      "lastModified": "2026-11-05T19:04:49.000Z",
+      "numParameters": 497239458,
+      "repoType": "model"
+    },
+    {
       "author": "ACE-Music",
       "id": "ACE-Music/acestep-5Hz-lm-4B",
-      "downloads": 18750,
+      "downloads": 19194,
       "likes": 58,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2026-02-03T06:30:44.000Z",
@@ -267,7 +267,7 @@
     {
       "author": "m-a-p",
       "id": "m-a-p/YuE2-3B",
-      "downloads": 17992,
+      "downloads": 18086,
       "likes": 1245,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2026-10-06T07:30:41.000Z",
@@ -277,7 +277,7 @@
     {
       "author": "scragnog",
       "id": "scragnog/ace-step-1.5-gguf-merge-models",
-      "downloads": 16232,
+      "downloads": 16460,
       "likes": 14,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2026-05-03T08:25:35.000Z",
@@ -287,7 +287,7 @@
     {
       "author": "ckadirt",
       "id": "ckadirt/MiniMax-Music3-GGUF",
-      "downloads": 14409,
+      "downloads": 14834,
       "likes": 0,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2026-09-18T16:11:06.000Z",
@@ -297,7 +297,7 @@
     {
       "author": "ACE-Music",
       "id": "ACE-Music/acestep-v15-xl-sft",
-      "downloads": 14145,
+      "downloads": 14447,
       "likes": 111,
       "pipeline_tag": "text-to-audio",
       "lastModified": "2026-04-07T06:22:59.000Z",
@@ -305,5 +305,5 @@
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-17T01:11:49.492Z"
+  "fetchedAt": "2026-12-17T23:14:02.985Z"
 }

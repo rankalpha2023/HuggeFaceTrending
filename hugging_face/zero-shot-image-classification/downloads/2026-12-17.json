@@ -1,14 +1,14 @@
 {
   "category": "zero-shot-image-classification",
   "sort": "downloads",
-  "totalItems": 2387,
+  "totalItems": 2370,
   "fetchedItems": 30,
   "models": [
     {
       "author": "openai",
       "id": "openai/clip-vit-base-patch32",
-      "downloads": 15613906,
-      "likes": 1061,
+      "downloads": 15562722,
+      "likes": 1063,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2024-02-29T09:45:55.000Z",
       "numParameters": null,
@@ -17,7 +17,7 @@
     {
       "author": "laion",
       "id": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K",
-      "downloads": 6037655,
+      "downloads": 6028935,
       "likes": 146,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2025-01-22T04:41:33.000Z",
@@ -27,7 +27,7 @@
     {
       "author": "openai",
       "id": "openai/clip-vit-large-patch14",
-      "downloads": 5315398,
+      "downloads": 5279074,
       "likes": 2061,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2023-09-15T15:49:35.000Z",
@@ -37,7 +37,7 @@
     {
       "author": "laion",
       "id": "laion/CLIP-ViT-L-14-laion2B-s32B-b82K",
-      "downloads": 2429160,
+      "downloads": 2273095,
       "likes": 72,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2024-01-16T22:57:44.000Z",
@@ -47,7 +47,7 @@
     {
       "author": "google",
       "id": "google/siglip2-giant-opt-patch16-384",
-      "downloads": 2103869,
+      "downloads": 2108523,
       "likes": 51,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2025-02-21T04:03:54.000Z",
@@ -57,7 +57,7 @@
     {
       "author": "laion",
       "id": "laion/CLIP-convnext_base_w-laion2B-s13B-b82K-augreg",
-      "downloads": 1736967,
+      "downloads": 1807882,
       "likes": 9,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2023-04-18T22:05:22.000Z",
@@ -67,7 +67,7 @@
     {
       "author": "openai",
       "id": "openai/clip-vit-base-patch16",
-      "downloads": 1495486,
+      "downloads": 1508057,
       "likes": 168,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2022-10-04T09:42:28.000Z",
@@ -77,8 +77,8 @@
     {
       "author": "google",
       "id": "google/siglip2-base-patch16-224",
-      "downloads": 1432447,
-      "likes": 165,
+      "downloads": 1460981,
+      "likes": 167,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2025-02-21T04:03:35.000Z",
       "numParameters": 375187970,
@@ -87,8 +87,8 @@
     {
       "author": "google",
       "id": "google/siglip-so400m-patch14-384",
-      "downloads": 1107510,
-      "likes": 698,
+      "downloads": 1133715,
+      "likes": 699,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2024-09-26T08:21:46.000Z",
       "numParameters": 877960498,
@@ -97,7 +97,7 @@
     {
       "author": "google",
       "id": "google/siglip2-base-patch16-naflex",
-      "downloads": 1065771,
+      "downloads": 1054749,
       "likes": 45,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2025-02-21T04:04:09.000Z",
@@ -107,7 +107,7 @@
     {
       "author": "google",
       "id": "google/siglip-base-patch16-224",
-      "downloads": 792107,
+      "downloads": 783979,
       "likes": 96,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2024-09-26T08:20:18.000Z",
@@ -115,9 +115,19 @@
       "repoType": "model"
     },
     {
+      "author": "google",
+      "id": "google/siglip2-so400m-patch14-384",
+      "downloads": 606288,
+      "likes": 115,
+      "pipeline_tag": "zero-shot-image-classification",
+      "lastModified": "2025-02-21T04:03:58.000Z",
+      "numParameters": 1136008498,
+      "repoType": "model"
+    },
+    {
       "author": "laion",
       "id": "laion/CLIP-ViT-B-16-laion2B-s34B-b88K",
-      "downloads": 591819,
+      "downloads": 593757,
       "likes": 40,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2023-04-19T18:55:10.000Z",
@@ -126,18 +136,8 @@
     },
     {
       "author": "google",
-      "id": "google/siglip2-so400m-patch14-384",
-      "downloads": 579049,
-      "likes": 114,
-      "pipeline_tag": "zero-shot-image-classification",
-      "lastModified": "2025-02-21T04:03:58.000Z",
-      "numParameters": 1136008498,
-      "repoType": "model"
-    },
-    {
-      "author": "google",
       "id": "google/siglip2-base-patch16-256",
-      "downloads": 539242,
+      "downloads": 539746,
       "likes": 19,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2025-02-21T04:03:37.000Z",
@@ -145,19 +145,9 @@
       "repoType": "model"
     },
     {
-      "author": "google",
-      "id": "google/siglip-base-patch16-384",
-      "downloads": 526912,
-      "likes": 12,
-      "pipeline_tag": "zero-shot-image-classification",
-      "lastModified": "2024-09-26T08:21:51.000Z",
-      "numParameters": 203447810,
-      "repoType": "model"
-    },
-    {
       "author": "laion",
       "id": "laion/CLIP-ViT-H-14-laion2B-s32B-b79K",
-      "downloads": 522097,
+      "downloads": 509463,
       "likes": 502,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2025-01-22T04:38:44.000Z",
@@ -167,7 +157,7 @@
     {
       "author": "openai",
       "id": "openai/clip-vit-large-patch14-336",
-      "downloads": 508472,
+      "downloads": 507508,
       "likes": 310,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2022-10-04T09:41:39.000Z",
@@ -176,8 +166,18 @@
     },
     {
       "author": "google",
+      "id": "google/siglip-base-patch16-384",
+      "downloads": 487109,
+      "likes": 12,
+      "pipeline_tag": "zero-shot-image-classification",
+      "lastModified": "2024-09-26T08:21:51.000Z",
+      "numParameters": 203447810,
+      "repoType": "model"
+    },
+    {
+      "author": "google",
       "id": "google/siglip2-so400m-patch16-256",
-      "downloads": 472416,
+      "downloads": 474214,
       "likes": 7,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2025-02-21T04:04:01.000Z",
@@ -187,7 +187,7 @@
     {
       "author": "timm",
       "id": "timm/ViT-B-16-SigLIP",
-      "downloads": 388933,
+      "downloads": 395424,
       "likes": 40,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2023-10-25T21:58:01.000Z",
@@ -197,7 +197,7 @@
     {
       "author": "Marqo",
       "id": "Marqo/marqo-fashionSigLIP",
-      "downloads": 361242,
+      "downloads": 354888,
       "likes": 104,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2026-02-18T03:34:31.000Z",
@@ -207,7 +207,7 @@
     {
       "author": "patrickjohncyh",
       "id": "patrickjohncyh/fashion-clip",
-      "downloads": 330193,
+      "downloads": 340936,
       "likes": 295,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2024-09-17T15:19:43.000Z",
@@ -217,7 +217,7 @@
     {
       "author": "facebook",
       "id": "facebook/PE-Core-L14-336",
-      "downloads": 311303,
+      "downloads": 314502,
       "likes": 61,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2025-04-30T17:01:35.000Z",
@@ -227,7 +227,7 @@
     {
       "author": "Xenova",
       "id": "Xenova/clip-vit-base-patch32",
-      "downloads": 303749,
+      "downloads": 309032,
       "likes": 24,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2026-10-28T21:01:33.000Z",
@@ -237,7 +237,7 @@
     {
       "author": "OFA-Sys",
       "id": "OFA-Sys/chinese-clip-vit-base-patch16",
-      "downloads": 253402,
+      "downloads": 258367,
       "likes": 136,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2022-12-09T06:10:13.000Z",
@@ -247,7 +247,7 @@
     {
       "author": "imageomics",
       "id": "imageomics/bioclip-2",
-      "downloads": 252941,
+      "downloads": 252824,
       "likes": 44,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2026-05-20T22:06:51.000Z",
@@ -257,7 +257,7 @@
     {
       "author": "timm",
       "id": "timm/ViT-SO400M-16-SigLIP2-384",
-      "downloads": 200871,
+      "downloads": 205010,
       "likes": 5,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2025-02-21T23:31:16.000Z",
@@ -265,19 +265,9 @@
       "repoType": "model"
     },
     {
-      "author": "yuvalkirstain",
-      "id": "yuvalkirstain/PickScore_v1",
-      "downloads": 192571,
-      "likes": 53,
-      "pipeline_tag": "zero-shot-image-classification",
-      "lastModified": "2023-05-08T08:32:12.000Z",
-      "numParameters": 986109774,
-      "repoType": "model"
-    },
-    {
       "author": "google",
       "id": "google/siglip2-base-patch16-512",
-      "downloads": 180817,
+      "downloads": 188291,
       "likes": 53,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2025-02-21T04:03:42.000Z",
@@ -287,7 +277,7 @@
     {
       "author": "Xenova",
       "id": "Xenova/siglip-base-patch16-224",
-      "downloads": 179721,
+      "downloads": 185467,
       "likes": 3,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2025-07-08T14:44:06.000Z",
@@ -295,9 +285,19 @@
       "repoType": "model"
     },
     {
+      "author": "yuvalkirstain",
+      "id": "yuvalkirstain/PickScore_v1",
+      "downloads": 177600,
+      "likes": 53,
+      "pipeline_tag": "zero-shot-image-classification",
+      "lastModified": "2023-05-08T08:32:12.000Z",
+      "numParameters": 986109774,
+      "repoType": "model"
+    },
+    {
       "author": "google",
       "id": "google/siglip2-so400m-patch16-384",
-      "downloads": 177286,
+      "downloads": 174868,
       "likes": 16,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2025-02-21T04:04:04.000Z",
@@ -305,5 +305,5 @@
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-17T01:12:08.333Z"
+  "fetchedAt": "2026-12-17T23:14:22.331Z"
 }

@@ -5,32 +5,22 @@
   "fetchedItems": 30,
   "models": [
     {
-      "author": "facebook",
-      "id": "facebook/grog3d",
-      "downloads": 862,
-      "likes": 463,
-      "pipeline_tag": "image-to-3d",
-      "lastModified": "2026-12-11T13:07:20.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "Comfy-Org",
       "id": "Comfy-Org/Direct3D-v3",
-      "downloads": 47799,
-      "likes": 304,
+      "downloads": 55359,
+      "likes": 318,
       "pipeline_tag": "image-to-3d",
       "lastModified": "2026-12-12T11:23:30.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
-      "author": "wushuang98",
-      "id": "wushuang98/Direct3D-V3",
-      "downloads": 6913,
-      "likes": 209,
+      "author": "facebook",
+      "id": "facebook/grog3d",
+      "downloads": 975,
+      "likes": 491,
       "pipeline_tag": "image-to-3d",
-      "lastModified": "2026-11-28T02:35:32.000Z",
+      "lastModified": "2026-12-11T13:07:20.000Z",
       "numParameters": null,
       "repoType": "model"
     },
@@ -38,19 +28,19 @@
       "author": "apple",
       "id": "apple/FLiTo",
       "downloads": 0,
-      "likes": 51,
+      "likes": 138,
       "pipeline_tag": "image-to-3d",
-      "lastModified": "2026-12-16T22:58:52.000Z",
+      "lastModified": "2026-12-17T07:20:40.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
-      "author": "tencent",
-      "id": "tencent/Hunyuan3D-2.1",
-      "downloads": 177049,
-      "likes": 1501,
+      "author": "wushuang98",
+      "id": "wushuang98/Direct3D-V3",
+      "downloads": 7066,
+      "likes": 238,
       "pipeline_tag": "image-to-3d",
-      "lastModified": "2025-10-17T10:10:42.000Z",
+      "lastModified": "2026-11-28T02:35:32.000Z",
       "numParameters": null,
       "repoType": "model"
     },
@@ -58,7 +48,7 @@
       "author": "Sandflow",
       "id": "Sandflow/dust-research-v1-comfyui",
       "downloads": 0,
-      "likes": 29,
+      "likes": 33,
       "pipeline_tag": "image-to-3d",
       "lastModified": "2026-12-15T07:41:08.000Z",
       "numParameters": null,
@@ -67,57 +57,67 @@
     {
       "author": "stabilityai",
       "id": "stabilityai/stable-fast-3d",
-      "downloads": 1826873,
-      "likes": 1825,
+      "downloads": 1835434,
+      "likes": 1833,
       "pipeline_tag": "image-to-3d",
       "lastModified": "2025-04-08T16:31:08.000Z",
       "numParameters": 1006027436,
       "repoType": "model"
     },
     {
-      "author": "tazmannner",
-      "id": "tazmannner/H3-Image-to-Splat",
-      "downloads": 0,
-      "likes": 97,
+      "author": "tencent",
+      "id": "tencent/Hunyuan3D-2.1",
+      "downloads": 180211,
+      "likes": 1505,
       "pipeline_tag": "image-to-3d",
-      "lastModified": "2026-12-09T15:20:05.000Z",
+      "lastModified": "2025-10-17T10:10:42.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
       "author": "microsoft",
       "id": "microsoft/TRELLIS.2-4B",
-      "downloads": 2659859,
-      "likes": 1649,
+      "downloads": 2678166,
+      "likes": 1654,
       "pipeline_tag": "image-to-3d",
       "lastModified": "2025-12-27T13:21:56.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
+      "author": "tazmannner",
+      "id": "tazmannner/H3-Image-to-Splat",
+      "downloads": 0,
+      "likes": 99,
+      "pipeline_tag": "image-to-3d",
+      "lastModified": "2026-12-09T15:20:05.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "wushuang98",
       "id": "wushuang98/Direct3D-V3-1.1",
-      "downloads": 1532,
-      "likes": 19,
+      "downloads": 1852,
+      "likes": 22,
       "pipeline_tag": "image-to-3d",
       "lastModified": "2026-12-11T09:27:25.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
-      "author": "weikaih",
-      "id": "weikaih/BLIP-3D",
-      "downloads": 536,
-      "likes": 37,
+      "author": "facebook",
+      "id": "facebook/VGGT-1B-Commercial",
+      "downloads": 5049,
+      "likes": 205,
       "pipeline_tag": "image-to-3d",
-      "lastModified": "2026-12-14T20:38:05.000Z",
-      "numParameters": null,
+      "lastModified": "2025-09-17T17:03:56.000Z",
+      "numParameters": 1256537516,
       "repoType": "model"
     },
     {
       "author": "speridlabs",
       "id": "speridlabs/idol",
-      "downloads": 14056,
+      "downloads": 14400,
       "likes": 1935,
       "pipeline_tag": "image-to-3d",
       "lastModified": "2026-10-29T18:17:36.000Z",
@@ -125,32 +125,42 @@
       "repoType": "model"
     },
     {
+      "author": "weikaih",
+      "id": "weikaih/BLIP-3D",
+      "downloads": 577,
+      "likes": 37,
+      "pipeline_tag": "image-to-3d",
+      "lastModified": "2026-12-14T20:38:05.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "stabilityai",
       "id": "stabilityai/stable-point-aware-3d",
-      "downloads": 4525,
-      "likes": 498,
+      "downloads": 4566,
+      "likes": 504,
       "pipeline_tag": "image-to-3d",
       "lastModified": "2025-04-08T16:31:29.000Z",
       "numParameters": 2026349765,
       "repoType": "model"
     },
     {
-      "author": "facebook",
-      "id": "facebook/VGGT-1B-Commercial",
-      "downloads": 5091,
-      "likes": 199,
-      "pipeline_tag": "image-to-3d",
-      "lastModified": "2025-09-17T17:03:56.000Z",
-      "numParameters": 1256537516,
-      "repoType": "model"
-    },
-    {
       "author": "hi3d-official",
       "id": "hi3d-official/Hi3Dv1.0",
       "downloads": 0,
-      "likes": 196,
+      "likes": 197,
       "pipeline_tag": "image-to-3d",
       "lastModified": "2026-11-13T05:01:46.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "hyz317",
+      "id": "hyz317/HairDeck",
+      "downloads": 3622,
+      "likes": 106,
+      "pipeline_tag": "image-to-3d",
+      "lastModified": "2026-11-05T01:40:55.000Z",
       "numParameters": null,
       "repoType": "model"
     },
@@ -167,10 +177,20 @@
     {
       "author": "tencent",
       "id": "tencent/Hunyuan3D-2",
-      "downloads": 496467,
-      "likes": 1887,
+      "downloads": 516397,
+      "likes": 1888,
       "pipeline_tag": "image-to-3d",
       "lastModified": "2025-10-17T10:09:17.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "robbyant",
+      "id": "robbyant/lingbot-map",
+      "downloads": 40793,
+      "likes": 379,
+      "pipeline_tag": "image-to-3d",
+      "lastModified": "2026-12-03T05:51:05.000Z",
       "numParameters": null,
       "repoType": "model"
     },
@@ -185,50 +205,10 @@
       "repoType": "model"
     },
     {
-      "author": "tencent",
-      "id": "tencent/Hunyuan3D-Omni",
-      "downloads": 6925,
-      "likes": 212,
-      "pipeline_tag": "image-to-3d",
-      "lastModified": "2025-10-17T10:13:36.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "robbyant",
-      "id": "robbyant/lingbot-map",
-      "downloads": 40722,
-      "likes": 378,
-      "pipeline_tag": "image-to-3d",
-      "lastModified": "2026-12-03T05:51:05.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "hyz317",
-      "id": "hyz317/HairDeck",
-      "downloads": 3694,
-      "likes": 101,
-      "pipeline_tag": "image-to-3d",
-      "lastModified": "2026-11-05T01:40:55.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "microsoft",
-      "id": "microsoft/TRELLIS-image-large",
-      "downloads": 2231533,
-      "likes": 720,
-      "pipeline_tag": "image-to-3d",
-      "lastModified": "2024-12-06T16:39:24.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "VAST-AI",
       "id": "VAST-AI/TripoSG",
-      "downloads": 18144,
-      "likes": 157,
+      "downloads": 18687,
+      "likes": 159,
       "pipeline_tag": "image-to-3d",
       "lastModified": "2025-03-28T05:08:55.000Z",
       "numParameters": 1439556160,
@@ -237,17 +217,77 @@
     {
       "author": "apple",
       "id": "apple/Sharp",
-      "downloads": 24115,
-      "likes": 439,
+      "downloads": 24592,
+      "likes": 440,
       "pipeline_tag": "image-to-3d",
       "lastModified": "2025-12-18T17:38:39.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
+      "author": "tencent",
+      "id": "tencent/HY-World-2.0",
+      "downloads": 3738,
+      "likes": 537,
+      "pipeline_tag": "image-to-3d",
+      "lastModified": "2026-05-21T03:25:37.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "stabilityai",
+      "id": "stabilityai/TripoSR",
+      "downloads": 581772,
+      "likes": 708,
+      "pipeline_tag": "image-to-3d",
+      "lastModified": "2024-08-09T08:52:03.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "microsoft",
+      "id": "microsoft/TRELLIS-image-large",
+      "downloads": 2243215,
+      "likes": 721,
+      "pipeline_tag": "image-to-3d",
+      "lastModified": "2024-12-06T16:39:24.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "facebook",
+      "id": "facebook/VGGT-1B",
+      "downloads": 860213,
+      "likes": 161,
+      "pipeline_tag": "image-to-3d",
+      "lastModified": "2025-03-17T12:18:15.000Z",
+      "numParameters": 1256537516,
+      "repoType": "model"
+    },
+    {
+      "author": "manycore-research",
+      "id": "manycore-research/SpatialGen-1.0",
+      "downloads": 50,
+      "likes": 46,
+      "pipeline_tag": "image-to-3d",
+      "lastModified": "2025-11-12T11:48:52.000Z",
+      "numParameters": 917221444,
+      "repoType": "model"
+    },
+    {
+      "author": "tencent",
+      "id": "tencent/Hunyuan3D-Omni",
+      "downloads": 6944,
+      "likes": 212,
+      "pipeline_tag": "image-to-3d",
+      "lastModified": "2025-10-17T10:13:36.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "facebook",
       "id": "facebook/ActionMesh",
-      "downloads": 317,
+      "downloads": 315,
       "likes": 44,
       "pipeline_tag": "image-to-3d",
       "lastModified": "2026-12-02T22:22:54.000Z",
@@ -257,53 +297,13 @@
     {
       "author": "nvidia",
       "id": "nvidia/Lyra-2.0",
-      "downloads": 5236,
+      "downloads": 5237,
       "likes": 389,
       "pipeline_tag": "image-to-3d",
       "lastModified": "2026-07-15T21:57:52.000Z",
       "numParameters": null,
       "repoType": "model"
-    },
-    {
-      "author": "tencent",
-      "id": "tencent/HY-World-2.0",
-      "downloads": 3754,
-      "likes": 536,
-      "pipeline_tag": "image-to-3d",
-      "lastModified": "2026-05-21T03:25:37.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "0x4c48",
-      "id": "0x4c48/LATO.2",
-      "downloads": 0,
-      "likes": 35,
-      "pipeline_tag": "image-to-3d",
-      "lastModified": "2026-11-18T08:34:04.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "LocalAI-io",
-      "id": "LocalAI-io/sam-3d-body-dinov3-GGUF",
-      "downloads": 640,
-      "likes": 6,
-      "pipeline_tag": "image-to-3d",
-      "lastModified": "2026-09-21T10:41:30.000Z",
-      "numParameters": 840756496,
-      "repoType": "model"
-    },
-    {
-      "author": "stabilityai",
-      "id": "stabilityai/TripoSR",
-      "downloads": 567180,
-      "likes": 707,
-      "pipeline_tag": "image-to-3d",
-      "lastModified": "2024-08-09T08:52:03.000Z",
-      "numParameters": null,
-      "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-17T01:11:18.582Z"
+  "fetchedAt": "2026-12-17T23:13:31.305Z"
 }

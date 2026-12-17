@@ -1,24 +1,14 @@
 {
   "category": "fill-mask",
   "sort": "trending",
-  "totalItems": 18686,
+  "totalItems": 18687,
   "fetchedItems": 30,
   "models": [
     {
-      "author": "vinai",
-      "id": "vinai/phobert-base",
-      "downloads": 17192,
-      "likes": 71,
-      "pipeline_tag": "fill-mask",
-      "lastModified": "2026-12-11T16:40:28.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "google-bert",
       "id": "google-bert/bert-base-uncased",
-      "downloads": 28081602,
-      "likes": 2850,
+      "downloads": 27509610,
+      "likes": 2851,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-02-19T11:06:12.000Z",
       "numParameters": 110106428,
@@ -26,9 +16,19 @@
     },
     {
       "author": "vinai",
+      "id": "vinai/phobert-base",
+      "downloads": 17052,
+      "likes": 72,
+      "pipeline_tag": "fill-mask",
+      "lastModified": "2026-12-11T16:40:28.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "vinai",
       "id": "vinai/phobert-base-v2",
-      "downloads": 25477,
-      "likes": 44,
+      "downloads": 25751,
+      "likes": 46,
       "pipeline_tag": "fill-mask",
       "lastModified": "2026-12-13T16:31:54.000Z",
       "numParameters": null,
@@ -37,7 +37,7 @@
     {
       "author": "jhu-clsp",
       "id": "jhu-clsp/mmBERT-base",
-      "downloads": 337184,
+      "downloads": 333035,
       "likes": 296,
       "pipeline_tag": "fill-mask",
       "lastModified": "2025-10-07T14:08:42.000Z",
@@ -47,7 +47,7 @@
     {
       "author": "google-bert",
       "id": "google-bert/bert-base-chinese",
-      "downloads": 175048,
+      "downloads": 165544,
       "likes": 1492,
       "pipeline_tag": "fill-mask",
       "lastModified": "2025-07-03T11:58:48.000Z",
@@ -57,7 +57,7 @@
     {
       "author": "FacebookAI",
       "id": "FacebookAI/roberta-base",
-      "downloads": 8735168,
+      "downloads": 9060093,
       "likes": 622,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-02-19T12:39:28.000Z",
@@ -67,7 +67,7 @@
     {
       "author": "microsoft",
       "id": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
-      "downloads": 1665481,
+      "downloads": 1535406,
       "likes": 344,
       "pipeline_tag": "fill-mask",
       "lastModified": "2023-11-06T18:03:43.000Z",
@@ -76,8 +76,18 @@
     },
     {
       "author": "microsoft",
+      "id": "microsoft/deberta-v3-base",
+      "downloads": 1614191,
+      "likes": 465,
+      "pipeline_tag": "fill-mask",
+      "lastModified": "2022-09-22T12:34:19.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "microsoft",
       "id": "microsoft/mdeberta-v3-base",
-      "downloads": 5670896,
+      "downloads": 5706320,
       "likes": 252,
       "pipeline_tag": "fill-mask",
       "lastModified": "2023-04-06T05:32:33.000Z",
@@ -87,7 +97,7 @@
     {
       "author": "answerdotai",
       "id": "answerdotai/ModernBERT-base",
-      "downloads": 2574377,
+      "downloads": 2569385,
       "likes": 1142,
       "pipeline_tag": "fill-mask",
       "lastModified": "2025-01-15T20:11:48.000Z",
@@ -97,7 +107,7 @@
     {
       "author": "jhu-clsp",
       "id": "jhu-clsp/mmBERT-small",
-      "downloads": 57848,
+      "downloads": 56935,
       "likes": 116,
       "pipeline_tag": "fill-mask",
       "lastModified": "2025-10-17T16:06:00.000Z",
@@ -107,7 +117,7 @@
     {
       "author": "google-bert",
       "id": "google-bert/bert-base-multilingual-cased",
-      "downloads": 1653835,
+      "downloads": 1650721,
       "likes": 613,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-02-19T11:05:41.000Z",
@@ -117,7 +127,7 @@
     {
       "author": "almanach",
       "id": "almanach/camembert-base",
-      "downloads": 910211,
+      "downloads": 888922,
       "likes": 110,
       "pipeline_tag": "fill-mask",
       "lastModified": "2025-06-23T14:02:30.000Z",
@@ -127,7 +137,7 @@
     {
       "author": "distilbert",
       "id": "distilbert/distilbert-base-multilingual-cased",
-      "downloads": 437700,
+      "downloads": 435500,
       "likes": 254,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-05-06T13:46:54.000Z",
@@ -135,19 +145,29 @@
       "repoType": "model"
     },
     {
-      "author": "havocy28",
-      "id": "havocy28/VetBERT",
-      "downloads": 82,
-      "likes": 5,
+      "author": "CLTL",
+      "id": "CLTL/MedRoBERTa.nl",
+      "downloads": 1072,
+      "likes": 16,
       "pipeline_tag": "fill-mask",
-      "lastModified": "2026-05-21T22:32:51.000Z",
+      "lastModified": "2025-09-24T07:59:53.000Z",
       "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "alger-ia",
+      "id": "alger-ia/dziribert",
+      "downloads": 1019,
+      "likes": 32,
+      "pipeline_tag": "fill-mask",
+      "lastModified": "2023-03-17T08:45:52.000Z",
+      "numParameters": 124493392,
       "repoType": "model"
     },
     {
       "author": "deepmind",
       "id": "deepmind/language-perceiver",
-      "downloads": 1975,
+      "downloads": 2014,
       "likes": 22,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-04-11T13:36:40.000Z",
@@ -157,7 +177,7 @@
     {
       "author": "deepset",
       "id": "deepset/gbert-base",
-      "downloads": 33980,
+      "downloads": 33458,
       "likes": 45,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-09-26T10:59:09.000Z",
@@ -167,7 +187,7 @@
     {
       "author": "hfl",
       "id": "hfl/chinese-macbert-large",
-      "downloads": 3499,
+      "downloads": 3350,
       "likes": 60,
       "pipeline_tag": "fill-mask",
       "lastModified": "2021-05-19T19:14:18.000Z",
@@ -177,7 +197,7 @@
     {
       "author": "mental",
       "id": "mental/mental-roberta-base",
-      "downloads": 5041,
+      "downloads": 5014,
       "likes": 41,
       "pipeline_tag": "fill-mask",
       "lastModified": "2023-02-27T19:57:07.000Z",
@@ -185,19 +205,9 @@
       "repoType": "model"
     },
     {
-      "author": "microsoft",
-      "id": "microsoft/deberta-v3-base",
-      "downloads": 1646901,
-      "likes": 464,
-      "pipeline_tag": "fill-mask",
-      "lastModified": "2022-09-22T12:34:19.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "FinanceInc",
       "id": "FinanceInc/finbert-pretrain",
-      "downloads": 38,
+      "downloads": 36,
       "likes": 11,
       "pipeline_tag": "fill-mask",
       "lastModified": "2022-07-27T20:43:33.000Z",
@@ -207,7 +217,7 @@
     {
       "author": "biohub",
       "id": "biohub/esm2_t48_15B_UR50D",
-      "downloads": 2260,
+      "downloads": 2262,
       "likes": 33,
       "pipeline_tag": "fill-mask",
       "lastModified": "2022-12-01T18:12:44.000Z",
@@ -215,9 +225,19 @@
       "repoType": "model"
     },
     {
+      "author": "DmitryPogrebnoy",
+      "id": "DmitryPogrebnoy/distilbert-base-russian-cased",
+      "downloads": 31,
+      "likes": 4,
+      "pipeline_tag": "fill-mask",
+      "lastModified": "2022-10-06T19:35:47.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "GerMedBERT",
       "id": "GerMedBERT/medbert-512",
-      "downloads": 486,
+      "downloads": 493,
       "likes": 48,
       "pipeline_tag": "fill-mask",
       "lastModified": "2023-03-27T12:42:37.000Z",
@@ -227,7 +247,7 @@
     {
       "author": "hfl",
       "id": "hfl/minirbt-h256",
-      "downloads": 1224,
+      "downloads": 1248,
       "likes": 11,
       "pipeline_tag": "fill-mask",
       "lastModified": "2022-11-15T02:21:47.000Z",
@@ -237,7 +257,7 @@
     {
       "author": "UBC-NLP",
       "id": "UBC-NLP/serengeti",
-      "downloads": 580,
+      "downloads": 575,
       "likes": 7,
       "pipeline_tag": "fill-mask",
       "lastModified": "2024-02-20T14:43:47.000Z",
@@ -247,7 +267,7 @@
     {
       "author": "UCSD-VA-health",
       "id": "UCSD-VA-health/RadBERT-RoBERTa-4m",
-      "downloads": 709,
+      "downloads": 725,
       "likes": 4,
       "pipeline_tag": "fill-mask",
       "lastModified": "2023-02-06T07:17:41.000Z",
@@ -257,7 +277,7 @@
     {
       "author": "Riksarkivet",
       "id": "Riksarkivet/bert-base-cased-swe-historical",
-      "downloads": 99,
+      "downloads": 95,
       "likes": 5,
       "pipeline_tag": "fill-mask",
       "lastModified": "2023-10-11T12:31:37.000Z",
@@ -267,7 +287,7 @@
     {
       "author": "otmangi",
       "id": "otmangi/MorRoBERTa",
-      "downloads": 17,
+      "downloads": 18,
       "likes": 1,
       "pipeline_tag": "fill-mask",
       "lastModified": "2023-06-12T13:22:13.000Z",
@@ -283,27 +303,7 @@
       "lastModified": "2024-07-08T08:16:26.000Z",
       "numParameters": null,
       "repoType": "model"
-    },
-    {
-      "author": "language-ml-lab",
-      "id": "language-ml-lab/AzerBert",
-      "downloads": 8,
-      "likes": 1,
-      "pipeline_tag": "fill-mask",
-      "lastModified": "2023-09-29T16:20:11.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "Takagi-san",
-      "id": "Takagi-san/SaProt_650M_AF2",
-      "downloads": 82,
-      "likes": 3,
-      "pipeline_tag": "fill-mask",
-      "lastModified": "2023-09-26T15:24:16.000Z",
-      "numParameters": null,
-      "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-17T01:11:07.972Z"
+  "fetchedAt": "2026-12-17T23:13:20.547Z"
 }

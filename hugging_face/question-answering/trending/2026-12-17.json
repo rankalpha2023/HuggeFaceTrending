@@ -1,14 +1,14 @@
 {
   "category": "question-answering",
   "sort": "trending",
-  "totalItems": 14449,
+  "totalItems": 14451,
   "fetchedItems": 30,
   "models": [
     {
       "author": "OVHaiLLM",
       "id": "OVHaiLLM/Qwen-Open-Finance-R-8B",
-      "downloads": 95,
-      "likes": 23,
+      "downloads": 84,
+      "likes": 25,
       "pipeline_tag": "question-answering",
       "lastModified": "2025-11-03T16:56:54.000Z",
       "numParameters": 8190735360,
@@ -17,7 +17,7 @@
     {
       "author": "nlpai-lab",
       "id": "nlpai-lab/LEAN-large",
-      "downloads": 205,
+      "downloads": 211,
       "likes": 17,
       "pipeline_tag": "question-answering",
       "lastModified": "2026-12-07T11:10:11.000Z",
@@ -27,7 +27,7 @@
     {
       "author": "deepset",
       "id": "deepset/roberta-base-squad2",
-      "downloads": 326512,
+      "downloads": 326218,
       "likes": 964,
       "pipeline_tag": "question-answering",
       "lastModified": "2024-09-24T15:48:47.000Z",
@@ -37,7 +37,7 @@
     {
       "author": "timpal0l",
       "id": "timpal0l/mdeberta-v3-base-squad2",
-      "downloads": 20470,
+      "downloads": 20542,
       "likes": 261,
       "pipeline_tag": "question-answering",
       "lastModified": "2024-11-26T17:14:50.000Z",
@@ -87,7 +87,7 @@
     {
       "author": "MilyaShams",
       "id": "MilyaShams/rubert-russian-qa-sberquad",
-      "downloads": 203,
+      "downloads": 206,
       "likes": 1,
       "pipeline_tag": "question-answering",
       "lastModified": "2024-10-04T14:58:31.000Z",
@@ -97,7 +97,7 @@
     {
       "author": "FreedomIntelligence",
       "id": "FreedomIntelligence/Apollo-MoE-0.5B",
-      "downloads": 68,
+      "downloads": 66,
       "likes": 4,
       "pipeline_tag": "question-answering",
       "lastModified": "2024-11-20T03:38:43.000Z",
@@ -105,9 +105,19 @@
       "repoType": "model"
     },
     {
+      "author": "FreedomIntelligence",
+      "id": "FreedomIntelligence/Apollo2-0.5B",
+      "downloads": 116,
+      "likes": 2,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2024-11-20T03:44:01.000Z",
+      "numParameters": 630167424,
+      "repoType": "model"
+    },
+    {
       "author": "mradermacher",
       "id": "mradermacher/PersianSciQA-LLaMA-13B-GGUF",
-      "downloads": 3878,
+      "downloads": 3889,
       "likes": 1,
       "pipeline_tag": "question-answering",
       "lastModified": "2025-09-03T01:22:08.000Z",
@@ -117,7 +127,7 @@
     {
       "author": "OVHaiLLM",
       "id": "OVHaiLLM/Llama-Open-Finance-8B",
-      "downloads": 70,
+      "downloads": 74,
       "likes": 51,
       "pipeline_tag": "question-answering",
       "lastModified": "2025-11-03T17:13:28.000Z",
@@ -127,7 +137,7 @@
     {
       "author": "tetiai",
       "id": "tetiai/dynamic-engram-350m",
-      "downloads": 15,
+      "downloads": 19,
       "likes": 1,
       "pipeline_tag": "question-answering",
       "lastModified": "2026-10-30T11:49:46.000Z",
@@ -137,7 +147,7 @@
     {
       "author": "BunkerOfficial",
       "id": "BunkerOfficial/Fern-LS3",
-      "downloads": 131,
+      "downloads": 135,
       "likes": 1,
       "pipeline_tag": "question-answering",
       "lastModified": "2026-12-14T17:38:47.000Z",
@@ -147,7 +157,7 @@
     {
       "author": "google-bert",
       "id": "google-bert/bert-large-cased-whole-word-masking-finetuned-squad",
-      "downloads": 50686,
+      "downloads": 51555,
       "likes": 3,
       "pipeline_tag": "question-answering",
       "lastModified": "2024-02-19T11:06:38.000Z",
@@ -157,7 +167,7 @@
     {
       "author": "google-bert",
       "id": "google-bert/bert-large-uncased-whole-word-masking-finetuned-squad",
-      "downloads": 23390,
+      "downloads": 23206,
       "likes": 193,
       "pipeline_tag": "question-answering",
       "lastModified": "2024-02-19T11:08:45.000Z",
@@ -167,7 +177,7 @@
     {
       "author": "distilbert",
       "id": "distilbert/distilbert-base-cased-distilled-squad",
-      "downloads": 111261,
+      "downloads": 110819,
       "likes": 281,
       "pipeline_tag": "question-answering",
       "lastModified": "2024-05-06T13:46:31.000Z",
@@ -177,7 +187,7 @@
     {
       "author": "distilbert",
       "id": "distilbert/distilbert-base-uncased-distilled-squad",
-      "downloads": 19813,
+      "downloads": 20064,
       "likes": 124,
       "pipeline_tag": "question-answering",
       "lastModified": "2024-05-06T13:46:39.000Z",
@@ -197,7 +207,7 @@
     {
       "author": "AdapterHub",
       "id": "AdapterHub/bert-base-uncased-pf-cq",
-      "downloads": 12,
+      "downloads": 11,
       "likes": 0,
       "pipeline_tag": "question-answering",
       "lastModified": "2021-11-15T10:31:36.000Z",
@@ -227,7 +237,7 @@
     {
       "author": "AdapterHub",
       "id": "AdapterHub/bert-base-uncased-pf-duorc_s",
-      "downloads": 12,
+      "downloads": 13,
       "likes": 0,
       "pipeline_tag": "question-answering",
       "lastModified": "2021-11-15T10:32:00.000Z",
@@ -267,7 +277,7 @@
     {
       "author": "AdapterHub",
       "id": "AdapterHub/bert-base-uncased-pf-squad",
-      "downloads": 11,
+      "downloads": 10,
       "likes": 2,
       "pipeline_tag": "question-answering",
       "lastModified": "2021-11-15T10:35:16.000Z",
@@ -277,7 +287,7 @@
     {
       "author": "AdapterHub",
       "id": "AdapterHub/bert-base-uncased-pf-squad_v2",
-      "downloads": 14,
+      "downloads": 15,
       "likes": 0,
       "pipeline_tag": "question-answering",
       "lastModified": "2021-11-15T10:35:24.000Z",
@@ -287,23 +297,13 @@
     {
       "author": "AdapterHub",
       "id": "AdapterHub/bert-base-uncased-pf-wikihop",
-      "downloads": 5,
+      "downloads": 6,
       "likes": 0,
       "pipeline_tag": "question-answering",
       "lastModified": "2021-11-15T10:36:28.000Z",
       "numParameters": null,
       "repoType": "model"
-    },
-    {
-      "author": "AdapterHub",
-      "id": "AdapterHub/roberta-base-pf-comqa",
-      "downloads": 8,
-      "likes": 1,
-      "pipeline_tag": "question-answering",
-      "lastModified": "2021-11-15T10:37:28.000Z",
-      "numParameters": null,
-      "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-17T01:11:31.119Z"
+  "fetchedAt": "2026-12-17T23:13:44.282Z"
 }

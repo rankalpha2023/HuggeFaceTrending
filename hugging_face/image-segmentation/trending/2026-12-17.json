@@ -1,13 +1,13 @@
 {
   "category": "image-segmentation",
   "sort": "trending",
-  "totalItems": 4687,
+  "totalItems": 4704,
   "fetchedItems": 30,
   "models": [
     {
       "author": "PramaLLC",
       "id": "PramaLLC/BEN3",
-      "downloads": 2616,
+      "downloads": 2666,
       "likes": 559,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-12-10T12:22:08.000Z",
@@ -15,59 +15,59 @@
       "repoType": "model"
     },
     {
+      "author": "gatienc",
+      "id": "gatienc/MOSS",
+      "downloads": 0,
+      "likes": 9,
+      "pipeline_tag": "image-segmentation",
+      "lastModified": "2026-12-17T16:34:56.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "briaai",
       "id": "briaai/RMBG-3.0",
-      "downloads": 1051,
-      "likes": 241,
+      "downloads": 1035,
+      "likes": 242,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-11-17T16:17:07.000Z",
       "numParameters": 8127342213,
       "repoType": "model"
     },
     {
-      "author": "gatienc",
-      "id": "gatienc/MOSS",
-      "downloads": 0,
-      "likes": 8,
-      "pipeline_tag": "image-segmentation",
-      "lastModified": "2026-12-07T21:25:49.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "briaai",
       "id": "briaai/RMBG-2.0",
-      "downloads": 305090,
-      "likes": 1721,
+      "downloads": 295463,
+      "likes": 1725,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-11-16T17:02:39.000Z",
       "numParameters": 220700242,
       "repoType": "model"
     },
     {
-      "author": "briaai",
-      "id": "briaai/RMBG-1.4",
-      "downloads": 207078,
-      "likes": 2063,
-      "pipeline_tag": "image-segmentation",
-      "lastModified": "2026-11-16T17:50:57.000Z",
-      "numParameters": 44075590,
-      "repoType": "model"
-    },
-    {
       "author": "nvidia",
       "id": "nvidia/scenefields",
       "downloads": 0,
-      "likes": 5,
+      "likes": 6,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-12-12T21:00:43.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
+      "author": "briaai",
+      "id": "briaai/RMBG-1.4",
+      "downloads": 200909,
+      "likes": 2065,
+      "pipeline_tag": "image-segmentation",
+      "lastModified": "2026-11-16T17:50:57.000Z",
+      "numParameters": 44075590,
+      "repoType": "model"
+    },
+    {
       "author": "ZhengPeng7",
       "id": "ZhengPeng7/BiRefNet-V2-DIS5K",
-      "downloads": 1079,
+      "downloads": 1225,
       "likes": 10,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-12-15T16:39:29.000Z",
@@ -75,19 +75,29 @@
       "repoType": "model"
     },
     {
-      "author": "Alissonerdx",
-      "id": "Alissonerdx/SuperSAM",
-      "downloads": 0,
-      "likes": 10,
+      "author": "jonathandinu",
+      "id": "jonathandinu/face-parsing",
+      "downloads": 168820,
+      "likes": 232,
       "pipeline_tag": "image-segmentation",
-      "lastModified": "2026-12-09T14:26:21.000Z",
+      "lastModified": "2026-11-20T01:32:04.000Z",
+      "numParameters": 84609491,
+      "repoType": "model"
+    },
+    {
+      "author": "MIC-DKFZ",
+      "id": "MIC-DKFZ/nnInteractive",
+      "downloads": 0,
+      "likes": 18,
+      "pipeline_tag": "image-segmentation",
+      "lastModified": "2026-12-16T17:35:44.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
       "author": "PaddlePaddle",
       "id": "PaddlePaddle/PP-DocLayoutV3",
-      "downloads": 30085,
+      "downloads": 29851,
       "likes": 130,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-09-30T04:59:24.000Z",
@@ -117,7 +127,7 @@
     {
       "author": "briaai",
       "id": "briaai/RMBG-3.0-Comfy",
-      "downloads": 193878,
+      "downloads": 200548,
       "likes": 47,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-11-18T19:32:50.000Z",
@@ -127,7 +137,7 @@
     {
       "author": "StudioYebisu-ship-it",
       "id": "StudioYebisu-ship-it/BEN3-safetensors-ComfyUI",
-      "downloads": 326,
+      "downloads": 331,
       "likes": 98,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-12-08T01:49:38.000Z",
@@ -137,7 +147,7 @@
     {
       "author": "Project-Daedalus-Open",
       "id": "Project-Daedalus-Open/fursuit-head-seg",
-      "downloads": 90,
+      "downloads": 97,
       "likes": 2,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-12-11T16:47:27.000Z",
@@ -165,19 +175,9 @@
       "repoType": "model"
     },
     {
-      "author": "jonathandinu",
-      "id": "jonathandinu/face-parsing",
-      "downloads": 158343,
-      "likes": 231,
-      "pipeline_tag": "image-segmentation",
-      "lastModified": "2026-11-20T01:32:04.000Z",
-      "numParameters": 84609491,
-      "repoType": "model"
-    },
-    {
       "author": "mattmdjaga",
       "id": "mattmdjaga/segformer_b2_clothes",
-      "downloads": 988234,
+      "downloads": 1050438,
       "likes": 518,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2025-09-19T07:21:11.000Z",
@@ -187,7 +187,7 @@
     {
       "author": "openmmlab",
       "id": "openmmlab/upernet-swin-large",
-      "downloads": 19330,
+      "downloads": 19398,
       "likes": 2,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2023-04-24T09:48:31.000Z",
@@ -195,19 +195,19 @@
       "repoType": "model"
     },
     {
-      "author": "thiagohersan",
-      "id": "thiagohersan/maskformer-satellite-trees",
-      "downloads": 9,
-      "likes": 23,
+      "author": "ZhengPeng7",
+      "id": "ZhengPeng7/BiRefNet-portrait",
+      "downloads": 34698,
+      "likes": 20,
       "pipeline_tag": "image-segmentation",
-      "lastModified": "2023-04-05T19:40:19.000Z",
-      "numParameters": null,
+      "lastModified": "2026-08-29T11:40:22.000Z",
+      "numParameters": 220700242,
       "repoType": "model"
     },
     {
       "author": "restor",
       "id": "restor/tcd-segformer-mit-b0",
-      "downloads": 362,
+      "downloads": 372,
       "likes": 4,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2024-07-03T13:44:58.000Z",
@@ -215,19 +215,19 @@
       "repoType": "model"
     },
     {
-      "author": "restor",
-      "id": "restor/tcd-mask-rcnn-r50",
-      "downloads": 47,
-      "likes": 2,
+      "author": "ZhengPeng7",
+      "id": "ZhengPeng7/BiRefNet",
+      "downloads": 744418,
+      "likes": 695,
       "pipeline_tag": "image-segmentation",
-      "lastModified": "2024-07-03T13:50:42.000Z",
-      "numParameters": null,
+      "lastModified": "2026-02-04T22:43:55.000Z",
+      "numParameters": 220700242,
       "repoType": "model"
     },
     {
       "author": "kitsumed",
       "id": "kitsumed/yolov8m_seg-speech-bubble",
-      "downloads": 93,
+      "downloads": 89,
       "likes": 37,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-09-02T15:52:01.000Z",
@@ -237,7 +237,7 @@
     {
       "author": "ZhengPeng7",
       "id": "ZhengPeng7/BiRefNet-matting",
-      "downloads": 42282,
+      "downloads": 43571,
       "likes": 33,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-08-29T11:40:50.000Z",
@@ -245,19 +245,19 @@
       "repoType": "model"
     },
     {
-      "author": "MIC-DKFZ",
-      "id": "MIC-DKFZ/nnInteractive",
-      "downloads": 0,
-      "likes": 17,
+      "author": "ZhengPeng7",
+      "id": "ZhengPeng7/BiRefNet_HR",
+      "downloads": 51149,
+      "likes": 87,
       "pipeline_tag": "image-segmentation",
-      "lastModified": "2026-12-16T17:35:44.000Z",
-      "numParameters": null,
+      "lastModified": "2026-02-04T22:43:53.000Z",
+      "numParameters": 220700242,
       "repoType": "model"
     },
     {
       "author": "tue-mps",
       "id": "tue-mps/cityscapes_semantic_eomt_large_1024",
-      "downloads": 857,
+      "downloads": 864,
       "likes": 2,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2025-09-18T13:39:12.000Z",
@@ -267,7 +267,7 @@
     {
       "author": "Acly",
       "id": "Acly/BiRefNet-GGUF",
-      "downloads": 2582,
+      "downloads": 2566,
       "likes": 21,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2025-08-12T16:27:02.000Z",
@@ -297,7 +297,7 @@
     {
       "author": "commaai",
       "id": "commaai/comma10k-segnet",
-      "downloads": 1905,
+      "downloads": 1827,
       "likes": 1,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-08-16T19:29:56.000Z",
@@ -305,5 +305,5 @@
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-17T01:11:14.293Z"
+  "fetchedAt": "2026-12-17T23:13:26.958Z"
 }
