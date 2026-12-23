@@ -1,14 +1,14 @@
 {
   "category": "image-segmentation",
   "sort": "likes",
-  "totalItems": 4787,
+  "totalItems": 4824,
   "fetchedItems": 30,
   "models": [
     {
       "author": "briaai",
       "id": "briaai/RMBG-1.4",
-      "downloads": 201686,
-      "likes": 2067,
+      "downloads": 200843,
+      "likes": 2066,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-11-16T17:50:57.000Z",
       "numParameters": 44075590,
@@ -17,8 +17,8 @@
     {
       "author": "briaai",
       "id": "briaai/RMBG-2.0",
-      "downloads": 245831,
-      "likes": 1751,
+      "downloads": 235335,
+      "likes": 1752,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-11-16T17:02:39.000Z",
       "numParameters": 220700242,
@@ -27,7 +27,7 @@
     {
       "author": "ZhengPeng7",
       "id": "ZhengPeng7/BiRefNet",
-      "downloads": 735811,
+      "downloads": 731466,
       "likes": 700,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-12-19T04:34:31.000Z",
@@ -37,8 +37,8 @@
     {
       "author": "PramaLLC",
       "id": "PramaLLC/BEN3",
-      "downloads": 2909,
-      "likes": 540,
+      "downloads": 2966,
+      "likes": 536,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-12-10T12:22:08.000Z",
       "numParameters": null,
@@ -47,7 +47,7 @@
     {
       "author": "mattmdjaga",
       "id": "mattmdjaga/segformer_b2_clothes",
-      "downloads": 1311334,
+      "downloads": 1359980,
       "likes": 521,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2025-09-19T07:21:11.000Z",
@@ -57,8 +57,8 @@
     {
       "author": "PramaLLC",
       "id": "PramaLLC/BEN2",
-      "downloads": 154853,
-      "likes": 257,
+      "downloads": 155135,
+      "likes": 256,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2025-12-31T17:17:52.000Z",
       "numParameters": 94632322,
@@ -67,8 +67,8 @@
     {
       "author": "briaai",
       "id": "briaai/RMBG-3.0",
-      "downloads": 823,
-      "likes": 247,
+      "downloads": 763,
+      "likes": 248,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-11-17T16:17:07.000Z",
       "numParameters": 8127342213,
@@ -77,7 +77,7 @@
     {
       "author": "jonathandinu",
       "id": "jonathandinu/face-parsing",
-      "downloads": 274134,
+      "downloads": 276988,
       "likes": 233,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-11-20T01:32:04.000Z",
@@ -87,7 +87,7 @@
     {
       "author": "nvidia",
       "id": "nvidia/segformer-b0-finetuned-ade-512-512",
-      "downloads": 267328,
+      "downloads": 263145,
       "likes": 209,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2024-01-14T10:46:46.000Z",
@@ -97,7 +97,7 @@
     {
       "author": "facebook",
       "id": "facebook/detr-resnet-50-panoptic",
-      "downloads": 7441,
+      "downloads": 7405,
       "likes": 141,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2024-04-10T14:14:21.000Z",
@@ -107,7 +107,7 @@
     {
       "author": "CIDAS",
       "id": "CIDAS/clipseg-rd64-refined",
-      "downloads": 336517,
+      "downloads": 335282,
       "likes": 141,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2024-12-11T09:46:10.000Z",
@@ -117,20 +117,10 @@
     {
       "author": "PaddlePaddle",
       "id": "PaddlePaddle/PP-DocLayoutV3",
-      "downloads": 28635,
+      "downloads": 28501,
       "likes": 130,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-09-30T04:59:24.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "StudioYebisu-ship-it",
-      "id": "StudioYebisu-ship-it/BEN3-safetensors-ComfyUI",
-      "downloads": 358,
-      "likes": 98,
-      "pipeline_tag": "image-segmentation",
-      "lastModified": "2026-12-08T01:49:38.000Z",
       "numParameters": null,
       "repoType": "model"
     },
@@ -145,9 +135,19 @@
       "repoType": "model"
     },
     {
+      "author": "StudioYebisu-ship-it",
+      "id": "StudioYebisu-ship-it/BEN3-safetensors-ComfyUI",
+      "downloads": 360,
+      "likes": 97,
+      "pipeline_tag": "image-segmentation",
+      "lastModified": "2026-12-08T01:49:38.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "ZhengPeng7",
       "id": "ZhengPeng7/BiRefNet_HR",
-      "downloads": 50493,
+      "downloads": 50513,
       "likes": 88,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-12-19T04:34:19.000Z",
@@ -157,7 +157,7 @@
     {
       "author": "Xenova",
       "id": "Xenova/modnet",
-      "downloads": 137266,
+      "downloads": 140407,
       "likes": 87,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2025-10-26T21:25:48.000Z",
@@ -167,7 +167,7 @@
     {
       "author": "skytnt",
       "id": "skytnt/anime-seg",
-      "downloads": 586,
+      "downloads": 616,
       "likes": 63,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-08-17T07:09:17.000Z",
@@ -187,7 +187,7 @@
     {
       "author": "facebook",
       "id": "facebook/maskformer-swin-large-ade",
-      "downloads": 115,
+      "downloads": 117,
       "likes": 58,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2023-02-27T15:08:57.000Z",
@@ -197,7 +197,7 @@
     {
       "author": "egeorcun",
       "id": "egeorcun/lucida",
-      "downloads": 12842,
+      "downloads": 12785,
       "likes": 58,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-08-05T03:29:59.000Z",
@@ -217,7 +217,7 @@
     {
       "author": "wanglab",
       "id": "wanglab/MedSAM2",
-      "downloads": 208,
+      "downloads": 209,
       "likes": 53,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2025-07-10T23:00:50.000Z",
@@ -227,7 +227,7 @@
     {
       "author": "briaai",
       "id": "briaai/VRMBG-3.0",
-      "downloads": 178,
+      "downloads": 167,
       "likes": 53,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-09-05T12:06:20.000Z",
@@ -247,7 +247,7 @@
     {
       "author": "nvidia",
       "id": "nvidia/segformer-b5-finetuned-ade-640-640",
-      "downloads": 57247,
+      "downloads": 55956,
       "likes": 49,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2022-08-06T10:25:55.000Z",
@@ -257,8 +257,8 @@
     {
       "author": "briaai",
       "id": "briaai/RMBG-3.0-Comfy",
-      "downloads": 219790,
-      "likes": 47,
+      "downloads": 220440,
+      "likes": 48,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-11-18T19:32:50.000Z",
       "numParameters": null,
@@ -267,7 +267,7 @@
     {
       "author": "nvidia",
       "id": "nvidia/segformer-b5-finetuned-cityscapes-1024-1024",
-      "downloads": 21302,
+      "downloads": 21431,
       "likes": 46,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2022-08-09T11:29:37.000Z",
@@ -287,7 +287,7 @@
     {
       "author": "sayeed99",
       "id": "sayeed99/segformer_b3_clothes",
-      "downloads": 29476,
+      "downloads": 29914,
       "likes": 43,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2024-02-27T19:37:01.000Z",
@@ -297,7 +297,7 @@
     {
       "author": "shi-labs",
       "id": "shi-labs/oneformer_ade20k_swin_large",
-      "downloads": 46767,
+      "downloads": 46188,
       "likes": 39,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2023-01-19T14:36:03.000Z",
@@ -305,5 +305,5 @@
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-23T00:00:19.232Z"
+  "fetchedAt": "2026-12-23T23:53:44.026Z"
 }

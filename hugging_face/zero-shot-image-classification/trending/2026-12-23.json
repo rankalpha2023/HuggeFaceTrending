@@ -1,13 +1,13 @@
 {
   "category": "zero-shot-image-classification",
   "sort": "trending",
-  "totalItems": 2387,
+  "totalItems": 2389,
   "fetchedItems": 30,
   "models": [
     {
       "author": "google",
       "id": "google/medsiglip-448",
-      "downloads": 150468,
+      "downloads": 149735,
       "likes": 284,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2025-07-10T01:05:26.000Z",
@@ -16,29 +16,9 @@
     },
     {
       "author": "google",
-      "id": "google/siglip2-so400m-patch16-naflex",
-      "downloads": 105179,
-      "likes": 100,
-      "pipeline_tag": "zero-shot-image-classification",
-      "lastModified": "2025-02-21T04:04:12.000Z",
-      "numParameters": 1135670962,
-      "repoType": "model"
-    },
-    {
-      "author": "Xenova",
-      "id": "Xenova/clip-vit-base-patch32",
-      "downloads": 299140,
-      "likes": 27,
-      "pipeline_tag": "zero-shot-image-classification",
-      "lastModified": "2026-10-28T21:01:33.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "google",
       "id": "google/siglip2-base-patch16-224",
-      "downloads": 1475146,
-      "likes": 167,
+      "downloads": 1464066,
+      "likes": 168,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2025-02-21T04:03:35.000Z",
       "numParameters": 375187970,
@@ -47,7 +27,7 @@
     {
       "author": "openai",
       "id": "openai/clip-vit-base-patch32",
-      "downloads": 14963179,
+      "downloads": 14783332,
       "likes": 1064,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2024-02-29T09:45:55.000Z",
@@ -55,9 +35,19 @@
       "repoType": "model"
     },
     {
+      "author": "Xenova",
+      "id": "Xenova/clip-vit-base-patch32",
+      "downloads": 298791,
+      "likes": 26,
+      "pipeline_tag": "zero-shot-image-classification",
+      "lastModified": "2026-10-28T21:01:33.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "google",
       "id": "google/siglip-so400m-patch14-384",
-      "downloads": 1258620,
+      "downloads": 1286557,
       "likes": 700,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2024-09-26T08:21:46.000Z",
@@ -65,9 +55,19 @@
       "repoType": "model"
     },
     {
+      "author": "google",
+      "id": "google/siglip2-so400m-patch16-naflex",
+      "downloads": 108622,
+      "likes": 100,
+      "pipeline_tag": "zero-shot-image-classification",
+      "lastModified": "2025-02-21T04:04:12.000Z",
+      "numParameters": 1135670962,
+      "repoType": "model"
+    },
+    {
       "author": "redlessone",
       "id": "redlessone/DermFM-Zero",
-      "downloads": 1799,
+      "downloads": 1754,
       "likes": 19,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2026-12-08T05:29:34.000Z",
@@ -77,7 +77,7 @@
     {
       "author": "laion",
       "id": "laion/CLIP-ViT-H-14-laion2B-s32B-b79K",
-      "downloads": 474216,
+      "downloads": 471920,
       "likes": 504,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2025-01-22T04:38:44.000Z",
@@ -85,19 +85,19 @@
       "repoType": "model"
     },
     {
-      "author": "laion",
-      "id": "laion/CLIP-ViT-bigG-14-laion2B-39B-b160k",
-      "downloads": 100318,
-      "likes": 322,
+      "author": "OFA-Sys",
+      "id": "OFA-Sys/chinese-clip-vit-base-patch16",
+      "downloads": 280592,
+      "likes": 137,
       "pipeline_tag": "zero-shot-image-classification",
-      "lastModified": "2025-01-22T04:37:32.000Z",
+      "lastModified": "2022-12-09T06:10:13.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
       "author": "geolocal",
       "id": "geolocal/StreetCLIP",
-      "downloads": 11052,
+      "downloads": 10603,
       "likes": 115,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2023-09-13T00:03:57.000Z",
@@ -105,19 +105,9 @@
       "repoType": "model"
     },
     {
-      "author": "patrickjohncyh",
-      "id": "patrickjohncyh/fashion-clip",
-      "downloads": 370152,
-      "likes": 295,
-      "pipeline_tag": "zero-shot-image-classification",
-      "lastModified": "2024-09-17T15:19:43.000Z",
-      "numParameters": 151277439,
-      "repoType": "model"
-    },
-    {
       "author": "microsoft",
       "id": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
-      "downloads": 113574,
+      "downloads": 112981,
       "likes": 434,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2025-01-14T18:29:54.000Z",
@@ -125,29 +115,9 @@
       "repoType": "model"
     },
     {
-      "author": "Marqo",
-      "id": "Marqo/marqo-fashionSigLIP",
-      "downloads": 316981,
-      "likes": 104,
-      "pipeline_tag": "zero-shot-image-classification",
-      "lastModified": "2026-02-18T03:34:31.000Z",
-      "numParameters": 203155968,
-      "repoType": "model"
-    },
-    {
-      "author": "visheratin",
-      "id": "visheratin/mexma-siglip",
-      "downloads": 61,
-      "likes": 4,
-      "pipeline_tag": "zero-shot-image-classification",
-      "lastModified": "2025-03-02T20:51:25.000Z",
-      "numParameters": 988246080,
-      "repoType": "model"
-    },
-    {
       "author": "google",
       "id": "google/siglip2-large-patch16-256",
-      "downloads": 163186,
+      "downloads": 162498,
       "likes": 12,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2025-02-21T04:03:44.000Z",
@@ -157,7 +127,7 @@
     {
       "author": "google",
       "id": "google/siglip2-giant-opt-patch16-384",
-      "downloads": 1948471,
+      "downloads": 1985506,
       "likes": 52,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2025-02-21T04:03:54.000Z",
@@ -166,18 +136,8 @@
     },
     {
       "author": "google",
-      "id": "google/siglip2-so400m-patch14-224",
-      "downloads": 14398,
-      "likes": 7,
-      "pipeline_tag": "zero-shot-image-classification",
-      "lastModified": "2025-02-21T04:03:56.000Z",
-      "numParameters": 1135463602,
-      "repoType": "model"
-    },
-    {
-      "author": "google",
       "id": "google/siglip2-so400m-patch14-384",
-      "downloads": 666178,
+      "downloads": 694747,
       "likes": 115,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2025-02-21T04:03:58.000Z",
@@ -187,7 +147,7 @@
     {
       "author": "google",
       "id": "google/siglip2-so400m-patch16-512",
-      "downloads": 31222,
+      "downloads": 31133,
       "likes": 51,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2025-02-21T04:04:07.000Z",
@@ -195,49 +155,9 @@
       "repoType": "model"
     },
     {
-      "author": "google",
-      "id": "google/siglip2-base-patch16-naflex",
-      "downloads": 979630,
-      "likes": 45,
-      "pipeline_tag": "zero-shot-image-classification",
-      "lastModified": "2025-02-21T04:04:09.000Z",
-      "numParameters": 375234050,
-      "repoType": "model"
-    },
-    {
-      "author": "visheratin",
-      "id": "visheratin/mexma-siglip2",
-      "downloads": 324,
-      "likes": 17,
-      "pipeline_tag": "zero-shot-image-classification",
-      "lastModified": "2026-02-08T20:34:39.000Z",
-      "numParameters": 1001815824,
-      "repoType": "model"
-    },
-    {
-      "author": "redlessone",
-      "id": "redlessone/DermLIP_ViT-B-16",
-      "downloads": 3764,
-      "likes": 19,
-      "pipeline_tag": "zero-shot-image-classification",
-      "lastModified": "2026-09-21T01:04:40.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "exdysa",
-      "id": "exdysa/ruclip-vit-large-patch14-336-SAFETENSORS",
-      "downloads": 8,
-      "likes": 2,
-      "pipeline_tag": "zero-shot-image-classification",
-      "lastModified": "2025-08-10T19:47:10.000Z",
-      "numParameters": 427944192,
-      "repoType": "model"
-    },
-    {
       "author": "qihoo360",
       "id": "qihoo360/fg-clip2-so400m",
-      "downloads": 624,
+      "downloads": 630,
       "likes": 6,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2025-10-20T02:44:18.000Z",
@@ -255,26 +175,6 @@
       "repoType": "model"
     },
     {
-      "author": "alphaedge-ai",
-      "id": "alphaedge-ai/siglip2-base-patch16-512-rus-32768",
-      "downloads": 68,
-      "likes": 1,
-      "pipeline_tag": "zero-shot-image-classification",
-      "lastModified": "2026-12-14T21:34:15.000Z",
-      "numParameters": 204381698,
-      "repoType": "model"
-    },
-    {
-      "author": "alphaedge-ai",
-      "id": "alphaedge-ai/siglip2-large-patch16-512-rus-16384",
-      "downloads": 30,
-      "likes": 1,
-      "pipeline_tag": "zero-shot-image-classification",
-      "lastModified": "2026-12-15T02:05:08.000Z",
-      "numParameters": 636946434,
-      "repoType": "model"
-    },
-    {
       "author": "project-oceania",
       "id": "project-oceania/CLIP-ViT-B-16.openai-pt.planktonzilla-pt",
       "downloads": 0,
@@ -287,7 +187,7 @@
     {
       "author": "RISys-Lab",
       "id": "RISys-Lab/ReasonSigLIP2-go16-384-S0-Des",
-      "downloads": 101,
+      "downloads": 103,
       "likes": 1,
       "pipeline_tag": "zero-shot-image-classification",
       "lastModified": "2026-12-19T12:15:54.000Z",
@@ -303,7 +203,107 @@
       "lastModified": "2026-12-19T12:15:54.000Z",
       "numParameters": 1871885426,
       "repoType": "model"
+    },
+    {
+      "author": "RISys-Lab",
+      "id": "RISys-Lab/ReasonSigLIP2-go16-384-S1",
+      "downloads": 90,
+      "likes": 1,
+      "pipeline_tag": "zero-shot-image-classification",
+      "lastModified": "2026-12-19T12:15:54.000Z",
+      "numParameters": 1871885426,
+      "repoType": "model"
+    },
+    {
+      "author": "srpone",
+      "id": "srpone/zooclaw-fashionsiglip2",
+      "downloads": 2204,
+      "likes": 23,
+      "pipeline_tag": "zero-shot-image-classification",
+      "lastModified": "2026-10-28T08:05:57.000Z",
+      "numParameters": 375479810,
+      "repoType": "model"
+    },
+    {
+      "author": "upshift",
+      "id": "upshift/siglip2-so400m-patch16-naflex-onnx",
+      "downloads": 9,
+      "likes": 1,
+      "pipeline_tag": "zero-shot-image-classification",
+      "lastModified": "2026-10-08T12:09:51.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "MahmoodLab",
+      "id": "MahmoodLab/CONCH-Z",
+      "downloads": 1124,
+      "likes": 30,
+      "pipeline_tag": "zero-shot-image-classification",
+      "lastModified": "2026-10-14T06:03:29.000Z",
+      "numParameters": 417627392,
+      "repoType": "model"
+    },
+    {
+      "author": "OpenVINO",
+      "id": "OpenVINO/fgclip2-so400m-multilingual-int8-ov",
+      "downloads": 43,
+      "likes": 1,
+      "pipeline_tag": "zero-shot-image-classification",
+      "lastModified": "2026-12-11T11:47:54.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "SaulLu",
+      "id": "SaulLu/clip-vit-base-patch32",
+      "downloads": 24,
+      "likes": 0,
+      "pipeline_tag": "zero-shot-image-classification",
+      "lastModified": "2022-01-07T17:53:14.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "arampacha",
+      "id": "arampacha/clip-rsicd-v5",
+      "downloads": 84,
+      "likes": 1,
+      "pipeline_tag": "zero-shot-image-classification",
+      "lastModified": "2021-07-17T09:59:40.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "flax-community",
+      "id": "flax-community/clip-rsicd-v2",
+      "downloads": 704,
+      "likes": 26,
+      "pipeline_tag": "zero-shot-image-classification",
+      "lastModified": "2022-04-24T21:03:53.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "flax-community",
+      "id": "flax-community/clip-rsicd-v3",
+      "downloads": 74,
+      "likes": 0,
+      "pipeline_tag": "zero-shot-image-classification",
+      "lastModified": "2021-07-17T08:36:30.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "flax-community",
+      "id": "flax-community/clip-rsicd-v4",
+      "downloads": 97,
+      "likes": 2,
+      "pipeline_tag": "zero-shot-image-classification",
+      "lastModified": "2021-07-17T08:56:41.000Z",
+      "numParameters": null,
+      "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-23T00:01:14.738Z"
+  "fetchedAt": "2026-12-23T23:54:38.100Z"
 }

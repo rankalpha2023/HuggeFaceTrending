@@ -1,23 +1,13 @@
 {
   "category": "object-detection",
   "sort": "downloads",
-  "totalItems": 8466,
+  "totalItems": 8487,
   "fetchedItems": 30,
   "models": [
     {
-      "author": "microsoft",
-      "id": "microsoft/table-transformer-structure-recognition",
-      "downloads": 1132969,
-      "likes": 236,
-      "pipeline_tag": "object-detection",
-      "lastModified": "2023-09-06T14:50:49.000Z",
-      "numParameters": 28847819,
-      "repoType": "model"
-    },
-    {
       "author": "PekingU",
       "id": "PekingU/rtdetr_r101vd_coco_o365",
-      "downloads": 1121696,
+      "downloads": 1138538,
       "likes": 24,
       "pipeline_tag": "object-detection",
       "lastModified": "2024-07-01T14:17:49.000Z",
@@ -25,9 +15,19 @@
       "repoType": "model"
     },
     {
+      "author": "microsoft",
+      "id": "microsoft/table-transformer-structure-recognition",
+      "downloads": 1135231,
+      "likes": 236,
+      "pipeline_tag": "object-detection",
+      "lastModified": "2023-09-06T14:50:49.000Z",
+      "numParameters": 28847819,
+      "repoType": "model"
+    },
+    {
       "author": "hustvl",
       "id": "hustvl/yolos-small",
-      "downloads": 710162,
+      "downloads": 687311,
       "likes": 100,
       "pipeline_tag": "object-detection",
       "lastModified": "2024-05-08T07:49:12.000Z",
@@ -37,7 +37,7 @@
     {
       "author": "microsoft",
       "id": "microsoft/table-transformer-detection",
-      "downloads": 482260,
+      "downloads": 485394,
       "likes": 435,
       "pipeline_tag": "object-detection",
       "lastModified": "2023-09-06T14:49:09.000Z",
@@ -47,7 +47,7 @@
     {
       "author": "PaddlePaddle",
       "id": "PaddlePaddle/PP-DocLayoutV3_safetensors",
-      "downloads": 318956,
+      "downloads": 317849,
       "likes": 54,
       "pipeline_tag": "object-detection",
       "lastModified": "2026-09-30T05:01:30.000Z",
@@ -57,7 +57,7 @@
     {
       "author": "TahaDouaji",
       "id": "TahaDouaji/detr-doc-table-detection",
-      "downloads": 253327,
+      "downloads": 258962,
       "likes": 64,
       "pipeline_tag": "object-detection",
       "lastModified": "2025-11-10T05:52:21.000Z",
@@ -67,7 +67,7 @@
     {
       "author": "PekingU",
       "id": "PekingU/rtdetr_v2_r18vd",
-      "downloads": 166201,
+      "downloads": 186250,
       "likes": 9,
       "pipeline_tag": "object-detection",
       "lastModified": "2025-02-06T18:21:53.000Z",
@@ -77,7 +77,7 @@
     {
       "author": "facebook",
       "id": "facebook/detr-resnet-50",
-      "downloads": 113518,
+      "downloads": 108892,
       "likes": 987,
       "pipeline_tag": "object-detection",
       "lastModified": "2024-04-10T13:56:31.000Z",
@@ -85,9 +85,19 @@
       "repoType": "model"
     },
     {
+      "author": "hustvl",
+      "id": "hustvl/yolos-tiny",
+      "downloads": 101070,
+      "likes": 283,
+      "pipeline_tag": "object-detection",
+      "lastModified": "2024-04-10T14:33:27.000Z",
+      "numParameters": 6488736,
+      "repoType": "model"
+    },
+    {
       "author": "microsoft",
       "id": "microsoft/table-transformer-structure-recognition-v1.1-all",
-      "downloads": 103041,
+      "downloads": 95343,
       "likes": 83,
       "pipeline_tag": "object-detection",
       "lastModified": "2023-11-18T21:58:10.000Z",
@@ -97,7 +107,7 @@
     {
       "author": "Ultralytics",
       "id": "Ultralytics/YOLOv8",
-      "downloads": 102213,
+      "downloads": 94076,
       "likes": 410,
       "pipeline_tag": "object-detection",
       "lastModified": "2026-06-26T10:23:01.000Z",
@@ -105,19 +115,9 @@
       "repoType": "model"
     },
     {
-      "author": "hustvl",
-      "id": "hustvl/yolos-tiny",
-      "downloads": 101308,
-      "likes": 283,
-      "pipeline_tag": "object-detection",
-      "lastModified": "2024-04-10T14:33:27.000Z",
-      "numParameters": 6488736,
-      "repoType": "model"
-    },
-    {
       "author": "PekingU",
       "id": "PekingU/rtdetr_r50vd",
-      "downloads": 89629,
+      "downloads": 86969,
       "likes": 37,
       "pipeline_tag": "object-detection",
       "lastModified": "2025-02-06T10:37:28.000Z",
@@ -127,7 +127,7 @@
     {
       "author": "PekingU",
       "id": "PekingU/rtdetr_r50vd_coco_o365",
-      "downloads": 82249,
+      "downloads": 81794,
       "likes": 18,
       "pipeline_tag": "object-detection",
       "lastModified": "2024-07-01T14:17:52.000Z",
@@ -135,9 +135,19 @@
       "repoType": "model"
     },
     {
+      "author": "PekingU",
+      "id": "PekingU/rtdetr_r18vd",
+      "downloads": 77297,
+      "likes": 6,
+      "pipeline_tag": "object-detection",
+      "lastModified": "2024-07-01T14:18:02.000Z",
+      "numParameters": 20209680,
+      "repoType": "model"
+    },
+    {
       "author": "morsetechlab",
       "id": "morsetechlab/yolov11-license-plate-detection",
-      "downloads": 72147,
+      "downloads": 71700,
       "likes": 51,
       "pipeline_tag": "object-detection",
       "lastModified": "2026-05-14T03:13:30.000Z",
@@ -147,7 +157,7 @@
     {
       "author": "Anzhc",
       "id": "Anzhc/Anzhcs_YOLOs",
-      "downloads": 64891,
+      "downloads": 65012,
       "likes": 189,
       "pipeline_tag": "object-detection",
       "lastModified": "2026-02-25T04:09:43.000Z",
@@ -157,27 +167,17 @@
     {
       "author": "Ultralytics",
       "id": "Ultralytics/YOLO11",
-      "downloads": 52149,
-      "likes": 213,
+      "downloads": 53138,
+      "likes": 214,
       "pipeline_tag": "object-detection",
       "lastModified": "2026-06-26T10:23:00.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
-      "author": "p4ulbr4dl3y",
-      "id": "p4ulbr4dl3y/eskd-yolo26",
-      "downloads": 47827,
-      "likes": 1,
-      "pipeline_tag": "object-detection",
-      "lastModified": "2026-11-16T09:57:05.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "PekingU",
       "id": "PekingU/rtdetr_v2_r50vd",
-      "downloads": 45244,
+      "downloads": 50121,
       "likes": 34,
       "pipeline_tag": "object-detection",
       "lastModified": "2025-02-06T18:22:45.000Z",
@@ -185,9 +185,19 @@
       "repoType": "model"
     },
     {
+      "author": "p4ulbr4dl3y",
+      "id": "p4ulbr4dl3y/eskd-yolo26",
+      "downloads": 47746,
+      "likes": 1,
+      "pipeline_tag": "object-detection",
+      "lastModified": "2026-11-16T09:57:05.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "ustc-community",
       "id": "ustc-community/dfine-small-coco",
-      "downloads": 42979,
+      "downloads": 47197,
       "likes": 12,
       "pipeline_tag": "object-detection",
       "lastModified": "2025-05-05T11:35:30.000Z",
@@ -197,7 +207,7 @@
     {
       "author": "esapzoi",
       "id": "esapzoi/litter-detection-yolov8",
-      "downloads": 41461,
+      "downloads": 41426,
       "likes": 2,
       "pipeline_tag": "object-detection",
       "lastModified": "2025-11-24T11:06:33.000Z",
@@ -205,19 +215,9 @@
       "repoType": "model"
     },
     {
-      "author": "PekingU",
-      "id": "PekingU/rtdetr_r18vd",
-      "downloads": 41253,
-      "likes": 6,
-      "pipeline_tag": "object-detection",
-      "lastModified": "2024-07-01T14:18:02.000Z",
-      "numParameters": 20209680,
-      "repoType": "model"
-    },
-    {
       "author": "Ultralytics",
       "id": "Ultralytics/YOLO26",
-      "downloads": 37098,
+      "downloads": 37443,
       "likes": 295,
       "pipeline_tag": "object-detection",
       "lastModified": "2026-09-06T10:42:49.000Z",
@@ -227,7 +227,7 @@
     {
       "author": "LibreYOLO",
       "id": "LibreYOLO/LibreYOLO9t",
-      "downloads": 26340,
+      "downloads": 26415,
       "likes": 1,
       "pipeline_tag": "object-detection",
       "lastModified": "2026-10-30T22:14:02.000Z",
@@ -237,7 +237,7 @@
     {
       "author": "Xenova",
       "id": "Xenova/yolos-tiny",
-      "downloads": 25259,
+      "downloads": 25455,
       "likes": 12,
       "pipeline_tag": "object-detection",
       "lastModified": "2026-11-23T21:12:16.000Z",
@@ -247,7 +247,7 @@
     {
       "author": "Xenova",
       "id": "Xenova/detr-resnet-50",
-      "downloads": 23184,
+      "downloads": 23185,
       "likes": 23,
       "pipeline_tag": "object-detection",
       "lastModified": "2025-06-30T18:50:32.000Z",
@@ -257,7 +257,7 @@
     {
       "author": "jameslahm",
       "id": "jameslahm/yoloe",
-      "downloads": 18614,
+      "downloads": 18594,
       "likes": 46,
       "pipeline_tag": "object-detection",
       "lastModified": "2025-03-30T13:45:19.000Z",
@@ -267,7 +267,7 @@
     {
       "author": "litert-community",
       "id": "litert-community/MediaPipe-FaceDetector-BlazeFace-Short-Range",
-      "downloads": 16117,
+      "downloads": 16339,
       "likes": 0,
       "pipeline_tag": "object-detection",
       "lastModified": "2026-11-19T20:33:23.000Z",
@@ -277,7 +277,7 @@
     {
       "author": "Fuyucchi",
       "id": "Fuyucchi/yolov8_animeface",
-      "downloads": 15477,
+      "downloads": 15390,
       "likes": 20,
       "pipeline_tag": "object-detection",
       "lastModified": "2024-10-14T07:59:15.000Z",
@@ -287,7 +287,7 @@
     {
       "author": "Piero2411",
       "id": "Piero2411/YOLOV8s-Barcode-Detection",
-      "downloads": 14980,
+      "downloads": 15227,
       "likes": 11,
       "pipeline_tag": "object-detection",
       "lastModified": "2025-09-01T01:04:16.000Z",
@@ -297,7 +297,7 @@
     {
       "author": "allenai",
       "id": "allenai/WildDet3D",
-      "downloads": 14936,
+      "downloads": 14996,
       "likes": 47,
       "pipeline_tag": "object-detection",
       "lastModified": "2026-06-01T20:58:44.000Z",
@@ -305,5 +305,5 @@
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-23T00:00:36.238Z"
+  "fetchedAt": "2026-12-23T23:53:59.950Z"
 }

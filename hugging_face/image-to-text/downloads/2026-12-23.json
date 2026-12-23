@@ -1,14 +1,14 @@
 {
   "category": "image-to-text",
   "sort": "downloads",
-  "totalItems": 2900,
+  "totalItems": 2911,
   "fetchedItems": 30,
   "models": [
     {
       "author": "zai-org",
       "id": "zai-org/GLM-OCR",
-      "downloads": 1975288,
-      "likes": 2258,
+      "downloads": 1901859,
+      "likes": 2257,
       "pipeline_tag": "image-to-text",
       "lastModified": "2026-09-11T11:59:14.000Z",
       "numParameters": 1325258240,
@@ -17,7 +17,7 @@
     {
       "author": "Salesforce",
       "id": "Salesforce/blip-image-captioning-base",
-      "downloads": 844375,
+      "downloads": 868430,
       "likes": 903,
       "pipeline_tag": "image-to-text",
       "lastModified": "2025-02-03T06:45:16.000Z",
@@ -27,7 +27,7 @@
     {
       "author": "PaddlePaddle",
       "id": "PaddlePaddle/PP-OCRv5_server_det",
-      "downloads": 514287,
+      "downloads": 507150,
       "likes": 75,
       "pipeline_tag": "image-to-text",
       "lastModified": "2025-07-22T10:03:07.000Z",
@@ -37,7 +37,7 @@
     {
       "author": "PaddlePaddle",
       "id": "PaddlePaddle/UVDoc",
-      "downloads": 414070,
+      "downloads": 414269,
       "likes": 14,
       "pipeline_tag": "image-to-text",
       "lastModified": "2025-07-22T10:03:10.000Z",
@@ -47,7 +47,7 @@
     {
       "author": "Salesforce",
       "id": "Salesforce/blip-image-captioning-large",
-      "downloads": 358173,
+      "downloads": 357088,
       "likes": 1497,
       "pipeline_tag": "image-to-text",
       "lastModified": "2025-02-03T06:42:42.000Z",
@@ -57,7 +57,7 @@
     {
       "author": "PaddlePaddle",
       "id": "PaddlePaddle/PP-LCNet_x1_0_doc_ori",
-      "downloads": 297958,
+      "downloads": 298305,
       "likes": 24,
       "pipeline_tag": "image-to-text",
       "lastModified": "2025-07-22T09:58:38.000Z",
@@ -66,18 +66,8 @@
     },
     {
       "author": "microsoft",
-      "id": "microsoft/trocr-small-handwritten",
-      "downloads": 286645,
-      "likes": 70,
-      "pipeline_tag": "image-to-text",
-      "lastModified": "2024-05-27T20:11:19.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "microsoft",
       "id": "microsoft/trocr-base-printed",
-      "downloads": 284326,
+      "downloads": 286694,
       "likes": 229,
       "pipeline_tag": "image-to-text",
       "lastModified": "2024-05-27T20:11:53.000Z",
@@ -85,9 +75,19 @@
       "repoType": "model"
     },
     {
+      "author": "microsoft",
+      "id": "microsoft/trocr-small-handwritten",
+      "downloads": 286092,
+      "likes": 70,
+      "pipeline_tag": "image-to-text",
+      "lastModified": "2024-05-27T20:11:19.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "PaddlePaddle",
       "id": "PaddlePaddle/en_PP-OCRv5_mobile_rec",
-      "downloads": 264392,
+      "downloads": 257670,
       "likes": 4,
       "pipeline_tag": "image-to-text",
       "lastModified": "2025-08-29T06:39:03.000Z",
@@ -97,7 +97,7 @@
     {
       "author": "kha-white",
       "id": "kha-white/manga-ocr-base",
-      "downloads": 189203,
+      "downloads": 182001,
       "likes": 189,
       "pipeline_tag": "image-to-text",
       "lastModified": "2022-06-22T15:34:05.000Z",
@@ -107,7 +107,7 @@
     {
       "author": "PaddlePaddle",
       "id": "PaddlePaddle/PP-OCRv5_server_rec",
-      "downloads": 163040,
+      "downloads": 162452,
       "likes": 33,
       "pipeline_tag": "image-to-text",
       "lastModified": "2025-07-22T10:04:11.000Z",
@@ -117,7 +117,7 @@
     {
       "author": "PaddlePaddle",
       "id": "PaddlePaddle/PP-OCRv5_mobile_det_onnx",
-      "downloads": 124523,
+      "downloads": 128661,
       "likes": 0,
       "pipeline_tag": "image-to-text",
       "lastModified": "2026-06-10T07:49:02.000Z",
@@ -125,29 +125,9 @@
       "repoType": "model"
     },
     {
-      "author": "microsoft",
-      "id": "microsoft/trocr-large-printed",
-      "downloads": 121093,
-      "likes": 183,
-      "pipeline_tag": "image-to-text",
-      "lastModified": "2024-05-27T20:09:18.000Z",
-      "numParameters": 608119809,
-      "repoType": "model"
-    },
-    {
-      "author": "microsoft",
-      "id": "microsoft/trocr-base-handwritten",
-      "downloads": 120636,
-      "likes": 527,
-      "pipeline_tag": "image-to-text",
-      "lastModified": "2025-02-11T04:26:58.000Z",
-      "numParameters": 333331200,
-      "repoType": "model"
-    },
-    {
       "author": "mlx-community",
       "id": "mlx-community/GLM-OCR-8bit",
-      "downloads": 118940,
+      "downloads": 126999,
       "likes": 10,
       "pipeline_tag": "image-to-text",
       "lastModified": "2026-02-03T12:03:27.000Z",
@@ -157,7 +137,7 @@
     {
       "author": "PaddlePaddle",
       "id": "PaddlePaddle/PP-OCRv6_small_rec_onnx",
-      "downloads": 117998,
+      "downloads": 121846,
       "likes": 25,
       "pipeline_tag": "image-to-text",
       "lastModified": "2026-06-18T11:08:57.000Z",
@@ -165,9 +145,39 @@
       "repoType": "model"
     },
     {
+      "author": "microsoft",
+      "id": "microsoft/trocr-large-printed",
+      "downloads": 121708,
+      "likes": 183,
+      "pipeline_tag": "image-to-text",
+      "lastModified": "2024-05-27T20:09:18.000Z",
+      "numParameters": 608119809,
+      "repoType": "model"
+    },
+    {
+      "author": "microsoft",
+      "id": "microsoft/trocr-base-handwritten",
+      "downloads": 120467,
+      "likes": 527,
+      "pipeline_tag": "image-to-text",
+      "lastModified": "2025-02-11T04:26:58.000Z",
+      "numParameters": 333331200,
+      "repoType": "model"
+    },
+    {
+      "author": "ddobokki",
+      "id": "ddobokki/ko-trocr",
+      "downloads": 115893,
+      "likes": 33,
+      "pipeline_tag": "image-to-text",
+      "lastModified": "2024-10-22T14:54:04.000Z",
+      "numParameters": 213693736,
+      "repoType": "model"
+    },
+    {
       "author": "PaddlePaddle",
       "id": "PaddlePaddle/PP-OCRv6_small_det_onnx",
-      "downloads": 104051,
+      "downloads": 106568,
       "likes": 22,
       "pipeline_tag": "image-to-text",
       "lastModified": "2026-06-18T10:57:07.000Z",
@@ -177,7 +187,7 @@
     {
       "author": "microsoft",
       "id": "microsoft/trocr-large-handwritten",
-      "downloads": 100549,
+      "downloads": 100666,
       "likes": 171,
       "pipeline_tag": "image-to-text",
       "lastModified": "2024-05-27T20:10:58.000Z",
@@ -185,19 +195,9 @@
       "repoType": "model"
     },
     {
-      "author": "ddobokki",
-      "id": "ddobokki/ko-trocr",
-      "downloads": 100182,
-      "likes": 33,
-      "pipeline_tag": "image-to-text",
-      "lastModified": "2024-10-22T14:54:04.000Z",
-      "numParameters": 213693736,
-      "repoType": "model"
-    },
-    {
       "author": "PaddlePaddle",
       "id": "PaddlePaddle/PP-LCNet_x1_0_textline_ori",
-      "downloads": 99526,
+      "downloads": 99382,
       "likes": 8,
       "pipeline_tag": "image-to-text",
       "lastModified": "2025-08-29T02:42:31.000Z",
@@ -207,7 +207,7 @@
     {
       "author": "antoniorv6",
       "id": "antoniorv6/smt-grandstaff",
-      "downloads": 94735,
+      "downloads": 94728,
       "likes": 7,
       "pipeline_tag": "image-to-text",
       "lastModified": "2024-09-07T07:42:53.000Z",
@@ -217,7 +217,7 @@
     {
       "author": "PaddlePaddle",
       "id": "PaddlePaddle/PP-OCRv5_mobile_det",
-      "downloads": 90165,
+      "downloads": 90062,
       "likes": 33,
       "pipeline_tag": "image-to-text",
       "lastModified": "2025-07-22T10:03:05.000Z",
@@ -225,20 +225,10 @@
       "repoType": "model"
     },
     {
-      "author": "rtr46",
-      "id": "rtr46/meiki.txt.recognition.v0",
-      "downloads": 77408,
-      "likes": 7,
-      "pipeline_tag": "image-to-text",
-      "lastModified": "2026-02-24T19:49:02.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "llamaindex",
       "id": "llamaindex/OCRia-nano",
-      "downloads": 76398,
-      "likes": 921,
+      "downloads": 83723,
+      "likes": 923,
       "pipeline_tag": "image-to-text",
       "lastModified": "2026-12-15T22:48:15.000Z",
       "numParameters": null,
@@ -247,17 +237,27 @@
     {
       "author": "OpenFormosa",
       "id": "OpenFormosa/sikadeer-ocr",
-      "downloads": 75471,
-      "likes": 7,
+      "downloads": 80898,
+      "likes": 8,
       "pipeline_tag": "image-to-text",
       "lastModified": "2026-12-07T16:10:28.000Z",
       "numParameters": 1220889781,
       "repoType": "model"
     },
     {
+      "author": "rtr46",
+      "id": "rtr46/meiki.txt.recognition.v0",
+      "downloads": 77254,
+      "likes": 7,
+      "pipeline_tag": "image-to-text",
+      "lastModified": "2026-02-24T19:49:02.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "nlpconnect",
       "id": "nlpconnect/vit-gpt2-image-captioning",
-      "downloads": 63988,
+      "downloads": 63546,
       "likes": 939,
       "pipeline_tag": "image-to-text",
       "lastModified": "2023-02-27T15:00:09.000Z",
@@ -267,7 +267,7 @@
     {
       "author": "PaddlePaddle",
       "id": "PaddlePaddle/PP-OCRv6_tiny_det_onnx",
-      "downloads": 61375,
+      "downloads": 62406,
       "likes": 16,
       "pipeline_tag": "image-to-text",
       "lastModified": "2026-06-18T10:59:06.000Z",
@@ -277,7 +277,7 @@
     {
       "author": "optimum-intel-internal-testing",
       "id": "optimum-intel-internal-testing/pix2struct-tiny-random",
-      "downloads": 54787,
+      "downloads": 53022,
       "likes": 0,
       "pipeline_tag": "image-to-text",
       "lastModified": "2025-10-21T10:03:11.000Z",
@@ -287,7 +287,7 @@
     {
       "author": "Riksarkivet",
       "id": "Riksarkivet/trocr-base-handwritten-hist-swe-2",
-      "downloads": 51852,
+      "downloads": 51376,
       "likes": 18,
       "pipeline_tag": "image-to-text",
       "lastModified": "2026-06-04T11:47:54.000Z",
@@ -297,7 +297,7 @@
     {
       "author": "PaddlePaddle",
       "id": "PaddlePaddle/PP-OCRv5_mobile_rec",
-      "downloads": 46298,
+      "downloads": 46273,
       "likes": 18,
       "pipeline_tag": "image-to-text",
       "lastModified": "2025-07-22T10:04:13.000Z",
@@ -305,5 +305,5 @@
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-23T00:00:26.724Z"
+  "fetchedAt": "2026-12-23T23:53:51.266Z"
 }

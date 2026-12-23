@@ -1,14 +1,14 @@
 {
   "category": "image-feature-extraction",
   "sort": "trending",
-  "totalItems": 2144,
+  "totalItems": 2149,
   "fetchedItems": 30,
   "models": [
     {
       "author": "facebook",
       "id": "facebook/dinov3-vitl16-pretrain-lvd1689m",
-      "downloads": 586805,
-      "likes": 3783,
+      "downloads": 576658,
+      "likes": 3842,
       "pipeline_tag": "image-feature-extraction",
       "lastModified": "2025-08-19T09:00:52.000Z",
       "numParameters": 303129600,
@@ -17,8 +17,8 @@
     {
       "author": "facebook",
       "id": "facebook/dinov3-vith16plus-pretrain-lvd1689m",
-      "downloads": 54699,
-      "likes": 774,
+      "downloads": 55250,
+      "likes": 781,
       "pipeline_tag": "image-feature-extraction",
       "lastModified": "2025-08-19T09:00:48.000Z",
       "numParameters": 840592640,
@@ -27,8 +27,8 @@
     {
       "author": "facebook",
       "id": "facebook/dinov3-vits16-pretrain-lvd1689m",
-      "downloads": 130387,
-      "likes": 689,
+      "downloads": 130354,
+      "likes": 696,
       "pipeline_tag": "image-feature-extraction",
       "lastModified": "2025-08-19T09:01:01.000Z",
       "numParameters": 21596544,
@@ -36,48 +36,68 @@
     },
     {
       "author": "facebook",
-      "id": "facebook/dinov3-vitb16-pretrain-lvd1689m",
-      "downloads": 280286,
-      "likes": 763,
-      "pipeline_tag": "image-feature-extraction",
-      "lastModified": "2025-08-19T09:00:44.000Z",
-      "numParameters": 85660416,
-      "repoType": "model"
-    },
-    {
-      "author": "facebook",
       "id": "facebook/dinov3-vitl16-pretrain-sat493m",
-      "downloads": 11126,
-      "likes": 182,
+      "downloads": 10779,
+      "likes": 183,
       "pipeline_tag": "image-feature-extraction",
       "lastModified": "2025-08-19T09:00:57.000Z",
       "numParameters": 303129600,
       "repoType": "model"
     },
     {
+      "author": "facebook",
+      "id": "facebook/dinov3-vitb16-pretrain-lvd1689m",
+      "downloads": 265064,
+      "likes": 766,
+      "pipeline_tag": "image-feature-extraction",
+      "lastModified": "2025-08-19T09:00:44.000Z",
+      "numParameters": 85660416,
+      "repoType": "model"
+    },
+    {
       "author": "MahmoodLab",
       "id": "MahmoodLab/UNI2-h",
-      "downloads": 54913,
-      "likes": 409,
+      "downloads": 52070,
+      "likes": 412,
       "pipeline_tag": "image-feature-extraction",
       "lastModified": "2025-01-16T01:35:18.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
+      "author": "PlantNet",
+      "id": "PlantNet/plantdino-vitl-290m",
+      "downloads": 63,
+      "likes": 5,
+      "pipeline_tag": "image-feature-extraction",
+      "lastModified": "2026-12-21T16:23:16.000Z",
+      "numParameters": 303129600,
+      "repoType": "model"
+    },
+    {
       "author": "paige-ai",
       "id": "paige-ai/Virchow2",
-      "downloads": 34126,
-      "likes": 257,
+      "downloads": 33448,
+      "likes": 258,
       "pipeline_tag": "image-feature-extraction",
       "lastModified": "2024-10-26T17:29:19.000Z",
       "numParameters": 631239424,
       "repoType": "model"
     },
     {
+      "author": "bioptimus",
+      "id": "bioptimus/H-optimus-1",
+      "downloads": 9043,
+      "likes": 104,
+      "pipeline_tag": "image-feature-extraction",
+      "lastModified": "2026-11-26T09:00:47.000Z",
+      "numParameters": 1134774272,
+      "repoType": "model"
+    },
+    {
       "author": "facebook",
       "id": "facebook/dinov3-vit7b16-pretrain-lvd1689m",
-      "downloads": 8703,
+      "downloads": 8929,
       "likes": 375,
       "pipeline_tag": "image-feature-extraction",
       "lastModified": "2025-08-19T09:00:35.000Z",
@@ -85,50 +105,20 @@
       "repoType": "model"
     },
     {
-      "author": "PlantNet",
-      "id": "PlantNet/plantdino-vitl-290m",
-      "downloads": 43,
-      "likes": 4,
-      "pipeline_tag": "image-feature-extraction",
-      "lastModified": "2026-12-21T16:23:16.000Z",
-      "numParameters": 303129600,
-      "repoType": "model"
-    },
-    {
       "author": "bioptimus",
-      "id": "bioptimus/H-optimus-1",
-      "downloads": 8983,
-      "likes": 103,
+      "id": "bioptimus/H-optimus-0",
+      "downloads": 49845,
+      "likes": 147,
       "pipeline_tag": "image-feature-extraction",
-      "lastModified": "2026-11-26T09:00:47.000Z",
-      "numParameters": 1134774272,
-      "repoType": "model"
-    },
-    {
-      "author": "NYUMedML",
-      "id": "NYUMedML/Neuro-JEPA",
-      "downloads": 152,
-      "likes": 27,
-      "pipeline_tag": "image-feature-extraction",
-      "lastModified": "2026-09-16T19:57:52.000Z",
-      "numParameters": 122054736,
-      "repoType": "model"
-    },
-    {
-      "author": "AI4Sport",
-      "id": "AI4Sport/cg-clip-cleanroom",
-      "downloads": 0,
-      "likes": 3,
-      "pipeline_tag": "image-feature-extraction",
-      "lastModified": "2026-12-08T20:17:18.000Z",
+      "lastModified": "2026-11-26T09:01:10.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
       "author": "MahmoodLab",
       "id": "MahmoodLab/CONCH",
-      "downloads": 174355,
-      "likes": 310,
+      "downloads": 172518,
+      "likes": 311,
       "pipeline_tag": "image-feature-extraction",
       "lastModified": "2024-05-05T06:05:43.000Z",
       "numParameters": null,
@@ -137,41 +127,31 @@
     {
       "author": "MahmoodLab",
       "id": "MahmoodLab/UNI",
-      "downloads": 113139,
-      "likes": 531,
+      "downloads": 113880,
+      "likes": 532,
       "pipeline_tag": "image-feature-extraction",
       "lastModified": "2025-03-06T22:57:31.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
-      "author": "bioptimus",
-      "id": "bioptimus/H-optimus-0",
-      "downloads": 49540,
-      "likes": 146,
-      "pipeline_tag": "image-feature-extraction",
-      "lastModified": "2026-11-26T09:01:10.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "facebook",
-      "id": "facebook/dinov3-convnext-small-pretrain-lvd1689m",
-      "downloads": 24793,
-      "likes": 58,
-      "pipeline_tag": "image-feature-extraction",
-      "lastModified": "2025-08-19T09:00:26.000Z",
-      "numParameters": 49454688,
-      "repoType": "model"
-    },
-    {
       "author": "facebook",
       "id": "facebook/dinov3-convnext-tiny-pretrain-lvd1689m",
-      "downloads": 181232,
-      "likes": 109,
+      "downloads": 176593,
+      "likes": 112,
       "pipeline_tag": "image-feature-extraction",
       "lastModified": "2025-08-19T09:00:31.000Z",
       "numParameters": 27820128,
+      "repoType": "model"
+    },
+    {
+      "author": "facebook",
+      "id": "facebook/dinov3-vit7b16-pretrain-sat493m",
+      "downloads": 1061,
+      "likes": 62,
+      "pipeline_tag": "image-feature-extraction",
+      "lastModified": "2025-08-19T09:00:39.000Z",
+      "numParameters": 6716035072,
       "repoType": "model"
     },
     {
@@ -187,7 +167,7 @@
     {
       "author": "prov-gigapath",
       "id": "prov-gigapath/prov-gigapath-flash",
-      "downloads": 768,
+      "downloads": 824,
       "likes": 24,
       "pipeline_tag": "image-feature-extraction",
       "lastModified": "2026-08-07T17:31:03.000Z",
@@ -195,39 +175,19 @@
       "repoType": "model"
     },
     {
-      "author": "chiikabu-labs",
-      "id": "chiikabu-labs/chipoint-2",
-      "downloads": 72,
-      "likes": 12,
+      "author": "NKI-AI",
+      "id": "NKI-AI/juno-b-3d",
+      "downloads": 57,
+      "likes": 2,
       "pipeline_tag": "image-feature-extraction",
-      "lastModified": "2026-08-19T10:07:05.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "google",
-      "id": "google/vit-base-patch16-224-in21k",
-      "downloads": 1259712,
-      "likes": 424,
-      "pipeline_tag": "image-feature-extraction",
-      "lastModified": "2024-02-05T16:37:39.000Z",
-      "numParameters": 86389248,
-      "repoType": "model"
-    },
-    {
-      "author": "facebook",
-      "id": "facebook/dinov2-base",
-      "downloads": 4671882,
-      "likes": 216,
-      "pipeline_tag": "image-feature-extraction",
-      "lastModified": "2024-01-17T08:27:01.000Z",
-      "numParameters": 86580480,
+      "lastModified": "2026-12-18T08:50:34.000Z",
+      "numParameters": 87086592,
       "repoType": "model"
     },
     {
       "author": "facebook",
       "id": "facebook/dinov2-large",
-      "downloads": 640245,
+      "downloads": 642275,
       "likes": 124,
       "pipeline_tag": "image-feature-extraction",
       "lastModified": "2023-09-06T11:23:50.000Z",
@@ -237,7 +197,7 @@
     {
       "author": "facebook",
       "id": "facebook/dinov2-small",
-      "downloads": 2219737,
+      "downloads": 2210419,
       "likes": 96,
       "pipeline_tag": "image-feature-extraction",
       "lastModified": "2023-09-06T11:24:10.000Z",
@@ -245,9 +205,19 @@
       "repoType": "model"
     },
     {
+      "author": "timm",
+      "id": "timm/vit_base_patch14_reg4_dinov2.lvd142m",
+      "downloads": 1092875,
+      "likes": 16,
+      "pipeline_tag": "image-feature-extraction",
+      "lastModified": "2025-01-21T21:13:13.000Z",
+      "numParameters": 86582016,
+      "repoType": "model"
+    },
+    {
       "author": "owkin",
       "id": "owkin/phikon-v2",
-      "downloads": 24268,
+      "downloads": 25394,
       "likes": 59,
       "pipeline_tag": "image-feature-extraction",
       "lastModified": "2026-01-19T08:58:52.000Z",
@@ -257,7 +227,7 @@
     {
       "author": "microsoft",
       "id": "microsoft/rad-dino",
-      "downloads": 65693,
+      "downloads": 66633,
       "likes": 93,
       "pipeline_tag": "image-feature-extraction",
       "lastModified": "2026-05-12T13:09:23.000Z",
@@ -267,8 +237,8 @@
     {
       "author": "prov-gigapath",
       "id": "prov-gigapath/prov-gigapath",
-      "downloads": 26986,
-      "likes": 231,
+      "downloads": 26885,
+      "likes": 232,
       "pipeline_tag": "image-feature-extraction",
       "lastModified": "2026-08-07T17:30:48.000Z",
       "numParameters": null,
@@ -277,7 +247,7 @@
     {
       "author": "paige-ai",
       "id": "paige-ai/Virchow",
-      "downloads": 3658,
+      "downloads": 3725,
       "likes": 91,
       "pipeline_tag": "image-feature-extraction",
       "lastModified": "2024-09-03T20:21:08.000Z",
@@ -287,7 +257,7 @@
     {
       "author": "ibm-nasa-geospatial",
       "id": "ibm-nasa-geospatial/Prithvi-WxC-1.0-2300M",
-      "downloads": 1878,
+      "downloads": 1881,
       "likes": 91,
       "pipeline_tag": "image-feature-extraction",
       "lastModified": "2025-09-05T15:16:47.000Z",
@@ -297,13 +267,43 @@
     {
       "author": "facebook",
       "id": "facebook/dinov2-with-registers-small",
-      "downloads": 82407,
+      "downloads": 74958,
       "likes": 10,
       "pipeline_tag": "image-feature-extraction",
       "lastModified": "2024-12-23T09:40:35.000Z",
       "numParameters": 22058112,
       "repoType": "model"
+    },
+    {
+      "author": "bioptimus",
+      "id": "bioptimus/H0-mini",
+      "downloads": 2501,
+      "likes": 47,
+      "pipeline_tag": "image-feature-extraction",
+      "lastModified": "2026-11-26T09:00:59.000Z",
+      "numParameters": 85739520,
+      "repoType": "model"
+    },
+    {
+      "author": "gberton",
+      "id": "gberton/MegaLoc",
+      "downloads": 84530,
+      "likes": 12,
+      "pipeline_tag": "image-feature-extraction",
+      "lastModified": "2026-09-19T23:01:33.000Z",
+      "numParameters": 228639552,
+      "repoType": "model"
+    },
+    {
+      "author": "google",
+      "id": "google/hear-pytorch",
+      "downloads": 1151,
+      "likes": 38,
+      "pipeline_tag": "image-feature-extraction",
+      "lastModified": "2025-05-07T16:47:51.000Z",
+      "numParameters": null,
+      "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-23T00:00:16.281Z"
+  "fetchedAt": "2026-12-23T23:53:41.123Z"
 }

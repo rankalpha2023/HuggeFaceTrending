@@ -1,13 +1,13 @@
 {
   "category": "text-ranking",
   "sort": "downloads",
-  "totalItems": 1723,
+  "totalItems": 1741,
   "fetchedItems": 30,
   "models": [
     {
       "author": "cross-encoder",
       "id": "cross-encoder/ms-marco-MiniLM-L6-v2",
-      "downloads": 47644536,
+      "downloads": 47278777,
       "likes": 338,
       "pipeline_tag": "text-ranking",
       "lastModified": "2026-08-09T15:22:24.000Z",
@@ -17,7 +17,7 @@
     {
       "author": "hindsight-ai",
       "id": "hindsight-ai/hs-rerank-1",
-      "downloads": 2429448,
+      "downloads": 2461577,
       "likes": 21,
       "pipeline_tag": "text-ranking",
       "lastModified": "2026-11-25T17:48:26.000Z",
@@ -27,7 +27,7 @@
     {
       "author": "cross-encoder",
       "id": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
-      "downloads": 2114215,
+      "downloads": 2129598,
       "likes": 86,
       "pipeline_tag": "text-ranking",
       "lastModified": "2025-04-15T08:03:02.000Z",
@@ -37,7 +37,7 @@
     {
       "author": "Alibaba-NLP",
       "id": "Alibaba-NLP/gte-multilingual-reranker-base",
-      "downloads": 1991991,
+      "downloads": 2066511,
       "likes": 199,
       "pipeline_tag": "text-ranking",
       "lastModified": "2026-11-21T09:29:47.000Z",
@@ -45,19 +45,9 @@
       "repoType": "model"
     },
     {
-      "author": "Qwen",
-      "id": "Qwen/Qwen3-Reranker-4B",
-      "downloads": 1938407,
-      "likes": 195,
-      "pipeline_tag": "text-ranking",
-      "lastModified": "2026-04-16T08:56:07.000Z",
-      "numParameters": 4021784576,
-      "repoType": "model"
-    },
-    {
       "author": "cross-encoder",
       "id": "cross-encoder/ms-marco-MiniLM-L4-v2",
-      "downloads": 1931829,
+      "downloads": 1953410,
       "likes": 18,
       "pipeline_tag": "text-ranking",
       "lastModified": "2025-08-29T14:36:22.000Z",
@@ -65,9 +55,19 @@
       "repoType": "model"
     },
     {
+      "author": "Qwen",
+      "id": "Qwen/Qwen3-Reranker-4B",
+      "downloads": 1941193,
+      "likes": 196,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-04-16T08:56:07.000Z",
+      "numParameters": 4021784576,
+      "repoType": "model"
+    },
+    {
       "author": "Alibaba-NLP",
       "id": "Alibaba-NLP/gte-reranker-modernbert-base",
-      "downloads": 1198533,
+      "downloads": 1173840,
       "likes": 103,
       "pipeline_tag": "text-ranking",
       "lastModified": "2025-07-04T10:03:42.000Z",
@@ -77,7 +77,7 @@
     {
       "author": "cross-encoder",
       "id": "cross-encoder/ms-marco-MiniLM-L12-v2",
-      "downloads": 1132627,
+      "downloads": 1128765,
       "likes": 114,
       "pipeline_tag": "text-ranking",
       "lastModified": "2025-08-29T14:37:04.000Z",
@@ -87,8 +87,8 @@
     {
       "author": "Qwen",
       "id": "Qwen/Qwen3-Reranker-0.6B",
-      "downloads": 980516,
-      "likes": 447,
+      "downloads": 961786,
+      "likes": 446,
       "pipeline_tag": "text-ranking",
       "lastModified": "2026-04-16T08:55:59.000Z",
       "numParameters": 595776512,
@@ -97,7 +97,7 @@
     {
       "author": "jinaai",
       "id": "jinaai/jina-reranker-v3",
-      "downloads": 757078,
+      "downloads": 759089,
       "likes": 146,
       "pipeline_tag": "text-ranking",
       "lastModified": "2026-08-10T03:54:29.000Z",
@@ -107,7 +107,7 @@
     {
       "author": "jinaai",
       "id": "jinaai/jina-reranker-v2-base-multilingual",
-      "downloads": 704037,
+      "downloads": 693951,
       "likes": 361,
       "pipeline_tag": "text-ranking",
       "lastModified": "2025-10-21T05:59:46.000Z",
@@ -117,7 +117,7 @@
     {
       "author": "Qwen",
       "id": "Qwen/Qwen3-VL-Reranker-2B",
-      "downloads": 677643,
+      "downloads": 688384,
       "likes": 232,
       "pipeline_tag": "text-ranking",
       "lastModified": "2026-04-16T08:55:33.000Z",
@@ -127,7 +127,7 @@
     {
       "author": "cross-encoder",
       "id": "cross-encoder/ms-marco-TinyBERT-L2-v2",
-      "downloads": 280394,
+      "downloads": 279542,
       "likes": 44,
       "pipeline_tag": "text-ranking",
       "lastModified": "2025-08-29T14:37:18.000Z",
@@ -137,7 +137,7 @@
     {
       "author": "cross-encoder",
       "id": "cross-encoder/ms-marco-electra-base",
-      "downloads": 239395,
+      "downloads": 238852,
       "likes": 7,
       "pipeline_tag": "text-ranking",
       "lastModified": "2025-08-29T14:35:07.000Z",
@@ -147,7 +147,7 @@
     {
       "author": "mixedbread-ai",
       "id": "mixedbread-ai/mxbai-rerank-xsmall-v1",
-      "downloads": 159320,
+      "downloads": 157900,
       "likes": 59,
       "pipeline_tag": "text-ranking",
       "lastModified": "2025-04-02T14:42:01.000Z",
@@ -157,8 +157,8 @@
     {
       "author": "ggml-org",
       "id": "ggml-org/Qwen3-Reranker-0.6B-Q8_0-GGUF",
-      "downloads": 142766,
-      "likes": 34,
+      "downloads": 149294,
+      "likes": 35,
       "pipeline_tag": "text-ranking",
       "lastModified": "2025-10-03T10:19:38.000Z",
       "numParameters": 595778560,
@@ -167,7 +167,7 @@
     {
       "author": "cross-encoder",
       "id": "cross-encoder/stsb-roberta-base",
-      "downloads": 139932,
+      "downloads": 139006,
       "likes": 5,
       "pipeline_tag": "text-ranking",
       "lastModified": "2025-04-11T08:18:13.000Z",
@@ -177,7 +177,7 @@
     {
       "author": "cross-encoder",
       "id": "cross-encoder/ms-marco-MiniLM-L2-v2",
-      "downloads": 137942,
+      "downloads": 137019,
       "likes": 14,
       "pipeline_tag": "text-ranking",
       "lastModified": "2025-08-29T14:36:35.000Z",
@@ -187,7 +187,7 @@
     {
       "author": "cross-encoder",
       "id": "cross-encoder/stsb-roberta-large",
-      "downloads": 113094,
+      "downloads": 107619,
       "likes": 15,
       "pipeline_tag": "text-ranking",
       "lastModified": "2025-04-15T08:22:58.000Z",
@@ -195,19 +195,9 @@
       "repoType": "model"
     },
     {
-      "author": "Horizon-Labs",
-      "id": "Horizon-Labs/multilingual-reranker-small",
-      "downloads": 99954,
-      "likes": 5,
-      "pipeline_tag": "text-ranking",
-      "lastModified": "2026-11-30T21:57:57.000Z",
-      "numParameters": 140641921,
-      "repoType": "model"
-    },
-    {
       "author": "cross-encoder",
       "id": "cross-encoder/qnli-electra-base",
-      "downloads": 99737,
+      "downloads": 103013,
       "likes": 5,
       "pipeline_tag": "text-ranking",
       "lastModified": "2025-04-11T08:51:48.000Z",
@@ -215,19 +205,9 @@
       "repoType": "model"
     },
     {
-      "author": "cross-encoder",
-      "id": "cross-encoder/stsb-distilroberta-base",
-      "downloads": 95510,
-      "likes": 9,
-      "pipeline_tag": "text-ranking",
-      "lastModified": "2025-04-15T08:19:49.000Z",
-      "numParameters": 82119683,
-      "repoType": "model"
-    },
-    {
       "author": "mixedbread-ai",
       "id": "mixedbread-ai/mxbai-rerank-large-v2",
-      "downloads": 94191,
+      "downloads": 94201,
       "likes": 147,
       "pipeline_tag": "text-ranking",
       "lastModified": "2026-04-08T08:36:49.000Z",
@@ -235,9 +215,19 @@
       "repoType": "model"
     },
     {
+      "author": "cross-encoder",
+      "id": "cross-encoder/stsb-distilroberta-base",
+      "downloads": 93737,
+      "likes": 9,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2025-04-15T08:19:49.000Z",
+      "numParameters": 82119683,
+      "repoType": "model"
+    },
+    {
       "author": "jinaai",
       "id": "jinaai/jina-reranker-v1-turbo-en",
-      "downloads": 84315,
+      "downloads": 88759,
       "likes": 67,
       "pipeline_tag": "text-ranking",
       "lastModified": "2025-09-10T09:50:56.000Z",
@@ -245,9 +235,19 @@
       "repoType": "model"
     },
     {
+      "author": "Horizon-Labs",
+      "id": "Horizon-Labs/multilingual-reranker-small",
+      "downloads": 86803,
+      "likes": 5,
+      "pipeline_tag": "text-ranking",
+      "lastModified": "2026-11-30T21:57:57.000Z",
+      "numParameters": 140641921,
+      "repoType": "model"
+    },
+    {
       "author": "dragonkue",
       "id": "dragonkue/bge-reranker-v2-m3-ko",
-      "downloads": 83763,
+      "downloads": 80310,
       "likes": 27,
       "pipeline_tag": "text-ranking",
       "lastModified": "2025-04-03T06:27:16.000Z",
@@ -257,7 +257,7 @@
     {
       "author": "tomaarsen",
       "id": "tomaarsen/Qwen3-Reranker-0.6B-seq-cls",
-      "downloads": 57126,
+      "downloads": 58178,
       "likes": 39,
       "pipeline_tag": "text-ranking",
       "lastModified": "2025-07-10T10:53:12.000Z",
@@ -267,7 +267,7 @@
     {
       "author": "cl-nagoya",
       "id": "cl-nagoya/ruri-v3-reranker-310m",
-      "downloads": 56399,
+      "downloads": 57468,
       "likes": 18,
       "pipeline_tag": "text-ranking",
       "lastModified": "2025-04-18T05:29:15.000Z",
@@ -277,7 +277,7 @@
     {
       "author": "Qwen",
       "id": "Qwen/Qwen3-Reranker-8B",
-      "downloads": 50126,
+      "downloads": 51167,
       "likes": 297,
       "pipeline_tag": "text-ranking",
       "lastModified": "2026-04-16T08:56:16.000Z",
@@ -287,7 +287,7 @@
     {
       "author": "cross-encoder-testing",
       "id": "cross-encoder-testing/reranker-bert-tiny-gooaq-bce",
-      "downloads": 42020,
+      "downloads": 42641,
       "likes": 0,
       "pipeline_tag": "text-ranking",
       "lastModified": "2025-04-02T14:23:49.000Z",
@@ -297,7 +297,7 @@
     {
       "author": "cross-encoder",
       "id": "cross-encoder/qnli-distilroberta-base",
-      "downloads": 36105,
+      "downloads": 36048,
       "likes": 1,
       "pipeline_tag": "text-ranking",
       "lastModified": "2025-04-11T08:54:34.000Z",
@@ -305,5 +305,5 @@
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-23T00:00:53.957Z"
+  "fetchedAt": "2026-12-23T23:54:17.481Z"
 }

@@ -1,14 +1,14 @@
 {
   "category": "mask-generation",
   "sort": "trending",
-  "totalItems": 450,
+  "totalItems": 452,
   "fetchedItems": 30,
   "models": [
     {
       "author": "facebook",
       "id": "facebook/sam3",
-      "downloads": 1035673,
-      "likes": 9307,
+      "downloads": 1015502,
+      "likes": 9379,
       "pipeline_tag": "mask-generation",
       "lastModified": "2025-11-20T22:05:08.000Z",
       "numParameters": 859922360,
@@ -17,8 +17,8 @@
     {
       "author": "facebook",
       "id": "facebook/sam3.1",
-      "downloads": 70646,
-      "likes": 2016,
+      "downloads": 80265,
+      "likes": 2027,
       "pipeline_tag": "mask-generation",
       "lastModified": "2026-03-27T17:40:55.000Z",
       "numParameters": null,
@@ -27,7 +27,7 @@
     {
       "author": "Comfy-Org",
       "id": "Comfy-Org/BiRefNet-v2",
-      "downloads": 44953,
+      "downloads": 49006,
       "likes": 37,
       "pipeline_tag": "mask-generation",
       "lastModified": "2026-12-09T12:40:33.000Z",
@@ -35,19 +35,9 @@
       "repoType": "model"
     },
     {
-      "author": "facebook",
-      "id": "facebook/sam2.1-hiera-large",
-      "downloads": 381562,
-      "likes": 156,
-      "pipeline_tag": "mask-generation",
-      "lastModified": "2025-08-15T21:19:57.000Z",
-      "numParameters": 224447154,
-      "repoType": "model"
-    },
-    {
       "author": "litert-community",
       "id": "litert-community/MediaPipe-MaskTracker-EdgeTAM",
-      "downloads": 1120,
+      "downloads": 1610,
       "likes": 2,
       "pipeline_tag": "mask-generation",
       "lastModified": "2026-12-22T00:49:31.000Z",
@@ -57,7 +47,7 @@
     {
       "author": "facebook",
       "id": "facebook/sam-vit-huge",
-      "downloads": 207516,
+      "downloads": 210888,
       "likes": 201,
       "pipeline_tag": "mask-generation",
       "lastModified": "2024-01-11T19:23:32.000Z",
@@ -67,7 +57,7 @@
     {
       "author": "facebook",
       "id": "facebook/sam-vit-base",
-      "downloads": 558141,
+      "downloads": 556498,
       "likes": 177,
       "pipeline_tag": "mask-generation",
       "lastModified": "2024-01-11T19:23:17.000Z",
@@ -77,7 +67,7 @@
     {
       "author": "Xenova",
       "id": "Xenova/slimsam-77-uniform",
-      "downloads": 89986,
+      "downloads": 91405,
       "likes": 32,
       "pipeline_tag": "mask-generation",
       "lastModified": "2026-03-18T23:10:20.000Z",
@@ -85,19 +75,29 @@
       "repoType": "model"
     },
     {
-      "author": "apple",
-      "id": "apple/coreml-sam2-tiny",
-      "downloads": 369,
-      "likes": 20,
+      "author": "facebook",
+      "id": "facebook/sam2.1-hiera-large",
+      "downloads": 374712,
+      "likes": 156,
       "pipeline_tag": "mask-generation",
-      "lastModified": "2024-09-12T10:59:15.000Z",
-      "numParameters": null,
+      "lastModified": "2025-08-15T21:19:57.000Z",
+      "numParameters": 224447154,
+      "repoType": "model"
+    },
+    {
+      "author": "facebook",
+      "id": "facebook/sam2.1-hiera-small",
+      "downloads": 205118,
+      "likes": 25,
+      "pipeline_tag": "mask-generation",
+      "lastModified": "2025-08-15T21:18:57.000Z",
+      "numParameters": 46060866,
       "repoType": "model"
     },
     {
       "author": "unsloth",
       "id": "unsloth/sam3.1",
-      "downloads": 8773,
+      "downloads": 9011,
       "likes": 48,
       "pipeline_tag": "mask-generation",
       "lastModified": "2026-10-20T06:43:36.000Z",
@@ -107,7 +107,7 @@
     {
       "author": "facebook",
       "id": "facebook/sam-vit-large",
-      "downloads": 35739,
+      "downloads": 36760,
       "likes": 35,
       "pipeline_tag": "mask-generation",
       "lastModified": "2024-01-11T19:23:46.000Z",
@@ -117,7 +117,7 @@
     {
       "author": "fxmarty",
       "id": "fxmarty/sam-vit-tiny-random",
-      "downloads": 522,
+      "downloads": 754,
       "likes": 1,
       "pipeline_tag": "mask-generation",
       "lastModified": "2023-04-20T12:42:14.000Z",
@@ -127,7 +127,7 @@
     {
       "author": "wanglab",
       "id": "wanglab/medsam-vit-base",
-      "downloads": 11303,
+      "downloads": 11082,
       "likes": 24,
       "pipeline_tag": "mask-generation",
       "lastModified": "2023-05-03T07:03:04.000Z",
@@ -147,7 +147,7 @@
     {
       "author": "Xenova",
       "id": "Xenova/sam-vit-base",
-      "downloads": 3166,
+      "downloads": 3203,
       "likes": 8,
       "pipeline_tag": "mask-generation",
       "lastModified": "2026-03-18T23:08:56.000Z",
@@ -157,7 +157,7 @@
     {
       "author": "masapasa",
       "id": "masapasa/breast-cancer-segmentation",
-      "downloads": 7,
+      "downloads": 8,
       "likes": 1,
       "pipeline_tag": "mask-generation",
       "lastModified": "2023-05-12T10:44:59.000Z",
@@ -167,7 +167,7 @@
     {
       "author": "masapasa",
       "id": "masapasa/medsam-vit-base-cancer",
-      "downloads": 10,
+      "downloads": 11,
       "likes": 0,
       "pipeline_tag": "mask-generation",
       "lastModified": "2023-05-12T11:29:23.000Z",
@@ -177,7 +177,7 @@
     {
       "author": "h2thez3",
       "id": "h2thez3/sam_busi",
-      "downloads": 6,
+      "downloads": 7,
       "likes": 0,
       "pipeline_tag": "mask-generation",
       "lastModified": "2023-05-28T08:14:22.000Z",
@@ -207,7 +207,7 @@
     {
       "author": "ahishamm",
       "id": "ahishamm/skinsam",
-      "downloads": 55,
+      "downloads": 58,
       "likes": 1,
       "pipeline_tag": "mask-generation",
       "lastModified": "2024-11-27T06:27:49.000Z",
@@ -217,7 +217,7 @@
     {
       "author": "merve",
       "id": "merve/sam-finetuned",
-      "downloads": 25,
+      "downloads": 28,
       "likes": 0,
       "pipeline_tag": "mask-generation",
       "lastModified": "2023-07-11T06:50:29.000Z",
@@ -227,7 +227,7 @@
     {
       "author": "flaviagiammarino",
       "id": "flaviagiammarino/medsam-vit-base",
-      "downloads": 1131,
+      "downloads": 1089,
       "likes": 17,
       "pipeline_tag": "mask-generation",
       "lastModified": "2023-07-13T15:43:56.000Z",
@@ -237,7 +237,7 @@
     {
       "author": "ahishamm",
       "id": "ahishamm/skinsam_large",
-      "downloads": 3,
+      "downloads": 5,
       "likes": 0,
       "pipeline_tag": "mask-generation",
       "lastModified": "2023-07-11T19:12:50.000Z",
@@ -247,7 +247,7 @@
     {
       "author": "ZoeVN",
       "id": "ZoeVN/sam_full_finetune_breastcancer",
-      "downloads": 12,
+      "downloads": 13,
       "likes": 1,
       "pipeline_tag": "mask-generation",
       "lastModified": "2023-07-13T11:41:28.000Z",
@@ -257,7 +257,7 @@
     {
       "author": "ahishamm",
       "id": "ahishamm/skinsam_focalloss_base",
-      "downloads": 7,
+      "downloads": 9,
       "likes": 0,
       "pipeline_tag": "mask-generation",
       "lastModified": "2023-07-22T11:32:56.000Z",
@@ -267,7 +267,7 @@
     {
       "author": "ahishamm",
       "id": "ahishamm/skinsam_focalloss_base_combined",
-      "downloads": 5,
+      "downloads": 6,
       "likes": 0,
       "pipeline_tag": "mask-generation",
       "lastModified": "2023-07-22T17:57:36.000Z",
@@ -277,7 +277,7 @@
     {
       "author": "ahishamm",
       "id": "ahishamm/skinsam_focalloss_large",
-      "downloads": 6,
+      "downloads": 8,
       "likes": 0,
       "pipeline_tag": "mask-generation",
       "lastModified": "2023-07-23T10:15:47.000Z",
@@ -305,5 +305,5 @@
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-23T00:00:32.369Z"
+  "fetchedAt": "2026-12-23T23:53:56.320Z"
 }

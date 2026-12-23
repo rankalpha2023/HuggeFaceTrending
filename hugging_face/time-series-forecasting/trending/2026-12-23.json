@@ -1,24 +1,14 @@
 {
   "category": "time-series-forecasting",
   "sort": "trending",
-  "totalItems": 1325,
+  "totalItems": 1334,
   "fetchedItems": 30,
   "models": [
     {
-      "author": "amazon",
-      "id": "amazon/chronos-3-base",
-      "downloads": 25539,
-      "likes": 109,
-      "pipeline_tag": "time-series-forecasting",
-      "lastModified": "2026-12-18T15:35:09.000Z",
-      "numParameters": 473358766,
-      "repoType": "model"
-    },
-    {
       "author": "google",
       "id": "google/timesfm-3.0-pytorch",
-      "downloads": 379012,
-      "likes": 1022,
+      "downloads": 380910,
+      "likes": 1025,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-11-27T07:27:25.000Z",
       "numParameters": 330710976,
@@ -26,8 +16,18 @@
     },
     {
       "author": "amazon",
+      "id": "amazon/chronos-3-base",
+      "downloads": 28266,
+      "likes": 110,
+      "pipeline_tag": "time-series-forecasting",
+      "lastModified": "2026-12-18T15:35:09.000Z",
+      "numParameters": 473358766,
+      "repoType": "model"
+    },
+    {
+      "author": "amazon",
       "id": "amazon/chronos-3-large",
-      "downloads": 11678,
+      "downloads": 12420,
       "likes": 39,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-12-18T15:35:06.000Z",
@@ -37,17 +37,27 @@
     {
       "author": "autogluon",
       "id": "autogluon/chronos-2",
-      "downloads": 130989063,
-      "likes": 66,
+      "downloads": 129900670,
+      "likes": 67,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-12-17T18:59:39.000Z",
       "numParameters": 119477664,
       "repoType": "model"
     },
     {
+      "author": "mistralai",
+      "id": "mistralai/Timestral-209M",
+      "downloads": 27449,
+      "likes": 495,
+      "pipeline_tag": "time-series-forecasting",
+      "lastModified": "2026-10-15T15:33:49.000Z",
+      "numParameters": 209312256,
+      "repoType": "model"
+    },
+    {
       "author": "NeoQuasar",
       "id": "NeoQuasar/Kronos-base",
-      "downloads": 507938,
+      "downloads": 508391,
       "likes": 342,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2025-09-09T14:08:15.000Z",
@@ -57,7 +67,7 @@
     {
       "author": "amazon",
       "id": "amazon/chronos-2",
-      "downloads": 10681444,
+      "downloads": 10646322,
       "likes": 526,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-12-17T18:56:37.000Z",
@@ -65,29 +75,9 @@
       "repoType": "model"
     },
     {
-      "author": "mistralai",
-      "id": "mistralai/Timestral-209M",
-      "downloads": 27184,
-      "likes": 493,
-      "pipeline_tag": "time-series-forecasting",
-      "lastModified": "2026-10-15T15:33:49.000Z",
-      "numParameters": 209312256,
-      "repoType": "model"
-    },
-    {
-      "author": "NeoQuasar",
-      "id": "NeoQuasar/Kronos-Tokenizer-base",
-      "downloads": 3369472,
-      "likes": 104,
-      "pipeline_tag": "time-series-forecasting",
-      "lastModified": "2025-09-09T14:10:02.000Z",
-      "numParameters": 3958258,
-      "repoType": "model"
-    },
-    {
       "author": "h2oai",
       "id": "h2oai/timeh2o-v1",
-      "downloads": 2405,
+      "downloads": 2325,
       "likes": 51,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-12-14T21:56:19.000Z",
@@ -97,7 +87,7 @@
     {
       "author": "ibm-granite",
       "id": "ibm-granite/granite-timeseries-ttm-r2",
-      "downloads": 104632,
+      "downloads": 108047,
       "likes": 172,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2025-02-26T13:33:01.000Z",
@@ -105,9 +95,19 @@
       "repoType": "model"
     },
     {
+      "author": "NeoQuasar",
+      "id": "NeoQuasar/Kronos-Tokenizer-base",
+      "downloads": 3356826,
+      "likes": 104,
+      "pipeline_tag": "time-series-forecasting",
+      "lastModified": "2025-09-09T14:10:02.000Z",
+      "numParameters": 3958258,
+      "repoType": "model"
+    },
+    {
       "author": "google",
       "id": "google/timesfm-2.5-200m-pytorch",
-      "downloads": 1602297,
+      "downloads": 1614488,
       "likes": 283,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2025-10-02T17:21:38.000Z",
@@ -117,7 +117,7 @@
     {
       "author": "ant-intl",
       "id": "ant-intl/Falcon-TST_Large",
-      "downloads": 596,
+      "downloads": 592,
       "likes": 21,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2025-10-20T13:53:17.000Z",
@@ -127,7 +127,7 @@
     {
       "author": "keras-io",
       "id": "keras-io/timeseries_transformer_classification",
-      "downloads": 149,
+      "downloads": 153,
       "likes": 15,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2024-07-09T13:35:48.000Z",
@@ -137,7 +137,7 @@
     {
       "author": "Salesforce",
       "id": "Salesforce/moirai-1.0-R-large",
-      "downloads": 1988,
+      "downloads": 1754,
       "likes": 89,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2025-01-21T09:07:59.000Z",
@@ -147,7 +147,7 @@
     {
       "author": "amazon",
       "id": "amazon/chronos-t5-small",
-      "downloads": 557899,
+      "downloads": 556645,
       "likes": 141,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-12-17T18:59:36.000Z",
@@ -157,7 +157,7 @@
     {
       "author": "amazon",
       "id": "amazon/chronos-t5-large",
-      "downloads": 33263,
+      "downloads": 39728,
       "likes": 184,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-12-17T18:59:32.000Z",
@@ -167,7 +167,7 @@
     {
       "author": "amazon",
       "id": "amazon/chronos-t5-tiny",
-      "downloads": 326051,
+      "downloads": 325073,
       "likes": 123,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-12-17T18:59:37.000Z",
@@ -177,7 +177,7 @@
     {
       "author": "ibm-granite",
       "id": "ibm-granite/granite-timeseries-ttm-r1",
-      "downloads": 11228,
+      "downloads": 11150,
       "likes": 333,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2025-01-30T14:38:28.000Z",
@@ -187,7 +187,7 @@
     {
       "author": "google",
       "id": "google/timesfm-1.0-200m",
-      "downloads": 334,
+      "downloads": 332,
       "likes": 846,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2024-05-17T17:29:47.000Z",
@@ -197,7 +197,7 @@
     {
       "author": "AutonLab",
       "id": "AutonLab/MOMENT-1-large",
-      "downloads": 46611,
+      "downloads": 35022,
       "likes": 104,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2025-03-26T01:44:19.000Z",
@@ -207,7 +207,7 @@
     {
       "author": "amazon",
       "id": "amazon/chronos-bolt-tiny",
-      "downloads": 266771,
+      "downloads": 269943,
       "likes": 32,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-12-17T18:59:29.000Z",
@@ -217,7 +217,7 @@
     {
       "author": "amazon",
       "id": "amazon/chronos-bolt-base",
-      "downloads": 550981,
+      "downloads": 519308,
       "likes": 86,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-12-17T18:59:25.000Z",
@@ -227,7 +227,7 @@
     {
       "author": "google",
       "id": "google/timesfm-2.0-500m-pytorch",
-      "downloads": 18165,
+      "downloads": 17920,
       "likes": 268,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2025-04-16T15:51:43.000Z",
@@ -237,7 +237,7 @@
     {
       "author": "ibm-granite",
       "id": "ibm-granite/granite-timeseries-flowstate-r1",
-      "downloads": 19872,
+      "downloads": 19143,
       "likes": 30,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-04-29T14:31:21.000Z",
@@ -247,7 +247,7 @@
     {
       "author": "FinText",
       "id": "FinText/Chronos_Small_2023_US",
-      "downloads": 235,
+      "downloads": 239,
       "likes": 1,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2025-11-13T17:09:42.000Z",
@@ -255,19 +255,9 @@
       "repoType": "model"
     },
     {
-      "author": "sebastien-burel",
-      "id": "sebastien-burel/vilaine-amont-flood-forecast",
-      "downloads": 0,
-      "likes": 1,
-      "pipeline_tag": "time-series-forecasting",
-      "lastModified": "2026-03-11T16:31:07.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "Datadog",
       "id": "Datadog/Toto-2.0-2.5B",
-      "downloads": 3965,
+      "downloads": 3991,
       "likes": 59,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-06-04T11:43:04.000Z",
@@ -277,7 +267,7 @@
     {
       "author": "ibm-granite",
       "id": "ibm-granite/granite-timeseries-ttm-r3",
-      "downloads": 1189436,
+      "downloads": 1189475,
       "likes": 23,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-07-02T04:42:55.000Z",
@@ -287,7 +277,7 @@
     {
       "author": "LG-AI-Research",
       "id": "LG-AI-Research/EXAONE-Forecast-for-Finance-1.0",
-      "downloads": 3096,
+      "downloads": 2995,
       "likes": 12,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-10-21T06:22:16.000Z",
@@ -295,15 +285,25 @@
       "repoType": "model"
     },
     {
-      "author": "aixk",
-      "id": "aixk/gold-monthly",
-      "downloads": 13,
-      "likes": 2,
+      "author": "theforecastingcompany",
+      "id": "theforecastingcompany/t0-gamma",
+      "downloads": 89261,
+      "likes": 52,
       "pipeline_tag": "time-series-forecasting",
-      "lastModified": "2026-10-07T08:45:52.000Z",
-      "numParameters": 566560,
+      "lastModified": "2026-11-09T10:53:00.000Z",
+      "numParameters": 255614293,
+      "repoType": "model"
+    },
+    {
+      "author": "mistralai",
+      "id": "mistralai/Timestral-5M",
+      "downloads": 8973,
+      "likes": 94,
+      "pipeline_tag": "time-series-forecasting",
+      "lastModified": "2026-10-15T15:35:21.000Z",
+      "numParameters": 5208960,
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-23T00:01:01.323Z"
+  "fetchedAt": "2026-12-23T23:54:24.698Z"
 }

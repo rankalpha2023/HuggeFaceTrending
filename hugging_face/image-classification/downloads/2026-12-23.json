@@ -1,33 +1,23 @@
 {
   "category": "image-classification",
   "sort": "downloads",
-  "totalItems": 32048,
+  "totalItems": 32062,
   "fetchedItems": 30,
   "models": [
     {
       "author": "timm",
       "id": "timm/tf_efficientnetv2_s.in21k_ft_in1k",
-      "downloads": 7277939,
-      "likes": 13,
+      "downloads": 7542237,
+      "likes": 12,
       "pipeline_tag": "image-classification",
       "lastModified": "2025-01-21T18:20:45.000Z",
       "numParameters": 21612360,
       "repoType": "model"
     },
     {
-      "author": "google",
-      "id": "google/vit-base-patch16-224",
-      "downloads": 3612510,
-      "likes": 1044,
-      "pipeline_tag": "image-classification",
-      "lastModified": "2023-09-05T15:27:12.000Z",
-      "numParameters": 86567656,
-      "repoType": "model"
-    },
-    {
       "author": "timm",
       "id": "timm/efficientnetv2_rw_s.ra2_in1k",
-      "downloads": 3419929,
+      "downloads": 3420007,
       "likes": 5,
       "pipeline_tag": "image-classification",
       "lastModified": "2025-01-21T18:17:29.000Z",
@@ -35,10 +25,20 @@
       "repoType": "model"
     },
     {
+      "author": "google",
+      "id": "google/vit-base-patch16-224",
+      "downloads": 3177111,
+      "likes": 1042,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2023-09-05T15:27:12.000Z",
+      "numParameters": 86567656,
+      "repoType": "model"
+    },
+    {
       "author": "timm",
       "id": "timm/resnet18.a1_in1k",
-      "downloads": 1789345,
-      "likes": 16,
+      "downloads": 1778832,
+      "likes": 15,
       "pipeline_tag": "image-classification",
       "lastModified": "2025-01-21T21:13:50.000Z",
       "numParameters": 11699112,
@@ -47,8 +47,8 @@
     {
       "author": "timm",
       "id": "timm/resnet50.a1_in1k",
-      "downloads": 1552737,
-      "likes": 44,
+      "downloads": 1553046,
+      "likes": 43,
       "pipeline_tag": "image-classification",
       "lastModified": "2025-07-11T18:17:03.000Z",
       "numParameters": 25610152,
@@ -57,7 +57,7 @@
     {
       "author": "BVRA",
       "id": "BVRA/MegaDescriptor-T-224",
-      "downloads": 1511787,
+      "downloads": 1502945,
       "likes": 3,
       "pipeline_tag": "image-classification",
       "lastModified": "2024-01-05T01:37:22.000Z",
@@ -67,8 +67,8 @@
     {
       "author": "timm",
       "id": "timm/efficientnetv2_rw_m.agc_in1k",
-      "downloads": 1363973,
-      "likes": 3,
+      "downloads": 1373751,
+      "likes": 2,
       "pipeline_tag": "image-classification",
       "lastModified": "2025-01-21T18:17:27.000Z",
       "numParameters": 53543674,
@@ -77,7 +77,7 @@
     {
       "author": "BVRA",
       "id": "BVRA/MegaDescriptor-B-224",
-      "downloads": 1307845,
+      "downloads": 1306693,
       "likes": 0,
       "pipeline_tag": "image-classification",
       "lastModified": "2024-01-05T01:37:17.000Z",
@@ -87,8 +87,8 @@
     {
       "author": "Falconsai",
       "id": "Falconsai/nsfw_image_detection",
-      "downloads": 1243224,
-      "likes": 1205,
+      "downloads": 1221854,
+      "likes": 1203,
       "pipeline_tag": "image-classification",
       "lastModified": "2026-09-07T08:55:17.000Z",
       "numParameters": 85800194,
@@ -97,7 +97,7 @@
     {
       "author": "BVRA",
       "id": "BVRA/MegaDescriptor-L-384",
-      "downloads": 1068634,
+      "downloads": 1072203,
       "likes": 19,
       "pipeline_tag": "image-classification",
       "lastModified": "2024-10-14T12:06:05.000Z",
@@ -107,7 +107,7 @@
     {
       "author": "Marqo",
       "id": "Marqo/nsfw-image-detection-384",
-      "downloads": 1007389,
+      "downloads": 1005613,
       "likes": 61,
       "pipeline_tag": "image-classification",
       "lastModified": "2024-11-27T23:13:33.000Z",
@@ -115,19 +115,9 @@
       "repoType": "model"
     },
     {
-      "author": "amunchet",
-      "id": "amunchet/rorshark-vit-base",
-      "downloads": 872938,
-      "likes": 3,
-      "pipeline_tag": "image-classification",
-      "lastModified": "2023-11-18T20:58:42.000Z",
-      "numParameters": 85800194,
-      "repoType": "model"
-    },
-    {
       "author": "AdamCodd",
       "id": "AdamCodd/vit-base-nsfw-detector",
-      "downloads": 864211,
+      "downloads": 882267,
       "likes": 84,
       "pipeline_tag": "image-classification",
       "lastModified": "2024-12-03T14:14:31.000Z",
@@ -135,9 +125,19 @@
       "repoType": "model"
     },
     {
+      "author": "amunchet",
+      "id": "amunchet/rorshark-vit-base",
+      "downloads": 870286,
+      "likes": 3,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2023-11-18T20:58:42.000Z",
+      "numParameters": 85800194,
+      "repoType": "model"
+    },
+    {
       "author": "timm",
       "id": "timm/edgenext_small.usi_in1k",
-      "downloads": 808660,
+      "downloads": 793812,
       "likes": 6,
       "pipeline_tag": "image-classification",
       "lastModified": "2025-01-21T18:05:08.000Z",
@@ -147,7 +147,7 @@
     {
       "author": "BVRA",
       "id": "BVRA/MegaDescriptor-T-CNN-288",
-      "downloads": 760583,
+      "downloads": 762794,
       "likes": 1,
       "pipeline_tag": "image-classification",
       "lastModified": "2025-02-14T11:36:36.000Z",
@@ -157,7 +157,7 @@
     {
       "author": "timm",
       "id": "timm/repvgg_a0.rvgg_in1k",
-      "downloads": 664541,
+      "downloads": 657506,
       "likes": 0,
       "pipeline_tag": "image-classification",
       "lastModified": "2025-01-21T21:10:22.000Z",
@@ -167,7 +167,7 @@
     {
       "author": "BVRA",
       "id": "BVRA/MegaDescriptor-S-224",
-      "downloads": 604391,
+      "downloads": 605528,
       "likes": 1,
       "pipeline_tag": "image-classification",
       "lastModified": "2024-01-05T01:37:19.000Z",
@@ -177,8 +177,8 @@
     {
       "author": "Freepik",
       "id": "Freepik/nsfw_image_detector",
-      "downloads": 590652,
-      "likes": 75,
+      "downloads": 601014,
+      "likes": 76,
       "pipeline_tag": "image-classification",
       "lastModified": "2025-05-09T09:04:50.000Z",
       "numParameters": 86351620,
@@ -187,7 +187,7 @@
     {
       "author": "timm",
       "id": "timm/efficientnet_b3.ra2_in1k",
-      "downloads": 565534,
+      "downloads": 566918,
       "likes": 7,
       "pipeline_tag": "image-classification",
       "lastModified": "2025-01-21T18:17:02.000Z",
@@ -197,7 +197,7 @@
     {
       "author": "timm",
       "id": "timm/efficientnet_b0.ra_in1k",
-      "downloads": 531533,
+      "downloads": 554050,
       "likes": 11,
       "pipeline_tag": "image-classification",
       "lastModified": "2025-01-21T18:16:51.000Z",
@@ -207,7 +207,7 @@
     {
       "author": "timm",
       "id": "timm/wide_resnet50_2.racm_in1k",
-      "downloads": 514758,
+      "downloads": 515700,
       "likes": 2,
       "pipeline_tag": "image-classification",
       "lastModified": "2025-01-21T21:45:51.000Z",
@@ -217,7 +217,7 @@
     {
       "author": "timm",
       "id": "timm/resnet34.a1_in1k",
-      "downloads": 500933,
+      "downloads": 513507,
       "likes": 2,
       "pipeline_tag": "image-classification",
       "lastModified": "2025-01-21T21:39:27.000Z",
@@ -227,7 +227,7 @@
     {
       "author": "timm",
       "id": "timm/convnext_tiny.in12k_ft_in1k",
-      "downloads": 439555,
+      "downloads": 438656,
       "likes": 6,
       "pipeline_tag": "image-classification",
       "lastModified": "2025-01-21T21:16:24.000Z",
@@ -235,9 +235,19 @@
       "repoType": "model"
     },
     {
+      "author": "timm",
+      "id": "timm/mobilenetv4_conv_small.e2400_r224_in1k",
+      "downloads": 407837,
+      "likes": 14,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2025-01-21T21:57:19.000Z",
+      "numParameters": 3799112,
+      "repoType": "model"
+    },
+    {
       "author": "microsoft",
       "id": "microsoft/swinv2-tiny-patch4-window16-256",
-      "downloads": 408291,
+      "downloads": 407417,
       "likes": 14,
       "pipeline_tag": "image-classification",
       "lastModified": "2022-12-10T10:09:55.000Z",
@@ -247,7 +257,7 @@
     {
       "author": "timm",
       "id": "timm/resnet18.a3_in1k",
-      "downloads": 407016,
+      "downloads": 401069,
       "likes": 0,
       "pipeline_tag": "image-classification",
       "lastModified": "2025-01-21T21:38:56.000Z",
@@ -255,19 +265,9 @@
       "repoType": "model"
     },
     {
-      "author": "timm",
-      "id": "timm/mobilenetv4_conv_small.e2400_r224_in1k",
-      "downloads": 403643,
-      "likes": 14,
-      "pipeline_tag": "image-classification",
-      "lastModified": "2025-01-21T21:57:19.000Z",
-      "numParameters": 3799112,
-      "repoType": "model"
-    },
-    {
       "author": "shalev396",
       "id": "shalev396/calorie-lens",
-      "downloads": 357302,
+      "downloads": 357750,
       "likes": 2,
       "pipeline_tag": "image-classification",
       "lastModified": "2026-10-13T04:54:39.000Z",
@@ -277,7 +277,7 @@
     {
       "author": "timm",
       "id": "timm/tf_efficientnetv2_s.in21k",
-      "downloads": 325995,
+      "downloads": 322140,
       "likes": 6,
       "pipeline_tag": "image-classification",
       "lastModified": "2025-01-21T18:20:43.000Z",
@@ -287,7 +287,7 @@
     {
       "author": "timm",
       "id": "timm/vit_tiny_patch16_224.augreg_in21k_ft_in1k",
-      "downloads": 318170,
+      "downloads": 321013,
       "likes": 4,
       "pipeline_tag": "image-classification",
       "lastModified": "2025-01-21T19:16:52.000Z",
@@ -297,7 +297,7 @@
     {
       "author": "timm",
       "id": "timm/vit_small_patch16_224.augreg_in21k_ft_in1k",
-      "downloads": 300927,
+      "downloads": 302572,
       "likes": 4,
       "pipeline_tag": "image-classification",
       "lastModified": "2025-01-21T19:16:38.000Z",
@@ -305,5 +305,5 @@
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-23T00:00:15.547Z"
+  "fetchedAt": "2026-12-23T23:53:40.402Z"
 }

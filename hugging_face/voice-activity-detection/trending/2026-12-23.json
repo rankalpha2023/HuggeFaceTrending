@@ -1,23 +1,33 @@
 {
   "category": "voice-activity-detection",
   "sort": "trending",
-  "totalItems": 498,
+  "totalItems": 502,
   "fetchedItems": 30,
   "models": [
     {
       "author": "pyannote",
       "id": "pyannote/segmentation-3.0",
-      "downloads": 3990488,
-      "likes": 3183,
+      "downloads": 3981245,
+      "likes": 3190,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2024-05-10T19:35:46.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
+      "author": "tetiai",
+      "id": "tetiai/euphon-vad-r",
+      "downloads": 1433,
+      "likes": 9,
+      "pipeline_tag": "voice-activity-detection",
+      "lastModified": "2026-12-22T18:31:34.000Z",
+      "numParameters": 6519132,
+      "repoType": "model"
+    },
+    {
       "author": "nvidia",
       "id": "nvidia/Nemotron-3-Diarization",
-      "downloads": 199432,
+      "downloads": 199994,
       "likes": 838,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2026-11-10T10:42:18.000Z",
@@ -25,19 +35,9 @@
       "repoType": "model"
     },
     {
-      "author": "tetiai",
-      "id": "tetiai/euphon-vad-r",
-      "downloads": 1148,
-      "likes": 8,
-      "pipeline_tag": "voice-activity-detection",
-      "lastModified": "2026-12-22T18:31:34.000Z",
-      "numParameters": 6519132,
-      "repoType": "model"
-    },
-    {
       "author": "inworld",
       "id": "inworld/sava",
-      "downloads": 2251,
+      "downloads": 2189,
       "likes": 93,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2026-11-14T02:13:43.000Z",
@@ -45,29 +45,9 @@
       "repoType": "model"
     },
     {
-      "author": "pyannote",
-      "id": "pyannote/speaker-diarization-precision",
-      "downloads": 631,
-      "likes": 33,
-      "pipeline_tag": "voice-activity-detection",
-      "lastModified": "2026-09-18T15:47:42.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "runanywhere",
-      "id": "runanywhere/silero-vad-v5",
-      "downloads": 0,
-      "likes": 15,
-      "pipeline_tag": "voice-activity-detection",
-      "lastModified": "2026-02-13T02:07:05.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "tetiai",
       "id": "tetiai/euphon-vad-r-GGUF",
-      "downloads": 381,
+      "downloads": 394,
       "likes": 2,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2026-12-21T14:51:54.000Z",
@@ -77,7 +57,7 @@
     {
       "author": "tetiai",
       "id": "tetiai/euphon-vad-r-mlx",
-      "downloads": 50,
+      "downloads": 59,
       "likes": 2,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2026-12-21T14:51:55.000Z",
@@ -87,7 +67,7 @@
     {
       "author": "pipecat-ai",
       "id": "pipecat-ai/smart-turn-v2",
-      "downloads": 3475,
+      "downloads": 3321,
       "likes": 87,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2025-09-03T15:29:47.000Z",
@@ -105,9 +85,19 @@
       "repoType": "model"
     },
     {
+      "author": "pyannote",
+      "id": "pyannote/speaker-diarization-precision",
+      "downloads": 632,
+      "likes": 33,
+      "pipeline_tag": "voice-activity-detection",
+      "lastModified": "2026-09-18T15:47:42.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "mlx-community",
       "id": "mlx-community/diar_streaming_sortformer_4spk-v2.1-fp32",
-      "downloads": 237,
+      "downloads": 245,
       "likes": 3,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2026-02-10T15:43:19.000Z",
@@ -117,7 +107,7 @@
     {
       "author": "mlx-community",
       "id": "mlx-community/diar_streaming_sortformer_4spk-v2.1-fp16",
-      "downloads": 1006,
+      "downloads": 1041,
       "likes": 2,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2026-02-10T15:49:16.000Z",
@@ -125,39 +115,29 @@
       "repoType": "model"
     },
     {
-      "author": "cstr",
-      "id": "cstr/marblenet-vad-GGUF",
-      "downloads": 54,
-      "likes": 3,
+      "author": "runanywhere",
+      "id": "runanywhere/silero-vad-v5",
+      "downloads": 0,
+      "likes": 15,
       "pipeline_tag": "voice-activity-detection",
-      "lastModified": "2026-04-27T19:34:23.000Z",
-      "numParameters": 111378,
+      "lastModified": "2026-02-13T02:07:05.000Z",
+      "numParameters": null,
       "repoType": "model"
     },
     {
       "author": "desert-ant-labs",
       "id": "desert-ant-labs/who",
-      "downloads": 809,
+      "downloads": 792,
       "likes": 32,
       "pipeline_tag": "voice-activity-detection",
-      "lastModified": "2026-12-20T20:44:33.000Z",
+      "lastModified": "2026-12-23T14:00:32.000Z",
       "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "loom-ai-org",
-      "id": "loom-ai-org/marblenet-vad-v2-loom",
-      "downloads": 47,
-      "likes": 1,
-      "pipeline_tag": "voice-activity-detection",
-      "lastModified": "2026-12-01T23:12:39.000Z",
-      "numParameters": 111501,
       "repoType": "model"
     },
     {
       "author": "wq2012",
       "id": "wq2012/personal-vad-v1-et-wpl",
-      "downloads": 100,
+      "downloads": 107,
       "likes": 1,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2026-10-11T20:07:08.000Z",
@@ -165,29 +145,9 @@
       "repoType": "model"
     },
     {
-      "author": "sakasegawa",
-      "id": "sakasegawa/silero-vad-GGUF",
-      "downloads": 3593,
-      "likes": 1,
-      "pipeline_tag": "voice-activity-detection",
-      "lastModified": "2026-10-08T07:02:50.000Z",
-      "numParameters": 309121,
-      "repoType": "model"
-    },
-    {
-      "author": "sakasegawa",
-      "id": "sakasegawa/Nemotron-3-Diarization-GGUF",
-      "downloads": 1286,
-      "likes": 2,
-      "pipeline_tag": "voice-activity-detection",
-      "lastModified": "2026-10-26T17:02:17.000Z",
-      "numParameters": 99259800,
-      "repoType": "model"
-    },
-    {
       "author": "ai-coustics",
       "id": "ai-coustics/vad-voice-focus",
-      "downloads": 66881,
+      "downloads": 66944,
       "likes": 19,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2026-12-03T13:24:08.000Z",
@@ -197,7 +157,7 @@
     {
       "author": "ai-coustics",
       "id": "ai-coustics/vad-multi-speaker",
-      "downloads": 7365,
+      "downloads": 6662,
       "likes": 18,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2026-12-03T13:24:08.000Z",
@@ -205,19 +165,9 @@
       "repoType": "model"
     },
     {
-      "author": "isseninc",
-      "id": "isseninc/issen-vad",
-      "downloads": 0,
-      "likes": 7,
-      "pipeline_tag": "voice-activity-detection",
-      "lastModified": "2026-12-02T03:49:59.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "HY-2012",
       "id": "HY-2012/euphon-vad-r.AXERA",
-      "downloads": 40,
+      "downloads": 45,
       "likes": 1,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2026-12-17T09:56:15.000Z",
@@ -227,10 +177,30 @@
     {
       "author": "tetiai",
       "id": "tetiai/euphon-vad-r-coreml",
-      "downloads": 80,
+      "downloads": 90,
       "likes": 1,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2026-12-21T14:51:57.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "Luhsnaa",
+      "id": "Luhsnaa/tiny-phone-vad",
+      "downloads": 0,
+      "likes": 1,
+      "pipeline_tag": "voice-activity-detection",
+      "lastModified": "2026-12-23T10:18:49.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "d5v7",
+      "id": "d5v7/thuli-vad",
+      "downloads": 0,
+      "likes": 1,
+      "pipeline_tag": "voice-activity-detection",
+      "lastModified": "2026-12-23T17:52:19.000Z",
       "numParameters": null,
       "repoType": "model"
     },
@@ -247,7 +217,7 @@
     {
       "author": "espnet",
       "id": "espnet/YushiUeda_mini_librispeech_diar_train_diar_raw_valid.acc.best",
-      "downloads": 20,
+      "downloads": 19,
       "likes": 0,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2026-09-18T04:19:13.000Z",
@@ -277,7 +247,7 @@
     {
       "author": "pyannote",
       "id": "pyannote/segmentation",
-      "downloads": 921646,
+      "downloads": 924926,
       "likes": 734,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2024-05-10T19:38:44.000Z",
@@ -287,7 +257,7 @@
     {
       "author": "espnet",
       "id": "espnet/YushiUeda_librimix_diar_enh_2_3_spk",
-      "downloads": 13,
+      "downloads": 15,
       "likes": 0,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2026-09-18T04:19:23.000Z",
@@ -297,13 +267,43 @@
     {
       "author": "espnet",
       "id": "espnet/YushiUeda_librimix_diar_enh_2_3_spk_lmf",
-      "downloads": 13,
+      "downloads": 15,
       "likes": 0,
       "pipeline_tag": "voice-activity-detection",
       "lastModified": "2026-09-18T04:19:24.000Z",
       "numParameters": null,
       "repoType": "model"
+    },
+    {
+      "author": "philschmid",
+      "id": "philschmid/pyannote-speaker-diarization-endpoint",
+      "downloads": 59,
+      "likes": 20,
+      "pipeline_tag": "voice-activity-detection",
+      "lastModified": "2022-11-22T07:17:22.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "pyannote",
+      "id": "pyannote/brouhaha",
+      "downloads": 16810,
+      "likes": 39,
+      "pipeline_tag": "voice-activity-detection",
+      "lastModified": "2022-11-15T09:10:27.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "anilbs",
+      "id": "anilbs/segmentation",
+      "downloads": 29,
+      "likes": 2,
+      "pipeline_tag": "voice-activity-detection",
+      "lastModified": "2022-11-01T18:54:22.000Z",
+      "numParameters": null,
+      "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-23T00:01:10.321Z"
+  "fetchedAt": "2026-12-23T23:54:33.521Z"
 }

@@ -1,13 +1,23 @@
 {
   "category": "keypoint-detection",
   "sort": "trending",
-  "totalItems": 641,
+  "totalItems": 644,
   "fetchedItems": 30,
   "models": [
     {
+      "author": "facebook",
+      "id": "facebook/sapiens2-pose-1b",
+      "downloads": 102988,
+      "likes": 16,
+      "pipeline_tag": "keypoint-detection",
+      "lastModified": "2026-06-10T18:34:31.000Z",
+      "numParameters": 1519780164,
+      "repoType": "model"
+    },
+    {
       "author": "abundancerobots",
       "id": "abundancerobots/orion",
-      "downloads": 127,
+      "downloads": 130,
       "likes": 10,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2026-12-10T01:56:11.000Z",
@@ -27,7 +37,7 @@
     {
       "author": "usyd-community",
       "id": "usyd-community/vitpose-plus-large",
-      "downloads": 24656,
+      "downloads": 24917,
       "likes": 8,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2025-01-12T20:49:41.000Z",
@@ -37,7 +47,7 @@
     {
       "author": "usyd-community",
       "id": "usyd-community/vitpose-plus-huge",
-      "downloads": 97568,
+      "downloads": 94078,
       "likes": 21,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2025-01-12T20:49:19.000Z",
@@ -45,9 +55,19 @@
       "repoType": "model"
     },
     {
+      "author": "ETH-CVG",
+      "id": "ETH-CVG/lightglue_superpoint",
+      "downloads": 50643,
+      "likes": 81,
+      "pipeline_tag": "keypoint-detection",
+      "lastModified": "2025-07-17T09:34:38.000Z",
+      "numParameters": 13744594,
+      "repoType": "model"
+    },
+    {
       "author": "image-matching-models",
       "id": "image-matching-models/matchanything-roma",
-      "downloads": 357,
+      "downloads": 484,
       "likes": 1,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2026-01-25T23:41:53.000Z",
@@ -57,21 +77,11 @@
     {
       "author": "facebook",
       "id": "facebook/sapiens2-pose-0.4b",
-      "downloads": 15903,
+      "downloads": 15901,
       "likes": 11,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2026-06-15T14:49:03.000Z",
       "numParameters": 425677380,
-      "repoType": "model"
-    },
-    {
-      "author": "facebook",
-      "id": "facebook/sapiens2-pose-1b",
-      "downloads": 103224,
-      "likes": 15,
-      "pipeline_tag": "keypoint-detection",
-      "lastModified": "2026-06-10T18:34:31.000Z",
-      "numParameters": 1519780164,
       "repoType": "model"
     },
     {
@@ -85,32 +95,42 @@
       "repoType": "model"
     },
     {
-      "author": "litert-community",
-      "id": "litert-community/MediaPipe-PoseLandmarker-Heavy",
-      "downloads": 6640,
+      "author": "PrunaAI",
+      "id": "PrunaAI/P-SuperPoint",
+      "downloads": 0,
       "likes": 5,
       "pipeline_tag": "keypoint-detection",
-      "lastModified": "2026-11-19T20:33:35.000Z",
+      "lastModified": "2026-10-01T08:12:45.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
-      "author": "Stax124",
-      "id": "Stax124/anime-pose-detection",
-      "downloads": 40,
+      "author": "phyloforfun",
+      "id": "phyloforfun/lm3_landmark_detector__yolo26x_pose_640_canonical",
+      "downloads": 47,
       "likes": 1,
       "pipeline_tag": "keypoint-detection",
-      "lastModified": "2026-12-17T21:04:26.000Z",
+      "lastModified": "2026-11-09T18:43:53.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
-      "author": "mobilint",
-      "id": "mobilint/YOLO26l_pose",
-      "downloads": 8,
+      "author": "anatolicvs",
+      "id": "anatolicvs/drone-gate-keypoint-nets",
+      "downloads": 0,
       "likes": 1,
       "pipeline_tag": "keypoint-detection",
-      "lastModified": "2026-12-16T19:10:00.000Z",
+      "lastModified": "2026-12-23T04:09:11.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "chieneg",
+      "id": "chieneg/vietnamese-ocr-cccd",
+      "downloads": 0,
+      "likes": 1,
+      "pipeline_tag": "keypoint-detection",
+      "lastModified": "2026-12-23T15:30:20.000Z",
       "numParameters": null,
       "repoType": "model"
     },
@@ -187,7 +207,7 @@
     {
       "author": "shauray",
       "id": "shauray/ViTPose",
-      "downloads": 17,
+      "downloads": 14,
       "likes": 0,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2024-09-02T11:32:51.000Z",
@@ -207,7 +227,7 @@
     {
       "author": "stevenbucaille",
       "id": "stevenbucaille/superpoint",
-      "downloads": 374,
+      "downloads": 432,
       "likes": 2,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2024-09-05T19:42:45.000Z",
@@ -217,7 +237,7 @@
     {
       "author": "qualcomm",
       "id": "qualcomm/HRNetPose",
-      "downloads": 391,
+      "downloads": 416,
       "likes": 10,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2026-12-18T23:53:42.000Z",
@@ -227,7 +247,7 @@
     {
       "author": "qualcomm",
       "id": "qualcomm/LiteHRNet",
-      "downloads": 267,
+      "downloads": 303,
       "likes": 17,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2026-12-19T00:00:23.000Z",
@@ -237,7 +257,7 @@
     {
       "author": "qualcomm",
       "id": "qualcomm/MediaPipe-Pose-Estimation",
-      "downloads": 1117,
+      "downloads": 1212,
       "likes": 115,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2026-12-18T23:54:09.000Z",
@@ -247,7 +267,7 @@
     {
       "author": "ufdatastudio",
       "id": "ufdatastudio/vit-pose",
-      "downloads": 61,
+      "downloads": 66,
       "likes": 1,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2024-09-27T20:22:34.000Z",
@@ -257,7 +277,7 @@
     {
       "author": "magic-leap-community",
       "id": "magic-leap-community/superpoint",
-      "downloads": 14170,
+      "downloads": 15023,
       "likes": 28,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2025-01-01T19:30:19.000Z",
@@ -267,7 +287,7 @@
     {
       "author": "nielsr",
       "id": "nielsr/vitpose_base",
-      "downloads": 17,
+      "downloads": 18,
       "likes": 0,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2024-08-29T12:06:21.000Z",
@@ -277,33 +297,13 @@
     {
       "author": "nielsr",
       "id": "nielsr/vitpose-base-simple",
-      "downloads": 73,
+      "downloads": 75,
       "likes": 1,
       "pipeline_tag": "keypoint-detection",
       "lastModified": "2024-08-28T15:49:17.000Z",
       "numParameters": 85912337,
       "repoType": "model"
-    },
-    {
-      "author": "qualcomm",
-      "id": "qualcomm/Posenet-Mobilenet",
-      "downloads": 88,
-      "likes": 5,
-      "pipeline_tag": "keypoint-detection",
-      "lastModified": "2026-12-18T23:53:47.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "nielsr",
-      "id": "nielsr/vitpose-original-checkpoints",
-      "downloads": 0,
-      "likes": 0,
-      "pipeline_tag": "keypoint-detection",
-      "lastModified": "2025-01-12T14:05:44.000Z",
-      "numParameters": null,
-      "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-23T00:00:30.182Z"
+  "fetchedAt": "2026-12-23T23:53:54.157Z"
 }

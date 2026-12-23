@@ -1,14 +1,14 @@
 {
   "category": "text-generation",
   "sort": "downloads",
-  "totalItems": 459931,
+  "totalItems": 460524,
   "fetchedItems": 30,
   "models": [
     {
       "author": "openai-community",
       "id": "openai-community/gpt2",
-      "downloads": 28017476,
-      "likes": 3812,
+      "downloads": 27619073,
+      "likes": 3808,
       "pipeline_tag": "text-generation",
       "lastModified": "2024-02-19T10:57:45.000Z",
       "numParameters": 137022720,
@@ -17,7 +17,7 @@
     {
       "author": "deepseek-ai",
       "id": "deepseek-ai/DeepSeek-V3.2",
-      "downloads": 14078806,
+      "downloads": 14072859,
       "likes": 1544,
       "pipeline_tag": "text-generation",
       "lastModified": "2025-12-01T11:04:59.000Z",
@@ -27,8 +27,8 @@
     {
       "author": "Qwen",
       "id": "Qwen/Qwen3-14B",
-      "downloads": 11411551,
-      "likes": 588,
+      "downloads": 11286470,
+      "likes": 589,
       "pipeline_tag": "text-generation",
       "lastModified": "2025-07-26T03:49:23.000Z",
       "numParameters": 14768307200,
@@ -37,8 +37,8 @@
     {
       "author": "Qwen",
       "id": "Qwen/Qwen3-0.6B",
-      "downloads": 10168999,
-      "likes": 1888,
+      "downloads": 10088572,
+      "likes": 1889,
       "pipeline_tag": "text-generation",
       "lastModified": "2025-07-26T03:46:27.000Z",
       "numParameters": 751632384,
@@ -47,8 +47,8 @@
     {
       "author": "Qwen",
       "id": "Qwen/Qwen3-4B-Instruct-2507",
-      "downloads": 10117610,
-      "likes": 1111,
+      "downloads": 7700249,
+      "likes": 1114,
       "pipeline_tag": "text-generation",
       "lastModified": "2025-09-17T06:56:53.000Z",
       "numParameters": 4022468096,
@@ -57,8 +57,8 @@
     {
       "author": "0bserverx",
       "id": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
-      "downloads": 5667045,
-      "likes": 1063,
+      "downloads": 5797519,
+      "likes": 1068,
       "pipeline_tag": "text-generation",
       "lastModified": "2026-09-20T13:42:25.000Z",
       "numParameters": 26895998464,
@@ -67,8 +67,8 @@
     {
       "author": "ornith-ai",
       "id": "ornith-ai/Ornith-1.5-9B-GGUF",
-      "downloads": 5543275,
-      "likes": 3507,
+      "downloads": 5686591,
+      "likes": 3511,
       "pipeline_tag": "text-generation",
       "lastModified": "2026-08-24T02:45:24.000Z",
       "numParameters": 9197093888,
@@ -77,7 +77,7 @@
     {
       "author": "facebook",
       "id": "facebook/opt-125m",
-      "downloads": 5475067,
+      "downloads": 5482138,
       "likes": 262,
       "pipeline_tag": "text-generation",
       "lastModified": "2023-09-15T13:10:03.000Z",
@@ -87,27 +87,17 @@
     {
       "author": "openai",
       "id": "openai/gpt-oss-20b",
-      "downloads": 5026457,
-      "likes": 5362,
+      "downloads": 4958783,
+      "likes": 5363,
       "pipeline_tag": "text-generation",
       "lastModified": "2025-08-26T17:25:47.000Z",
       "numParameters": 20914757184,
       "repoType": "model"
     },
     {
-      "author": "Qwen",
-      "id": "Qwen/Qwen2.5-7B-Instruct",
-      "downloads": 4853270,
-      "likes": 1628,
-      "pipeline_tag": "text-generation",
-      "lastModified": "2025-01-12T02:10:10.000Z",
-      "numParameters": 7615616512,
-      "repoType": "model"
-    },
-    {
       "author": "dphn",
       "id": "dphn/dolphin-2.9.1-yi-1.5-34b",
-      "downloads": 4808067,
+      "downloads": 4801859,
       "likes": 77,
       "pipeline_tag": "text-generation",
       "lastModified": "2025-09-08T05:56:56.000Z",
@@ -116,9 +106,19 @@
     },
     {
       "author": "Qwen",
+      "id": "Qwen/Qwen2.5-7B-Instruct",
+      "downloads": 4738591,
+      "likes": 1628,
+      "pipeline_tag": "text-generation",
+      "lastModified": "2025-01-12T02:10:10.000Z",
+      "numParameters": 7615616512,
+      "repoType": "model"
+    },
+    {
+      "author": "Qwen",
       "id": "Qwen/Qwen3-8B",
-      "downloads": 4805019,
-      "likes": 1586,
+      "downloads": 4707359,
+      "likes": 1587,
       "pipeline_tag": "text-generation",
       "lastModified": "2025-07-26T03:49:13.000Z",
       "numParameters": 8190735360,
@@ -127,8 +127,8 @@
     {
       "author": "turintech",
       "id": "turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
-      "downloads": 4466764,
-      "likes": 17,
+      "downloads": 4700132,
+      "likes": 18,
       "pipeline_tag": "text-generation",
       "lastModified": "2026-11-16T12:08:41.000Z",
       "numParameters": 7518069290,
@@ -137,7 +137,7 @@
     {
       "author": "ornith-ai",
       "id": "ornith-ai/Ornith-1.5-35B-A3B-GGUF",
-      "downloads": 4403008,
+      "downloads": 4498878,
       "likes": 2164,
       "pipeline_tag": "text-generation",
       "lastModified": "2026-08-24T03:43:47.000Z",
@@ -147,7 +147,7 @@
     {
       "author": "Qwen",
       "id": "Qwen/Qwen3-32B",
-      "downloads": 3957398,
+      "downloads": 3950937,
       "likes": 770,
       "pipeline_tag": "text-generation",
       "lastModified": "2025-07-26T03:45:22.000Z",
@@ -157,8 +157,8 @@
     {
       "author": "Qwen",
       "id": "Qwen/Qwen2.5-0.5B-Instruct",
-      "downloads": 3603685,
-      "likes": 798,
+      "downloads": 3609439,
+      "likes": 801,
       "pipeline_tag": "text-generation",
       "lastModified": "2024-09-25T12:32:56.000Z",
       "numParameters": 494032768,
@@ -167,8 +167,8 @@
     {
       "author": "meta-llama",
       "id": "meta-llama/Llama-3.1-8B-Instruct",
-      "downloads": 3433388,
-      "likes": 8497,
+      "downloads": 3400431,
+      "likes": 8504,
       "pipeline_tag": "text-generation",
       "lastModified": "2024-09-25T17:00:57.000Z",
       "numParameters": 8030261248,
@@ -177,8 +177,8 @@
     {
       "author": "Qwen",
       "id": "Qwen/Qwen2.5-1.5B-Instruct",
-      "downloads": 3234774,
-      "likes": 921,
+      "downloads": 3177233,
+      "likes": 922,
       "pipeline_tag": "text-generation",
       "lastModified": "2024-09-25T12:32:50.000Z",
       "numParameters": 1543714304,
@@ -187,8 +187,8 @@
     {
       "author": "Qwen",
       "id": "Qwen/Qwen3-4B",
-      "downloads": 3125688,
-      "likes": 790,
+      "downloads": 3143153,
+      "likes": 791,
       "pipeline_tag": "text-generation",
       "lastModified": "2025-07-26T03:46:39.000Z",
       "numParameters": 4022468096,
@@ -197,8 +197,8 @@
     {
       "author": "OS-Software",
       "id": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
-      "downloads": 2792259,
-      "likes": 653,
+      "downloads": 3013910,
+      "likes": 688,
       "pipeline_tag": "text-generation",
       "lastModified": "2026-12-11T18:34:54.000Z",
       "numParameters": 49909760,
@@ -207,27 +207,17 @@
     {
       "author": "strata-engine",
       "id": "strata-engine/Qwen4-35B-A3B-Strata",
-      "downloads": 2582308,
-      "likes": 1353,
+      "downloads": 2678132,
+      "likes": 1396,
       "pipeline_tag": "text-generation",
       "lastModified": "2026-12-10T09:05:17.000Z",
       "numParameters": 20480395008,
       "repoType": "model"
     },
     {
-      "author": "nvidia",
-      "id": "nvidia/Qwen3.6-35B-A3B-NVFP4",
-      "downloads": 2450848,
-      "likes": 652,
-      "pipeline_tag": "text-generation",
-      "lastModified": "2026-08-29T02:26:14.000Z",
-      "numParameters": 18683860336,
-      "repoType": "model"
-    },
-    {
       "author": "peasantsmith",
       "id": "peasantsmith/GLM-5.3-Flash-Maya-GGUF",
-      "downloads": 2438677,
+      "downloads": 2467351,
       "likes": 150,
       "pipeline_tag": "text-generation",
       "lastModified": "2026-11-19T11:45:19.000Z",
@@ -235,10 +225,20 @@
       "repoType": "model"
     },
     {
+      "author": "nvidia",
+      "id": "nvidia/Qwen3.6-35B-A3B-NVFP4",
+      "downloads": 2455337,
+      "likes": 648,
+      "pipeline_tag": "text-generation",
+      "lastModified": "2026-08-29T02:26:14.000Z",
+      "numParameters": 18683860336,
+      "repoType": "model"
+    },
+    {
       "author": "deepseek-ai",
       "id": "deepseek-ai/DeepSeek-R1",
-      "downloads": 2325523,
-      "likes": 13740,
+      "downloads": 2379148,
+      "likes": 13741,
       "pipeline_tag": "text-generation",
       "lastModified": "2025-03-27T04:01:59.000Z",
       "numParameters": 684489845504,
@@ -247,17 +247,27 @@
     {
       "author": "JonathanColetti",
       "id": "JonathanColetti/Qwen3.8-27B-Uncensored-GGUF",
-      "downloads": 2231463,
-      "likes": 2120,
+      "downloads": 2229420,
+      "likes": 2116,
       "pipeline_tag": "text-generation",
       "lastModified": "2026-08-29T04:18:18.000Z",
       "numParameters": 27320697856,
       "repoType": "model"
     },
     {
+      "author": "ornith-ai",
+      "id": "ornith-ai/Ornith-1.0-9B-GGUF",
+      "downloads": 2162568,
+      "likes": 683,
+      "pipeline_tag": "text-generation",
+      "lastModified": "2026-06-25T14:12:12.000Z",
+      "numParameters": 8953803264,
+      "repoType": "model"
+    },
+    {
       "author": "Qwen",
       "id": "Qwen/Qwen2.5-3B-Instruct",
-      "downloads": 2167250,
+      "downloads": 2160502,
       "likes": 629,
       "pipeline_tag": "text-generation",
       "lastModified": "2024-09-25T12:33:00.000Z",
@@ -267,28 +277,18 @@
     {
       "author": "ukisai",
       "id": "ukisai/Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF",
-      "downloads": 2138259,
-      "likes": 555,
+      "downloads": 2157489,
+      "likes": 553,
       "pipeline_tag": "text-generation",
       "lastModified": "2026-12-18T12:15:32.000Z",
       "numParameters": 26895998464,
       "repoType": "model"
     },
     {
-      "author": "ornith-ai",
-      "id": "ornith-ai/Ornith-1.0-9B-GGUF",
-      "downloads": 2088890,
-      "likes": 683,
-      "pipeline_tag": "text-generation",
-      "lastModified": "2026-06-25T14:12:12.000Z",
-      "numParameters": 8953803264,
-      "repoType": "model"
-    },
-    {
       "author": "prism-ml",
       "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "downloads": 2025794,
-      "likes": 1744,
+      "downloads": 2067863,
+      "likes": 1746,
       "pipeline_tag": "text-generation",
       "lastModified": "2026-11-24T21:12:50.000Z",
       "numParameters": 26895998464,
@@ -297,13 +297,13 @@
     {
       "author": "AtomicChat",
       "id": "AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
-      "downloads": 1911306,
-      "likes": 98,
+      "downloads": 1932322,
+      "likes": 99,
       "pipeline_tag": "text-generation",
       "lastModified": "2026-10-28T09:59:33.000Z",
       "numParameters": 23971587712,
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-23T00:00:51.797Z"
+  "fetchedAt": "2026-12-23T23:54:15.303Z"
 }

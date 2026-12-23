@@ -1,14 +1,14 @@
 {
   "category": "audio-to-audio",
   "sort": "trending",
-  "totalItems": 2311,
+  "totalItems": 2323,
   "fetchedItems": 30,
   "models": [
     {
       "author": "facebook",
       "id": "facebook/DeFormer",
       "downloads": 0,
-      "likes": 271,
+      "likes": 317,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-18T07:07:58.000Z",
       "numParameters": null,
@@ -17,8 +17,8 @@
     {
       "author": "google",
       "id": "google/magenta-realtime-3",
-      "downloads": 61521,
-      "likes": 727,
+      "downloads": 65136,
+      "likes": 730,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-07T17:06:51.000Z",
       "numParameters": null,
@@ -28,17 +28,27 @@
       "author": "mrfakename",
       "id": "mrfakename/overtone",
       "downloads": 0,
-      "likes": 179,
+      "likes": 180,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-18T19:35:40.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
+      "author": "inworld",
+      "id": "inworld/voice-isolator-v1.5",
+      "downloads": 1209,
+      "likes": 23,
+      "pipeline_tag": "audio-to-audio",
+      "lastModified": "2026-12-22T18:54:37.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "tencent",
       "id": "tencent/LIVoice-Simul-4B",
-      "downloads": 262,
-      "likes": 25,
+      "downloads": 299,
+      "likes": 26,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-17T09:22:49.000Z",
       "numParameters": 6318465280,
@@ -47,8 +57,8 @@
     {
       "author": "nvidia",
       "id": "nvidia/personaplex-7b-v1",
-      "downloads": 298422,
-      "likes": 3097,
+      "downloads": 299057,
+      "likes": 3098,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-03-02T18:03:29.000Z",
       "numParameters": 8371408896,
@@ -57,40 +67,40 @@
     {
       "author": "higurashi-ai",
       "id": "higurashi-ai/Haru-4B",
-      "downloads": 18391,
-      "likes": 1494,
+      "downloads": 18371,
+      "likes": 1496,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-11-13T01:22:38.000Z",
       "numParameters": 5270000897,
       "repoType": "model"
     },
     {
-      "author": "adventists-ai",
-      "id": "adventists-ai/Sophon-Realtime-v2-29B",
-      "downloads": 1556,
-      "likes": 272,
-      "pipeline_tag": "audio-to-audio",
-      "lastModified": "2026-12-19T05:14:37.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "VoVanPhuc",
-      "id": "VoVanPhuc/HarmoChrono",
-      "downloads": 11512,
-      "likes": 19,
-      "pipeline_tag": "audio-to-audio",
-      "lastModified": "2026-12-22T17:17:14.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "mcnameface",
       "id": "mcnameface/ACE-Music-v1-Flash-hissyfilter",
       "downloads": 0,
-      "likes": 7,
+      "likes": 8,
       "pipeline_tag": "audio-to-audio",
-      "lastModified": "2026-12-17T12:35:18.000Z",
+      "lastModified": "2026-12-23T09:42:24.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "neuphonic",
+      "id": "neuphonic/neucodec",
+      "downloads": 67610,
+      "likes": 256,
+      "pipeline_tag": "audio-to-audio",
+      "lastModified": "2026-09-02T15:30:57.000Z",
+      "numParameters": 629937706,
+      "repoType": "model"
+    },
+    {
+      "author": "adventists-ai",
+      "id": "adventists-ai/Sophon-Realtime-v2-29B",
+      "downloads": 1641,
+      "likes": 273,
+      "pipeline_tag": "audio-to-audio",
+      "lastModified": "2026-12-19T05:14:37.000Z",
       "numParameters": null,
       "repoType": "model"
     },
@@ -105,26 +115,6 @@
       "repoType": "model"
     },
     {
-      "author": "neuphonic",
-      "id": "neuphonic/neucodec",
-      "downloads": 66432,
-      "likes": 253,
-      "pipeline_tag": "audio-to-audio",
-      "lastModified": "2026-09-02T15:30:57.000Z",
-      "numParameters": 629937706,
-      "repoType": "model"
-    },
-    {
-      "author": "higurashi-ai",
-      "id": "higurashi-ai/Haru-122B-A10B-Preview-GGUF",
-      "downloads": 63859,
-      "likes": 42,
-      "pipeline_tag": "audio-to-audio",
-      "lastModified": "2026-12-04T00:22:54.000Z",
-      "numParameters": 122111539200,
-      "repoType": "model"
-    },
-    {
       "author": "Aratako",
       "id": "Aratako/Semantic-DACVAE-Japanese-32dim-Fast-Decoder",
       "downloads": 0,
@@ -135,90 +125,50 @@
       "repoType": "model"
     },
     {
-      "author": "inworld",
-      "id": "inworld/voice-isolator-v1.5",
-      "downloads": 8,
-      "likes": 6,
+      "author": "AmphionLive",
+      "id": "AmphionLive/AmphionLive-1.0-1.7B",
+      "downloads": 835,
+      "likes": 9,
       "pipeline_tag": "audio-to-audio",
-      "lastModified": "2026-12-22T18:54:37.000Z",
-      "numParameters": null,
+      "lastModified": "2026-12-20T11:43:35.000Z",
+      "numParameters": 1720574976,
       "repoType": "model"
     },
     {
-      "author": "Scicom-intl",
-      "id": "Scicom-intl/voice-isolator-cpu",
-      "downloads": 640,
-      "likes": 18,
+      "author": "Trelis",
+      "id": "Trelis/speaker-separation-1",
+      "downloads": 4071,
+      "likes": 13,
       "pipeline_tag": "audio-to-audio",
-      "lastModified": "2026-12-16T11:40:36.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "audio-cpp",
-      "id": "audio-cpp/Magenta-RealTime-3-GGUF",
-      "downloads": 39262,
-      "likes": 37,
-      "pipeline_tag": "audio-to-audio",
-      "lastModified": "2026-12-09T18:29:20.000Z",
-      "numParameters": 2582965736,
-      "repoType": "model"
-    },
-    {
-      "author": "dena-ai",
-      "id": "dena-ai/Semantic-DACVAE-Japanese-32dim-Distilled-Decoder",
-      "downloads": 0,
-      "likes": 5,
-      "pipeline_tag": "audio-to-audio",
-      "lastModified": "2026-12-16T03:57:38.000Z",
-      "numParameters": null,
+      "lastModified": "2026-12-14T23:12:57.000Z",
+      "numParameters": 638772865,
       "repoType": "model"
     },
     {
       "author": "desert-ant-labs",
       "id": "desert-ant-labs/clear",
-      "downloads": 11862,
-      "likes": 65,
+      "downloads": 11859,
+      "likes": 66,
       "pipeline_tag": "audio-to-audio",
-      "lastModified": "2026-12-20T20:44:25.000Z",
+      "lastModified": "2026-12-23T14:00:04.000Z",
       "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "nvidia",
-      "id": "nvidia/NVIDIA-NemotronLabs-RE-USE",
-      "downloads": 22564,
-      "likes": 240,
-      "pipeline_tag": "audio-to-audio",
-      "lastModified": "2026-10-22T21:41:39.000Z",
-      "numParameters": 9607747,
       "repoType": "model"
     },
     {
       "author": "inworld",
       "id": "inworld/voice-isolator",
-      "downloads": 105018,
-      "likes": 925,
+      "downloads": 106902,
+      "likes": 924,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-22T18:54:37.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
-      "author": "sakasegawa",
-      "id": "sakasegawa/Haru-4B-GGUF",
-      "downloads": 74601,
-      "likes": 140,
-      "pipeline_tag": "audio-to-audio",
-      "lastModified": "2026-11-15T05:59:04.000Z",
-      "numParameters": 5270006017,
-      "repoType": "model"
-    },
-    {
       "author": "higurashi-ai",
       "id": "higurashi-ai/Haru-122B-A10B-Preview",
-      "downloads": 1758,
-      "likes": 473,
+      "downloads": 1800,
+      "likes": 472,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-03T18:32:47.000Z",
       "numParameters": 123340813569,
@@ -227,21 +177,31 @@
     {
       "author": "AmphionLive",
       "id": "AmphionLive/AmphionLive-1.0-9B",
-      "downloads": 1418,
-      "likes": 32,
+      "downloads": 1506,
+      "likes": 33,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-20T11:43:31.000Z",
       "numParameters": 8953803264,
       "repoType": "model"
     },
     {
-      "author": "AmphionLive",
-      "id": "AmphionLive/AmphionLive-1.0-1.7B",
-      "downloads": 764,
-      "likes": 7,
+      "author": "higurashi-ai",
+      "id": "higurashi-ai/Haru-122B-A10B-Preview-GGUF",
+      "downloads": 63973,
+      "likes": 43,
       "pipeline_tag": "audio-to-audio",
-      "lastModified": "2026-12-20T11:43:35.000Z",
-      "numParameters": 1720574976,
+      "lastModified": "2026-12-04T00:22:54.000Z",
+      "numParameters": 122111539200,
+      "repoType": "model"
+    },
+    {
+      "author": "VoVanPhuc",
+      "id": "VoVanPhuc/HarmoChrono",
+      "downloads": 17974,
+      "likes": 19,
+      "pipeline_tag": "audio-to-audio",
+      "lastModified": "2026-12-23T08:02:32.000Z",
+      "numParameters": null,
       "repoType": "model"
     },
     {
@@ -255,29 +215,49 @@
       "repoType": "model"
     },
     {
-      "author": "SonyCSLParis",
-      "id": "SonyCSLParis/audiocodex",
-      "downloads": 0,
-      "likes": 4,
-      "pipeline_tag": "audio-to-audio",
-      "lastModified": "2026-12-16T13:47:34.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "neuphonic",
       "id": "neuphonic/neucodec-onnx-decoder-int8",
-      "downloads": 1142,
-      "likes": 27,
+      "downloads": 1162,
+      "likes": 28,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-08-26T15:25:56.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
+      "author": "nvidia",
+      "id": "nvidia/NVIDIA-NemotronLabs-RE-USE",
+      "downloads": 22813,
+      "likes": 241,
+      "pipeline_tag": "audio-to-audio",
+      "lastModified": "2026-10-22T21:41:39.000Z",
+      "numParameters": 9607747,
+      "repoType": "model"
+    },
+    {
+      "author": "Scicom-intl",
+      "id": "Scicom-intl/voice-isolator-cpu",
+      "downloads": 704,
+      "likes": 18,
+      "pipeline_tag": "audio-to-audio",
+      "lastModified": "2026-12-16T11:40:36.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "sakasegawa",
+      "id": "sakasegawa/Haru-4B-GGUF",
+      "downloads": 73627,
+      "likes": 140,
+      "pipeline_tag": "audio-to-audio",
+      "lastModified": "2026-11-15T05:59:04.000Z",
+      "numParameters": 5270006017,
+      "repoType": "model"
+    },
+    {
       "author": "adventists-ai",
       "id": "adventists-ai/Sophon-Realtime-v2-29B-GGUF",
-      "downloads": 20830,
+      "downloads": 21653,
       "likes": 15,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-15T23:50:49.000Z",
@@ -285,9 +265,19 @@
       "repoType": "model"
     },
     {
+      "author": "audio-cpp",
+      "id": "audio-cpp/Magenta-RealTime-3-GGUF",
+      "downloads": 41649,
+      "likes": 37,
+      "pipeline_tag": "audio-to-audio",
+      "lastModified": "2026-12-09T18:29:20.000Z",
+      "numParameters": 2582965736,
+      "repoType": "model"
+    },
+    {
       "author": "sarulab-speech",
       "id": "sarulab-speech/MT-Sidon",
-      "downloads": 223,
+      "downloads": 238,
       "likes": 10,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-10T08:46:06.000Z",
@@ -295,15 +285,25 @@
       "repoType": "model"
     },
     {
-      "author": "Trelis",
-      "id": "Trelis/speaker-separation-1",
-      "downloads": 4023,
-      "likes": 11,
+      "author": "dena-ai",
+      "id": "dena-ai/Semantic-DACVAE-Japanese-32dim-Distilled-Decoder",
+      "downloads": 0,
+      "likes": 5,
       "pipeline_tag": "audio-to-audio",
-      "lastModified": "2026-12-14T23:12:57.000Z",
-      "numParameters": 638772865,
+      "lastModified": "2026-12-16T03:57:38.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "clxudfast",
+      "id": "clxudfast/open-cuddle-4b",
+      "downloads": 53,
+      "likes": 3,
+      "pipeline_tag": "audio-to-audio",
+      "lastModified": "2026-12-18T23:09:20.000Z",
+      "numParameters": 5270000897,
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-23T00:00:02.899Z"
+  "fetchedAt": "2026-12-23T23:53:27.944Z"
 }

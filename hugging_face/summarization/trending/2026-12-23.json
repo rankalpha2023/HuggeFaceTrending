@@ -1,13 +1,13 @@
 {
   "category": "summarization",
   "sort": "trending",
-  "totalItems": 3122,
+  "totalItems": 3130,
   "fetchedItems": 30,
   "models": [
     {
       "author": "Wespeaker",
       "id": "Wespeaker/wespeaker-voxceleb-resnet34-LM",
-      "downloads": 5977,
+      "downloads": 6123,
       "likes": 13,
       "pipeline_tag": "summarization",
       "lastModified": "2024-05-06T06:08:41.000Z",
@@ -17,7 +17,7 @@
     {
       "author": "facebook",
       "id": "facebook/bart-large-cnn",
-      "downloads": 1000831,
+      "downloads": 997319,
       "likes": 1657,
       "pipeline_tag": "summarization",
       "lastModified": "2024-02-13T18:02:05.000Z",
@@ -27,7 +27,7 @@
     {
       "author": "dil99x",
       "id": "dil99x/SummLlama3-8B-Q3_K_M-GGUF",
-      "downloads": 88,
+      "downloads": 89,
       "likes": 1,
       "pipeline_tag": "summarization",
       "lastModified": "2024-11-21T03:11:38.000Z",
@@ -37,7 +37,7 @@
     {
       "author": "phh",
       "id": "phh/Qwen3-0.6B-TLDR-Lora",
-      "downloads": 2694,
+      "downloads": 2775,
       "likes": 1,
       "pipeline_tag": "summarization",
       "lastModified": "2025-05-01T21:00:15.000Z",
@@ -47,7 +47,7 @@
     {
       "author": "Navneeth017",
       "id": "Navneeth017/mbart-dapt-matched-malayalam-summarisation",
-      "downloads": 27,
+      "downloads": 29,
       "likes": 1,
       "pipeline_tag": "summarization",
       "lastModified": "2026-12-18T16:23:35.000Z",
@@ -57,7 +57,7 @@
     {
       "author": "Navneeth017",
       "id": "Navneeth017/mbart50-malayalam-summarisation-v2",
-      "downloads": 28,
+      "downloads": 29,
       "likes": 1,
       "pipeline_tag": "summarization",
       "lastModified": "2026-12-18T16:23:32.000Z",
@@ -67,7 +67,7 @@
     {
       "author": "Navneeth017",
       "id": "Navneeth017/mbart-dapt-general-malayalam-summarisation",
-      "downloads": 23,
+      "downloads": 24,
       "likes": 1,
       "pipeline_tag": "summarization",
       "lastModified": "2026-12-18T16:23:38.000Z",
@@ -87,7 +87,7 @@
     {
       "author": "SandLogicTechnologies",
       "id": "SandLogicTechnologies/Aion-1.0-Instruct-2.3B-GGUF",
-      "downloads": 1092,
+      "downloads": 1096,
       "likes": 1,
       "pipeline_tag": "summarization",
       "lastModified": "2026-12-02T13:04:21.000Z",
@@ -95,19 +95,9 @@
       "repoType": "model"
     },
     {
-      "author": "osam36b",
-      "id": "osam36b/arabic-summarizer-mt5",
-      "downloads": 57,
-      "likes": 1,
-      "pipeline_tag": "summarization",
-      "lastModified": "2026-12-16T17:44:21.000Z",
-      "numParameters": 300176768,
-      "repoType": "model"
-    },
-    {
       "author": "mradermacher",
       "id": "mradermacher/gemma-4-12B-it-faithful-i1-GGUF",
-      "downloads": 8255,
+      "downloads": 8406,
       "likes": 1,
       "pipeline_tag": "summarization",
       "lastModified": "2026-12-19T19:00:05.000Z",
@@ -117,7 +107,7 @@
     {
       "author": "Zubr-AI",
       "id": "Zubr-AI/zubr-notes-0.5b",
-      "downloads": 1208,
+      "downloads": 1279,
       "likes": 1,
       "pipeline_tag": "summarization",
       "lastModified": "2026-12-20T15:37:40.000Z",
@@ -127,7 +117,7 @@
     {
       "author": "alekringtonnn-ai",
       "id": "alekringtonnn-ai/zubr-notes-0.5b",
-      "downloads": 1175,
+      "downloads": 1216,
       "likes": 1,
       "pipeline_tag": "summarization",
       "lastModified": "2026-12-20T15:37:14.000Z",
@@ -137,7 +127,7 @@
     {
       "author": "mradermacher",
       "id": "mradermacher/gemma-4-31B-it-faithful-i1-GGUF",
-      "downloads": 5246,
+      "downloads": 5595,
       "likes": 1,
       "pipeline_tag": "summarization",
       "lastModified": "2026-12-20T14:37:28.000Z",
@@ -147,7 +137,7 @@
     {
       "author": "mradermacher",
       "id": "mradermacher/Aion-1.0-Instruct-2.3B-i1-GGUF",
-      "downloads": 3305,
+      "downloads": 3746,
       "likes": 1,
       "pipeline_tag": "summarization",
       "lastModified": "2026-12-20T19:21:42.000Z",
@@ -155,9 +145,19 @@
       "repoType": "model"
     },
     {
+      "author": "mradermacher",
+      "id": "mradermacher/Notesmith-4B-i1-GGUF",
+      "downloads": 0,
+      "likes": 1,
+      "pipeline_tag": "summarization",
+      "lastModified": "2026-12-23T21:00:06.000Z",
+      "numParameters": 4205751296,
+      "repoType": "model"
+    },
+    {
       "author": "ARTeLab",
       "id": "ARTeLab/it5-summarization-fanpage-64",
-      "downloads": 59,
+      "downloads": 60,
       "likes": 1,
       "pipeline_tag": "summarization",
       "lastModified": "2021-10-25T12:47:09.000Z",
@@ -167,7 +167,7 @@
     {
       "author": "ARTeLab",
       "id": "ARTeLab/it5-summarization-fanpage",
-      "downloads": 90,
+      "downloads": 93,
       "likes": 2,
       "pipeline_tag": "summarization",
       "lastModified": "2023-09-12T13:43:22.000Z",
@@ -177,7 +177,7 @@
     {
       "author": "ARTeLab",
       "id": "ARTeLab/it5-summarization-ilpost",
-      "downloads": 83,
+      "downloads": 85,
       "likes": 0,
       "pipeline_tag": "summarization",
       "lastModified": "2023-09-12T13:43:14.000Z",
@@ -187,7 +187,7 @@
     {
       "author": "ARTeLab",
       "id": "ARTeLab/it5-summarization-mlsum",
-      "downloads": 73,
+      "downloads": 75,
       "likes": 1,
       "pipeline_tag": "summarization",
       "lastModified": "2023-09-12T13:43:07.000Z",
@@ -197,7 +197,7 @@
     {
       "author": "ARTeLab",
       "id": "ARTeLab/mbart-summarization-fanpage",
-      "downloads": 94,
+      "downloads": 97,
       "likes": 0,
       "pipeline_tag": "summarization",
       "lastModified": "2023-09-12T13:43:38.000Z",
@@ -207,7 +207,7 @@
     {
       "author": "ARTeLab",
       "id": "ARTeLab/mbart-summarization-ilpost",
-      "downloads": 70,
+      "downloads": 72,
       "likes": 1,
       "pipeline_tag": "summarization",
       "lastModified": "2023-09-12T13:42:56.000Z",
@@ -217,7 +217,7 @@
     {
       "author": "ARTeLab",
       "id": "ARTeLab/mbart-summarization-mlsum",
-      "downloads": 253,
+      "downloads": 261,
       "likes": 2,
       "pipeline_tag": "summarization",
       "lastModified": "2023-09-12T13:43:29.000Z",
@@ -227,7 +227,7 @@
     {
       "author": "Callidior",
       "id": "Callidior/bert2bert-base-arxiv-titlegen",
-      "downloads": 282,
+      "downloads": 287,
       "likes": 13,
       "pipeline_tag": "summarization",
       "lastModified": "2023-04-26T19:42:59.000Z",
@@ -237,7 +237,7 @@
     {
       "author": "CalvinHuang",
       "id": "CalvinHuang/mt5-small-finetuned-amazon-en-es",
-      "downloads": 84,
+      "downloads": 82,
       "likes": 1,
       "pipeline_tag": "summarization",
       "lastModified": "2022-02-02T03:50:37.000Z",
@@ -247,7 +247,7 @@
     {
       "author": "ELiRF",
       "id": "ELiRF/NASCA",
-      "downloads": 81,
+      "downloads": 85,
       "likes": 0,
       "pipeline_tag": "summarization",
       "lastModified": "2023-03-31T11:16:17.000Z",
@@ -257,7 +257,7 @@
     {
       "author": "ELiRF",
       "id": "ELiRF/NASES",
-      "downloads": 81,
+      "downloads": 85,
       "likes": 3,
       "pipeline_tag": "summarization",
       "lastModified": "2023-07-18T11:28:43.000Z",
@@ -267,7 +267,7 @@
     {
       "author": "Einmalumdiewelt",
       "id": "Einmalumdiewelt/PegasusXSUM_GNAD",
-      "downloads": 90,
+      "downloads": 92,
       "likes": 1,
       "pipeline_tag": "summarization",
       "lastModified": "2022-08-26T15:53:31.000Z",
@@ -277,7 +277,7 @@
     {
       "author": "Einmalumdiewelt",
       "id": "Einmalumdiewelt/T5-Base_GNAD",
-      "downloads": 84,
+      "downloads": 87,
       "likes": 22,
       "pipeline_tag": "summarization",
       "lastModified": "2022-08-26T15:55:55.000Z",
@@ -287,7 +287,7 @@
     {
       "author": "IlyaGusev",
       "id": "IlyaGusev/mbart_ru_sum_gazeta",
-      "downloads": 267,
+      "downloads": 270,
       "likes": 66,
       "pipeline_tag": "summarization",
       "lastModified": "2023-03-16T22:41:26.000Z",
@@ -297,7 +297,7 @@
     {
       "author": "IlyaGusev",
       "id": "IlyaGusev/rubert_telegram_headlines",
-      "downloads": 84,
+      "downloads": 86,
       "likes": 18,
       "pipeline_tag": "summarization",
       "lastModified": "2022-07-13T15:36:18.000Z",
@@ -305,5 +305,5 @@
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-23T00:00:43.644Z"
+  "fetchedAt": "2026-12-23T23:54:07.288Z"
 }

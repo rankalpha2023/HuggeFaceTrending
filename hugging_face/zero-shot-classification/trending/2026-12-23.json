@@ -1,13 +1,13 @@
 {
   "category": "zero-shot-classification",
   "sort": "trending",
-  "totalItems": 1144,
+  "totalItems": 1148,
   "fetchedItems": 30,
   "models": [
     {
       "author": "omlab",
       "id": "omlab/VLX-Decide-1.0-2B",
-      "downloads": 29456,
+      "downloads": 29575,
       "likes": 31,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2026-12-17T10:23:50.000Z",
@@ -17,7 +17,7 @@
     {
       "author": "MoritzLaurer",
       "id": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
-      "downloads": 709902,
+      "downloads": 703529,
       "likes": 410,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2024-04-11T13:49:19.000Z",
@@ -27,7 +27,7 @@
     {
       "author": "typeform",
       "id": "typeform/distilbert-base-uncased-mnli",
-      "downloads": 127591,
+      "downloads": 129829,
       "likes": 67,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2023-03-22T08:49:00.000Z",
@@ -36,18 +36,8 @@
     },
     {
       "author": "vllm-sr",
-      "id": "vllm-sr/Decision-2.0-Nox-4B",
-      "downloads": 957,
-      "likes": 39,
-      "pipeline_tag": "zero-shot-classification",
-      "lastModified": "2026-10-10T21:21:23.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "vllm-sr",
       "id": "vllm-sr/d3-lite",
-      "downloads": 3434,
+      "downloads": 3473,
       "likes": 47,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2026-11-02T08:46:26.000Z",
@@ -57,8 +47,8 @@
     {
       "author": "MoritzLaurer",
       "id": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
-      "downloads": 231738,
-      "likes": 332,
+      "downloads": 223258,
+      "likes": 333,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2024-01-08T12:37:16.000Z",
       "numParameters": 278812163,
@@ -66,8 +56,18 @@
     },
     {
       "author": "vllm-sr",
+      "id": "vllm-sr/Decision-2.0-Nox-4B",
+      "downloads": 968,
+      "likes": 39,
+      "pipeline_tag": "zero-shot-classification",
+      "lastModified": "2026-10-10T21:21:23.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "vllm-sr",
       "id": "vllm-sr/Vela-2.0-0.3B",
-      "downloads": 1252,
+      "downloads": 1239,
       "likes": 44,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2026-10-07T04:09:19.000Z",
@@ -76,18 +76,8 @@
     },
     {
       "author": "vllm-sr",
-      "id": "vllm-sr/d3",
-      "downloads": 2589,
-      "likes": 286,
-      "pipeline_tag": "zero-shot-classification",
-      "lastModified": "2026-11-02T08:46:03.000Z",
-      "numParameters": 26085330160,
-      "repoType": "model"
-    },
-    {
-      "author": "vllm-sr",
       "id": "vllm-sr/d3-flash",
-      "downloads": 7558,
+      "downloads": 7611,
       "likes": 132,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2026-11-02T08:46:08.000Z",
@@ -97,7 +87,7 @@
     {
       "author": "vllm-sr",
       "id": "vllm-sr/vela3-lite",
-      "downloads": 371,
+      "downloads": 362,
       "likes": 7,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2026-10-29T12:23:02.000Z",
@@ -107,7 +97,7 @@
     {
       "author": "vllm-sr",
       "id": "vllm-sr/vela3.1-fast",
-      "downloads": 458,
+      "downloads": 470,
       "likes": 9,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2026-11-11T14:05:31.000Z",
@@ -117,7 +107,7 @@
     {
       "author": "vllm-sr",
       "id": "vllm-sr/d3.1-nano",
-      "downloads": 2034,
+      "downloads": 2123,
       "likes": 11,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2026-12-16T13:34:08.000Z",
@@ -127,7 +117,7 @@
     {
       "author": "cross-encoder",
       "id": "cross-encoder/nli-deberta-v3-large",
-      "downloads": 38299,
+      "downloads": 38085,
       "likes": 48,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2025-04-15T07:48:35.000Z",
@@ -135,39 +125,9 @@
       "repoType": "model"
     },
     {
-      "author": "facebook",
-      "id": "facebook/bart-large-mnli",
-      "downloads": 2144353,
-      "likes": 1643,
-      "pipeline_tag": "zero-shot-classification",
-      "lastModified": "2023-09-05T14:49:34.000Z",
-      "numParameters": 407344133,
-      "repoType": "model"
-    },
-    {
-      "author": "joeddav",
-      "id": "joeddav/xlm-roberta-large-xnli",
-      "downloads": 127168,
-      "likes": 297,
-      "pipeline_tag": "zero-shot-classification",
-      "lastModified": "2024-10-16T21:59:20.000Z",
-      "numParameters": 560943621,
-      "repoType": "model"
-    },
-    {
-      "author": "typeform",
-      "id": "typeform/mobilebert-uncased-mnli",
-      "downloads": 5688,
-      "likes": 15,
-      "pipeline_tag": "zero-shot-classification",
-      "lastModified": "2023-03-21T15:13:19.000Z",
-      "numParameters": 24583939,
-      "repoType": "model"
-    },
-    {
       "author": "MoritzLaurer",
       "id": "MoritzLaurer/bge-m3-zeroshot-v2.0",
-      "downloads": 38417,
+      "downloads": 36633,
       "likes": 73,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2024-04-22T11:09:02.000Z",
@@ -177,7 +137,7 @@
     {
       "author": "openjev",
       "id": "openjev/openjev",
-      "downloads": 857,
+      "downloads": 832,
       "likes": 228,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2026-10-09T22:16:46.000Z",
@@ -187,7 +147,7 @@
     {
       "author": "manjunathshiva",
       "id": "manjunathshiva/opendecider-small-mlx-4bit",
-      "downloads": 83,
+      "downloads": 77,
       "likes": 2,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2026-10-10T15:37:58.000Z",
@@ -196,8 +156,18 @@
     },
     {
       "author": "vllm-sr",
+      "id": "vllm-sr/d3",
+      "downloads": 2537,
+      "likes": 286,
+      "pipeline_tag": "zero-shot-classification",
+      "lastModified": "2026-11-02T08:46:03.000Z",
+      "numParameters": 26085330160,
+      "repoType": "model"
+    },
+    {
+      "author": "vllm-sr",
       "id": "vllm-sr/d3-mini",
-      "downloads": 6302,
+      "downloads": 6349,
       "likes": 88,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2026-10-30T14:20:34.000Z",
@@ -207,7 +177,7 @@
     {
       "author": "FluidInference",
       "id": "FluidInference/d3-nano-coreml",
-      "downloads": 66,
+      "downloads": 65,
       "likes": 3,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2026-10-11T16:14:36.000Z",
@@ -217,7 +187,7 @@
     {
       "author": "Maincode",
       "id": "Maincode/Matilda-Decision-v1",
-      "downloads": 140,
+      "downloads": 144,
       "likes": 4,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2026-10-15T00:34:33.000Z",
@@ -227,7 +197,7 @@
     {
       "author": "vllm-sr",
       "id": "vllm-sr/vela3-fast",
-      "downloads": 1510,
+      "downloads": 1516,
       "likes": 33,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2026-10-31T11:00:50.000Z",
@@ -237,7 +207,7 @@
     {
       "author": "vllm-sr",
       "id": "vllm-sr/d3-turbo",
-      "downloads": 2621,
+      "downloads": 2628,
       "likes": 140,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2026-11-17T20:51:15.000Z",
@@ -247,7 +217,7 @@
     {
       "author": "HAL-X-AI",
       "id": "HAL-X-AI/THX-02",
-      "downloads": 128029,
+      "downloads": 122996,
       "likes": 82,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2026-11-13T17:51:38.000Z",
@@ -255,19 +225,9 @@
       "repoType": "model"
     },
     {
-      "author": "vllm-sr",
-      "id": "vllm-sr/d3-ultra",
-      "downloads": 1763,
-      "likes": 79,
-      "pipeline_tag": "zero-shot-classification",
-      "lastModified": "2026-11-17T20:51:12.000Z",
-      "numParameters": 26085330160,
-      "repoType": "model"
-    },
-    {
       "author": "kakaocorp",
       "id": "kakaocorp/kanana-2-v-decide-3b-2611",
-      "downloads": 2241,
+      "downloads": 2333,
       "likes": 44,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2026-12-21T07:19:43.000Z",
@@ -277,7 +237,7 @@
     {
       "author": "vllm-sr",
       "id": "vllm-sr/d3-ultra-INT4",
-      "downloads": 249,
+      "downloads": 255,
       "likes": 3,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2026-11-17T20:51:13.000Z",
@@ -286,24 +246,64 @@
     },
     {
       "author": "vllm-sr",
-      "id": "vllm-sr/vela3.1-pico-150m",
-      "downloads": 816,
-      "likes": 6,
-      "pipeline_tag": "zero-shot-classification",
-      "lastModified": "2026-11-24T08:55:14.000Z",
-      "numParameters": 153207297,
-      "repoType": "model"
-    },
-    {
-      "author": "vllm-sr",
       "id": "vllm-sr/vela3.1-pico-380m",
-      "downloads": 357,
+      "downloads": 369,
       "likes": 2,
       "pipeline_tag": "zero-shot-classification",
       "lastModified": "2026-11-13T15:27:44.000Z",
       "numParameters": 380961025,
       "repoType": "model"
+    },
+    {
+      "author": "apus-ailab",
+      "id": "apus-ailab/APUS-Reflex2.1",
+      "downloads": 57,
+      "likes": 1,
+      "pipeline_tag": "zero-shot-classification",
+      "lastModified": "2026-11-21T10:04:25.000Z",
+      "numParameters": 26085330160,
+      "repoType": "model"
+    },
+    {
+      "author": "openjev",
+      "id": "openjev/OpenJev-1.1-MLX-4bit",
+      "downloads": 204,
+      "likes": 1,
+      "pipeline_tag": "zero-shot-classification",
+      "lastModified": "2026-11-24T13:51:26.000Z",
+      "numParameters": 26895993856,
+      "repoType": "model"
+    },
+    {
+      "author": "Hansda",
+      "id": "Hansda/Julia-2-GGUF",
+      "downloads": 1102,
+      "likes": 1,
+      "pipeline_tag": "zero-shot-classification",
+      "lastModified": "2026-11-27T08:36:40.000Z",
+      "numParameters": 1061061359,
+      "repoType": "model"
+    },
+    {
+      "author": "ai-forever",
+      "id": "ai-forever/FRIDA-Decisions-V2-28B-A2.5B",
+      "downloads": 328,
+      "likes": 11,
+      "pipeline_tag": "zero-shot-classification",
+      "lastModified": "2026-11-27T17:24:46.000Z",
+      "numParameters": 27869926741,
+      "repoType": "model"
+    },
+    {
+      "author": "mlx-community",
+      "id": "mlx-community/clef-2-8bit",
+      "downloads": 292,
+      "likes": 3,
+      "pipeline_tag": "zero-shot-classification",
+      "lastModified": "2026-12-14T15:44:00.000Z",
+      "numParameters": 55964637075,
+      "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-23T00:01:12.535Z"
+  "fetchedAt": "2026-12-23T23:54:35.693Z"
 }

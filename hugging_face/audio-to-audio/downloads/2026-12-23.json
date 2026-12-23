@@ -1,13 +1,13 @@
 {
   "category": "audio-to-audio",
   "sort": "downloads",
-  "totalItems": 2311,
+  "totalItems": 2323,
   "fetchedItems": 30,
   "models": [
     {
       "author": "ai-coustics",
       "id": "ai-coustics/quail-voice-focus",
-      "downloads": 12240183,
+      "downloads": 12108686,
       "likes": 36,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-03T13:24:06.000Z",
@@ -17,7 +17,7 @@
     {
       "author": "nvidia",
       "id": "nvidia/bigvgan_v2_44khz_128band_512x",
-      "downloads": 2763255,
+      "downloads": 2790027,
       "likes": 86,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2024-09-05T03:35:39.000Z",
@@ -27,7 +27,7 @@
     {
       "author": "nvidia",
       "id": "nvidia/bigvgan_v2_22khz_80band_256x",
-      "downloads": 2144943,
+      "downloads": 2164447,
       "likes": 36,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2024-09-05T03:36:23.000Z",
@@ -37,7 +37,7 @@
     {
       "author": "LiquidAI",
       "id": "LiquidAI/LFM2.5-Audio-1.5B-JP-GGUF",
-      "downloads": 532334,
+      "downloads": 539757,
       "likes": 39,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-09-11T14:37:12.000Z",
@@ -47,8 +47,8 @@
     {
       "author": "nvidia",
       "id": "nvidia/personaplex-7b-v1",
-      "downloads": 298422,
-      "likes": 3097,
+      "downloads": 299057,
+      "likes": 3098,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-03-02T18:03:29.000Z",
       "numParameters": 8371408896,
@@ -57,7 +57,7 @@
     {
       "author": "audio-cpp",
       "id": "audio-cpp/SAM-Audio-GGUF",
-      "downloads": 281792,
+      "downloads": 284575,
       "likes": 11,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-09-27T06:16:41.000Z",
@@ -67,7 +67,7 @@
     {
       "author": "Aratako",
       "id": "Aratako/MioCodec-25Hz-44.1kHz-v2",
-      "downloads": 172778,
+      "downloads": 173335,
       "likes": 16,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-02-14T04:10:05.000Z",
@@ -77,8 +77,8 @@
     {
       "author": "inworld",
       "id": "inworld/voice-isolator",
-      "downloads": 105018,
-      "likes": 925,
+      "downloads": 106902,
+      "likes": 924,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-22T18:54:37.000Z",
       "numParameters": null,
@@ -87,7 +87,7 @@
     {
       "author": "JusperLee",
       "id": "JusperLee/TIGER-DnR",
-      "downloads": 82160,
+      "downloads": 84076,
       "likes": 28,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2025-01-22T10:14:20.000Z",
@@ -95,9 +95,19 @@
       "repoType": "model"
     },
     {
+      "author": "neuphonic",
+      "id": "neuphonic/distill-neucodec",
+      "downloads": 77874,
+      "likes": 39,
+      "pipeline_tag": "audio-to-audio",
+      "lastModified": "2026-08-26T15:25:30.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "sakasegawa",
       "id": "sakasegawa/Haru-4B-GGUF",
-      "downloads": 74601,
+      "downloads": 73627,
       "likes": 140,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-11-15T05:59:04.000Z",
@@ -107,47 +117,37 @@
     {
       "author": "neuphonic",
       "id": "neuphonic/neucodec",
-      "downloads": 66432,
-      "likes": 253,
+      "downloads": 67610,
+      "likes": 256,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-09-02T15:30:57.000Z",
       "numParameters": 629937706,
       "repoType": "model"
     },
     {
-      "author": "higurashi-ai",
-      "id": "higurashi-ai/Haru-122B-A10B-Preview-GGUF",
-      "downloads": 63859,
-      "likes": 42,
-      "pipeline_tag": "audio-to-audio",
-      "lastModified": "2026-12-04T00:22:54.000Z",
-      "numParameters": 122111539200,
-      "repoType": "model"
-    },
-    {
-      "author": "neuphonic",
-      "id": "neuphonic/distill-neucodec",
-      "downloads": 63474,
-      "likes": 39,
-      "pipeline_tag": "audio-to-audio",
-      "lastModified": "2026-08-26T15:25:30.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "google",
       "id": "google/magenta-realtime-3",
-      "downloads": 61521,
-      "likes": 727,
+      "downloads": 65136,
+      "likes": 730,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-07T17:06:51.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
+      "author": "higurashi-ai",
+      "id": "higurashi-ai/Haru-122B-A10B-Preview-GGUF",
+      "downloads": 63973,
+      "likes": 43,
+      "pipeline_tag": "audio-to-audio",
+      "lastModified": "2026-12-04T00:22:54.000Z",
+      "numParameters": 122111539200,
+      "repoType": "model"
+    },
+    {
       "author": "audio-cpp",
       "id": "audio-cpp/RE-USE-GGUF",
-      "downloads": 61216,
+      "downloads": 61826,
       "likes": 13,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-11-03T18:38:27.000Z",
@@ -157,7 +157,7 @@
     {
       "author": "Qwen",
       "id": "Qwen/Qwen3-TTS-Tokenizer-12Hz",
-      "downloads": 48219,
+      "downloads": 48357,
       "likes": 103,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-01-29T08:01:28.000Z",
@@ -167,7 +167,7 @@
     {
       "author": "chenmozhijin",
       "id": "chenmozhijin/BSRoformer-GGUF",
-      "downloads": 47191,
+      "downloads": 46360,
       "likes": 6,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-07-07T03:17:10.000Z",
@@ -175,19 +175,9 @@
       "repoType": "model"
     },
     {
-      "author": "alkove-ai",
-      "id": "alkove-ai/alkove-focus-1",
-      "downloads": 39317,
-      "likes": 4,
-      "pipeline_tag": "audio-to-audio",
-      "lastModified": "2026-12-17T12:52:37.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "audio-cpp",
       "id": "audio-cpp/Magenta-RealTime-3-GGUF",
-      "downloads": 39262,
+      "downloads": 41649,
       "likes": 37,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-09T18:29:20.000Z",
@@ -195,9 +185,19 @@
       "repoType": "model"
     },
     {
+      "author": "alkove-ai",
+      "id": "alkove-ai/alkove-focus-1",
+      "downloads": 40006,
+      "likes": 4,
+      "pipeline_tag": "audio-to-audio",
+      "lastModified": "2026-12-17T12:52:37.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "nvidia",
       "id": "nvidia/bigvgan_v2_24khz_100band_256x",
-      "downloads": 34843,
+      "downloads": 35569,
       "likes": 26,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2024-09-05T03:36:11.000Z",
@@ -207,7 +207,7 @@
     {
       "author": "sakasegawa",
       "id": "sakasegawa/Haru-122B-A10B-Preview-GGUF",
-      "downloads": 28991,
+      "downloads": 29292,
       "likes": 1,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-04T08:54:54.000Z",
@@ -217,7 +217,7 @@
     {
       "author": "JacobLinCool",
       "id": "JacobLinCool/MP-SENet-DNS",
-      "downloads": 28218,
+      "downloads": 28566,
       "likes": 3,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2024-10-27T21:22:26.000Z",
@@ -227,7 +227,7 @@
     {
       "author": "cstr",
       "id": "cstr/qwen3-tts-tokenizer-12hz-GGUF",
-      "downloads": 26193,
+      "downloads": 26895,
       "likes": 6,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-08-02T15:38:34.000Z",
@@ -237,7 +237,7 @@
     {
       "author": "ai-coustics",
       "id": "ai-coustics/quail-multi-speaker",
-      "downloads": 24766,
+      "downloads": 24435,
       "likes": 17,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-03T13:24:05.000Z",
@@ -247,8 +247,8 @@
     {
       "author": "nvidia",
       "id": "nvidia/NVIDIA-NemotronLabs-RE-USE",
-      "downloads": 22564,
-      "likes": 240,
+      "downloads": 22813,
+      "likes": 241,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-10-22T21:41:39.000Z",
       "numParameters": 9607747,
@@ -257,7 +257,7 @@
     {
       "author": "adventists-ai",
       "id": "adventists-ai/Sophon-Realtime-v2-29B-GGUF",
-      "downloads": 20830,
+      "downloads": 21653,
       "likes": 15,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-15T23:50:49.000Z",
@@ -267,17 +267,27 @@
     {
       "author": "higurashi-ai",
       "id": "higurashi-ai/Haru-4B",
-      "downloads": 18391,
-      "likes": 1494,
+      "downloads": 18371,
+      "likes": 1496,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-11-13T01:22:38.000Z",
       "numParameters": 5270000897,
       "repoType": "model"
     },
     {
+      "author": "VoVanPhuc",
+      "id": "VoVanPhuc/HarmoChrono",
+      "downloads": 17974,
+      "likes": 19,
+      "pipeline_tag": "audio-to-audio",
+      "lastModified": "2026-12-23T08:02:32.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "Jmica",
       "id": "Jmica/Haru-GGUF-audiocpp",
-      "downloads": 15503,
+      "downloads": 17461,
       "likes": 2,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-09T18:45:52.000Z",
@@ -285,19 +295,9 @@
       "repoType": "model"
     },
     {
-      "author": "Aratako",
-      "id": "Aratako/MioCodec-25Hz-24kHz",
-      "downloads": 13786,
-      "likes": 16,
-      "pipeline_tag": "audio-to-audio",
-      "lastModified": "2026-02-03T10:00:30.000Z",
-      "numParameters": 130762887,
-      "repoType": "model"
-    },
-    {
       "author": "speechbrain",
       "id": "speechbrain/metricgan-plus-voicebank",
-      "downloads": 13499,
+      "downloads": 14039,
       "likes": 73,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2024-02-28T13:11:28.000Z",
@@ -305,5 +305,5 @@
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-23T00:00:04.394Z"
+  "fetchedAt": "2026-12-23T23:53:29.426Z"
 }

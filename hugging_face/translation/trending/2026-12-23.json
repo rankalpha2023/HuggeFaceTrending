@@ -1,33 +1,33 @@
 {
   "category": "translation",
   "sort": "trending",
-  "totalItems": 20209,
+  "totalItems": 20217,
   "fetchedItems": 30,
   "models": [
     {
       "author": "voxnexusai",
       "id": "voxnexusai/VoxNexus-MT-0.6B-GGUF",
-      "downloads": 747,
-      "likes": 34,
+      "downloads": 810,
+      "likes": 37,
       "pipeline_tag": "translation",
       "lastModified": "2026-12-17T05:12:44.000Z",
       "numParameters": 630868608,
       "repoType": "model"
     },
     {
-      "author": "pfnet",
-      "id": "pfnet/plamo-3-translate-0.8b-GGUF",
-      "downloads": 41589,
-      "likes": 63,
+      "author": "tencent",
+      "id": "tencent/Hy-MT3-7B",
+      "downloads": 6470,
+      "likes": 45,
       "pipeline_tag": "translation",
-      "lastModified": "2026-12-09T04:50:42.000Z",
-      "numParameters": 890344960,
+      "lastModified": "2026-11-27T09:50:22.000Z",
+      "numParameters": 7504568320,
       "repoType": "model"
     },
     {
       "author": "ai4bharat",
       "id": "ai4bharat/indictrans2-en-indic-dist-200M",
-      "downloads": 273744,
+      "downloads": 265101,
       "likes": 127,
       "pipeline_tag": "translation",
       "lastModified": "2026-10-08T08:36:59.000Z",
@@ -35,29 +35,59 @@
       "repoType": "model"
     },
     {
-      "author": "tencent",
-      "id": "tencent/Hy-MT3-7B",
-      "downloads": 6022,
-      "likes": 44,
+      "author": "pfnet",
+      "id": "pfnet/plamo-3-translate-0.8b-GGUF",
+      "downloads": 41322,
+      "likes": 63,
       "pipeline_tag": "translation",
-      "lastModified": "2026-11-27T09:50:22.000Z",
-      "numParameters": 7504568320,
+      "lastModified": "2026-12-09T04:50:42.000Z",
+      "numParameters": 890344960,
       "repoType": "model"
     },
     {
-      "author": "pfnet",
-      "id": "pfnet/plamo-3-translate-8b-GGUF",
-      "downloads": 31390,
-      "likes": 34,
+      "author": "tencent",
+      "id": "tencent/Hy-MT3-30B-A3B",
+      "downloads": 10153,
+      "likes": 630,
       "pipeline_tag": "translation",
-      "lastModified": "2026-12-09T04:51:27.000Z",
-      "numParameters": 8531750912,
+      "lastModified": "2026-11-27T09:50:13.000Z",
+      "numParameters": 30064725888,
+      "repoType": "model"
+    },
+    {
+      "author": "IndexTeam",
+      "id": "IndexTeam/Index-Translate-2B",
+      "downloads": 1352,
+      "likes": 87,
+      "pipeline_tag": "translation",
+      "lastModified": "2026-10-10T16:57:13.000Z",
+      "numParameters": 2274069824,
+      "repoType": "model"
+    },
+    {
+      "author": "tencent",
+      "id": "tencent/Hy-MT3-30B-A3B-GGUF",
+      "downloads": 213833,
+      "likes": 684,
+      "pipeline_tag": "translation",
+      "lastModified": "2026-11-27T09:50:19.000Z",
+      "numParameters": 30064725888,
+      "repoType": "model"
+    },
+    {
+      "author": "tencent",
+      "id": "tencent/Hy-MT3-7B-GGUF",
+      "downloads": 376518,
+      "likes": 67,
+      "pipeline_tag": "translation",
+      "lastModified": "2026-11-27T09:50:26.000Z",
+      "numParameters": 7504568320,
       "repoType": "model"
     },
     {
       "author": "voxnexusai",
       "id": "voxnexusai/VoxNexus-MT-0.6B",
-      "downloads": 383,
+      "downloads": 426,
       "likes": 119,
       "pipeline_tag": "translation",
       "lastModified": "2026-12-17T05:12:40.000Z",
@@ -65,9 +95,19 @@
       "repoType": "model"
     },
     {
+      "author": "ai4bharat",
+      "id": "ai4bharat/indictrans2-en-indic-1B",
+      "downloads": 49733,
+      "likes": 108,
+      "pipeline_tag": "translation",
+      "lastModified": "2026-10-08T08:39:18.000Z",
+      "numParameters": 1115543552,
+      "repoType": "model"
+    },
+    {
       "author": "sarvamai",
       "id": "sarvamai/sarvam-translate",
-      "downloads": 11145,
+      "downloads": 10906,
       "likes": 174,
       "pipeline_tag": "translation",
       "lastModified": "2026-07-13T11:49:53.000Z",
@@ -77,7 +117,7 @@
     {
       "author": "bodhan-ai",
       "id": "bodhan-ai/indic-translate",
-      "downloads": 1687,
+      "downloads": 1754,
       "likes": 28,
       "pipeline_tag": "translation",
       "lastModified": "2026-11-13T05:51:09.000Z",
@@ -86,38 +126,18 @@
     },
     {
       "author": "IndexTeam",
-      "id": "IndexTeam/Index-Translate-2B",
-      "downloads": 1333,
-      "likes": 87,
+      "id": "IndexTeam/Index-Translate-9B-GGUF",
+      "downloads": 67221,
+      "likes": 40,
       "pipeline_tag": "translation",
-      "lastModified": "2026-10-10T16:57:13.000Z",
-      "numParameters": 2274069824,
-      "repoType": "model"
-    },
-    {
-      "author": "tencent",
-      "id": "tencent/Hy-MT3-30B-A3B",
-      "downloads": 9994,
-      "likes": 630,
-      "pipeline_tag": "translation",
-      "lastModified": "2026-11-27T09:50:13.000Z",
-      "numParameters": 30064725888,
-      "repoType": "model"
-    },
-    {
-      "author": "tencent",
-      "id": "tencent/Hy-MT3-7B-GGUF",
-      "downloads": 351262,
-      "likes": 67,
-      "pipeline_tag": "translation",
-      "lastModified": "2026-11-27T09:50:26.000Z",
-      "numParameters": 7504568320,
+      "lastModified": "2026-10-10T16:59:17.000Z",
+      "numParameters": 9197093888,
       "repoType": "model"
     },
     {
       "author": "tencent",
       "id": "tencent/Hy-MT3-1.8B",
-      "downloads": 8498,
+      "downloads": 8937,
       "likes": 73,
       "pipeline_tag": "translation",
       "lastModified": "2026-11-27T09:50:06.000Z",
@@ -125,59 +145,19 @@
       "repoType": "model"
     },
     {
-      "author": "ai4bharat",
-      "id": "ai4bharat/indictrans2-en-indic-1B",
-      "downloads": 49715,
-      "likes": 108,
-      "pipeline_tag": "translation",
-      "lastModified": "2026-10-08T08:39:18.000Z",
-      "numParameters": 1115543552,
-      "repoType": "model"
-    },
-    {
-      "author": "BSC-LT",
-      "id": "BSC-LT/salamandraTA-7B-instruct-GGUF",
-      "downloads": 2216,
-      "likes": 7,
-      "pipeline_tag": "translation",
-      "lastModified": "2026-12-15T15:44:08.000Z",
-      "numParameters": 7768117248,
-      "repoType": "model"
-    },
-    {
       "author": "tencent",
-      "id": "tencent/Hy-MT2-1.8B",
-      "downloads": 19636,
-      "likes": 474,
+      "id": "tencent/Hy-MT3-1.8B-GGUF",
+      "downloads": 246591,
+      "likes": 81,
       "pipeline_tag": "translation",
-      "lastModified": "2026-12-01T09:35:44.000Z",
-      "numParameters": 2038515712,
-      "repoType": "model"
-    },
-    {
-      "author": "pfnet",
-      "id": "pfnet/plamo-3-translate-2b-GGUF",
-      "downloads": 40422,
-      "likes": 39,
-      "pipeline_tag": "translation",
-      "lastModified": "2026-12-09T04:51:03.000Z",
-      "numParameters": 2878595584,
-      "repoType": "model"
-    },
-    {
-      "author": "tencent",
-      "id": "tencent/Hy-MT3-30B-A3B-GGUF",
-      "downloads": 207783,
-      "likes": 683,
-      "pipeline_tag": "translation",
-      "lastModified": "2026-11-27T09:50:19.000Z",
-      "numParameters": 30064725888,
+      "lastModified": "2026-11-27T09:50:10.000Z",
+      "numParameters": 1791080448,
       "repoType": "model"
     },
     {
       "author": "maximeIci",
       "id": "maximeIci/QingYi-MT-140M",
-      "downloads": 308,
+      "downloads": 323,
       "likes": 4,
       "pipeline_tag": "translation",
       "lastModified": "2026-11-23T18:51:49.000Z",
@@ -187,7 +167,7 @@
     {
       "author": "konstbet",
       "id": "konstbet/Hy-MT3-1.8B-ONNX",
-      "downloads": 556,
+      "downloads": 597,
       "likes": 3,
       "pipeline_tag": "translation",
       "lastModified": "2026-11-24T23:58:29.000Z",
@@ -197,7 +177,7 @@
     {
       "author": "ELEJOAI",
       "id": "ELEJOAI/Wren-Translate-340M-12L",
-      "downloads": 7,
+      "downloads": 10,
       "likes": 2,
       "pipeline_tag": "translation",
       "lastModified": "2026-12-16T09:55:15.000Z",
@@ -205,9 +185,19 @@
       "repoType": "model"
     },
     {
+      "author": "hlevring",
+      "id": "hlevring/translategemma-4b-it-GGUF",
+      "downloads": 2767,
+      "likes": 2,
+      "pipeline_tag": "translation",
+      "lastModified": "2026-12-17T07:56:52.000Z",
+      "numParameters": 3880263168,
+      "repoType": "model"
+    },
+    {
       "author": "batuhanozkose",
       "id": "batuhanozkose/cevher-context-v2",
-      "downloads": 66,
+      "downloads": 73,
       "likes": 2,
       "pipeline_tag": "translation",
       "lastModified": "2026-12-18T20:45:39.000Z",
@@ -217,7 +207,7 @@
     {
       "author": "bloo-i",
       "id": "bloo-i/Hy-MT3-1.8B-1.25bit-CPU-GGUF",
-      "downloads": 126,
+      "downloads": 257,
       "likes": 2,
       "pipeline_tag": "translation",
       "lastModified": "2026-12-21T11:24:01.000Z",
@@ -225,9 +215,19 @@
       "repoType": "model"
     },
     {
+      "author": "rikai-translate",
+      "id": "rikai-translate/rikai-zh-eng-ShoulderPress-155-0.5B",
+      "downloads": 390,
+      "likes": 2,
+      "pipeline_tag": "translation",
+      "lastModified": "2026-12-22T04:07:19.000Z",
+      "numParameters": 507576320,
+      "repoType": "model"
+    },
+    {
       "author": "kalle07",
       "id": "kalle07/Hy-MT3-7B-heresy-ara-GGUF",
-      "downloads": 17804,
+      "downloads": 18323,
       "likes": 7,
       "pipeline_tag": "translation",
       "lastModified": "2026-11-29T09:45:12.000Z",
@@ -237,7 +237,7 @@
     {
       "author": "google-t5",
       "id": "google-t5/t5-11b",
-      "downloads": 7012,
+      "downloads": 6944,
       "likes": 75,
       "pipeline_tag": "translation",
       "lastModified": "2023-01-02T16:15:50.000Z",
@@ -246,18 +246,8 @@
     },
     {
       "author": "Helsinki-NLP",
-      "id": "Helsinki-NLP/opus-mt-ar-en",
-      "downloads": 84514,
-      "likes": 51,
-      "pipeline_tag": "translation",
-      "lastModified": "2023-08-16T11:25:35.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "Helsinki-NLP",
       "id": "Helsinki-NLP/opus-mt-en-mul",
-      "downloads": 2585,
+      "downloads": 2640,
       "likes": 29,
       "pipeline_tag": "translation",
       "lastModified": "2023-08-16T11:30:35.000Z",
@@ -267,7 +257,7 @@
     {
       "author": "Helsinki-NLP",
       "id": "Helsinki-NLP/opus-mt-zh-en",
-      "downloads": 114318,
+      "downloads": 114882,
       "likes": 569,
       "pipeline_tag": "translation",
       "lastModified": "2023-08-16T12:09:10.000Z",
@@ -277,7 +267,7 @@
     {
       "author": "marefa-nlp",
       "id": "marefa-nlp/marefa-mt-en-ar",
-      "downloads": 108,
+      "downloads": 103,
       "likes": 17,
       "pipeline_tag": "translation",
       "lastModified": "2021-09-22T08:59:51.000Z",
@@ -287,8 +277,8 @@
     {
       "author": "facebook",
       "id": "facebook/nllb-200-distilled-600M",
-      "downloads": 528722,
-      "likes": 1020,
+      "downloads": 532660,
+      "likes": 1018,
       "pipeline_tag": "translation",
       "lastModified": "2024-02-14T17:18:36.000Z",
       "numParameters": null,
@@ -297,13 +287,23 @@
     {
       "author": "Unbabel",
       "id": "Unbabel/wmt22-cometkiwi-da",
-      "downloads": 3237,
+      "downloads": 3210,
       "likes": 149,
       "pipeline_tag": "translation",
       "lastModified": "2025-04-07T09:26:01.000Z",
       "numParameters": null,
       "repoType": "model"
+    },
+    {
+      "author": "facebook",
+      "id": "facebook/nllb-moe-54b",
+      "downloads": 2184,
+      "likes": 129,
+      "pipeline_tag": "translation",
+      "lastModified": "2023-09-04T21:10:50.000Z",
+      "numParameters": null,
+      "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-23T00:01:05.860Z"
+  "fetchedAt": "2026-12-23T23:54:29.161Z"
 }

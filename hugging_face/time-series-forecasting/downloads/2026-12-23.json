@@ -1,14 +1,14 @@
 {
   "category": "time-series-forecasting",
   "sort": "downloads",
-  "totalItems": 1325,
+  "totalItems": 1334,
   "fetchedItems": 30,
   "models": [
     {
       "author": "autogluon",
       "id": "autogluon/chronos-2",
-      "downloads": 130989063,
-      "likes": 66,
+      "downloads": 129900670,
+      "likes": 67,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-12-17T18:59:39.000Z",
       "numParameters": 119477664,
@@ -17,7 +17,7 @@
     {
       "author": "amazon",
       "id": "amazon/chronos-2",
-      "downloads": 10681444,
+      "downloads": 10646322,
       "likes": 526,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-12-17T18:56:37.000Z",
@@ -27,8 +27,8 @@
     {
       "author": "autogluon",
       "id": "autogluon/chronos-bolt-small",
-      "downloads": 4529232,
-      "likes": 36,
+      "downloads": 4515792,
+      "likes": 37,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-12-17T18:59:43.000Z",
       "numParameters": 47718016,
@@ -37,7 +37,7 @@
     {
       "author": "NeoQuasar",
       "id": "NeoQuasar/Kronos-Tokenizer-base",
-      "downloads": 3369472,
+      "downloads": 3356826,
       "likes": 104,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2025-09-09T14:10:02.000Z",
@@ -47,8 +47,8 @@
     {
       "author": "NeoQuasar",
       "id": "NeoQuasar/Kronos-small",
-      "downloads": 2220113,
-      "likes": 59,
+      "downloads": 2206849,
+      "likes": 60,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2025-09-09T14:10:26.000Z",
       "numParameters": 24741696,
@@ -57,7 +57,7 @@
     {
       "author": "autogluon",
       "id": "autogluon/chronos-2-small",
-      "downloads": 1727080,
+      "downloads": 1725071,
       "likes": 8,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2025-12-03T11:57:35.000Z",
@@ -67,7 +67,7 @@
     {
       "author": "autogluon",
       "id": "autogluon/chronos-bolt-base",
-      "downloads": 1623130,
+      "downloads": 1618479,
       "likes": 34,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-12-17T18:59:40.000Z",
@@ -77,7 +77,7 @@
     {
       "author": "google",
       "id": "google/timesfm-2.5-200m-pytorch",
-      "downloads": 1602297,
+      "downloads": 1614488,
       "likes": 283,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2025-10-02T17:21:38.000Z",
@@ -86,18 +86,8 @@
     },
     {
       "author": "ibm-granite",
-      "id": "ibm-granite/granite-timeseries-patchtst-fm-r2",
-      "downloads": 1245448,
-      "likes": 18,
-      "pipeline_tag": "time-series-forecasting",
-      "lastModified": "2026-09-09T16:03:05.000Z",
-      "numParameters": 384600208,
-      "repoType": "model"
-    },
-    {
-      "author": "ibm-granite",
       "id": "ibm-granite/granite-timeseries-ttm-r3",
-      "downloads": 1189436,
+      "downloads": 1189475,
       "likes": 23,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-07-02T04:42:55.000Z",
@@ -105,19 +95,9 @@
       "repoType": "model"
     },
     {
-      "author": "amazon",
-      "id": "amazon/chronos-bolt-small",
-      "downloads": 1034400,
-      "likes": 28,
-      "pipeline_tag": "time-series-forecasting",
-      "lastModified": "2026-12-17T18:59:28.000Z",
-      "numParameters": 47718016,
-      "repoType": "model"
-    },
-    {
       "author": "autogluon",
       "id": "autogluon/chronos-2-synth",
-      "downloads": 883426,
+      "downloads": 1082669,
       "likes": 7,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2025-12-03T11:57:19.000Z",
@@ -125,9 +105,29 @@
       "repoType": "model"
     },
     {
+      "author": "ibm-granite",
+      "id": "ibm-granite/granite-timeseries-patchtst-fm-r2",
+      "downloads": 1043531,
+      "likes": 18,
+      "pipeline_tag": "time-series-forecasting",
+      "lastModified": "2026-09-09T16:03:05.000Z",
+      "numParameters": 384600208,
+      "repoType": "model"
+    },
+    {
+      "author": "amazon",
+      "id": "amazon/chronos-bolt-small",
+      "downloads": 1033493,
+      "likes": 28,
+      "pipeline_tag": "time-series-forecasting",
+      "lastModified": "2026-12-17T18:59:28.000Z",
+      "numParameters": 47718016,
+      "repoType": "model"
+    },
+    {
       "author": "amazon",
       "id": "amazon/chronos-t5-base",
-      "downloads": 753362,
+      "downloads": 715129,
       "likes": 45,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-12-17T18:59:31.000Z",
@@ -137,7 +137,7 @@
     {
       "author": "autogluon",
       "id": "autogluon/chronos-bolt-tiny",
-      "downloads": 633847,
+      "downloads": 642865,
       "likes": 13,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-12-17T18:59:45.000Z",
@@ -147,7 +147,7 @@
     {
       "author": "autogluon",
       "id": "autogluon/chronos-bolt-mini",
-      "downloads": 571425,
+      "downloads": 571871,
       "likes": 8,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-12-17T18:59:42.000Z",
@@ -157,7 +157,7 @@
     {
       "author": "amazon",
       "id": "amazon/chronos-t5-small",
-      "downloads": 557899,
+      "downloads": 556645,
       "likes": 141,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-12-17T18:59:36.000Z",
@@ -167,7 +167,7 @@
     {
       "author": "amazon",
       "id": "amazon/chronos-bolt-base",
-      "downloads": 550981,
+      "downloads": 519308,
       "likes": 86,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-12-17T18:59:25.000Z",
@@ -177,7 +177,7 @@
     {
       "author": "NeoQuasar",
       "id": "NeoQuasar/Kronos-base",
-      "downloads": 507938,
+      "downloads": 508391,
       "likes": 342,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2025-09-09T14:08:15.000Z",
@@ -187,7 +187,7 @@
     {
       "author": "NeoQuasar",
       "id": "NeoQuasar/Kronos-mini",
-      "downloads": 432154,
+      "downloads": 430013,
       "likes": 43,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2025-09-09T14:08:48.000Z",
@@ -197,7 +197,7 @@
     {
       "author": "NeoQuasar",
       "id": "NeoQuasar/Kronos-Tokenizer-2k",
-      "downloads": 404567,
+      "downloads": 404113,
       "likes": 16,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2025-09-09T14:09:37.000Z",
@@ -207,8 +207,8 @@
     {
       "author": "google",
       "id": "google/timesfm-3.0-pytorch",
-      "downloads": 379012,
-      "likes": 1022,
+      "downloads": 380910,
+      "likes": 1025,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-11-27T07:27:25.000Z",
       "numParameters": 330710976,
@@ -217,7 +217,7 @@
     {
       "author": "amazon",
       "id": "amazon/chronos-t5-tiny",
-      "downloads": 326051,
+      "downloads": 325073,
       "likes": 123,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-12-17T18:59:37.000Z",
@@ -227,7 +227,7 @@
     {
       "author": "amazon",
       "id": "amazon/chronos-bolt-tiny",
-      "downloads": 266771,
+      "downloads": 269943,
       "likes": 32,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-12-17T18:59:29.000Z",
@@ -237,7 +237,7 @@
     {
       "author": "amazon",
       "id": "amazon/chronos-bolt-mini",
-      "downloads": 138974,
+      "downloads": 138967,
       "likes": 15,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-12-17T18:59:26.000Z",
@@ -247,7 +247,7 @@
     {
       "author": "Datadog",
       "id": "Datadog/Toto-2.0-22m",
-      "downloads": 134078,
+      "downloads": 135257,
       "likes": 15,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-06-04T11:42:18.000Z",
@@ -255,19 +255,9 @@
       "repoType": "model"
     },
     {
-      "author": "Salesforce",
-      "id": "Salesforce/moirai-2.0-R-small",
-      "downloads": 131976,
-      "likes": 53,
-      "pipeline_tag": "time-series-forecasting",
-      "lastModified": "2026-01-29T02:01:22.000Z",
-      "numParameters": 11387208,
-      "repoType": "model"
-    },
-    {
       "author": "AutonLab",
       "id": "AutonLab/MOMENT-1-base",
-      "downloads": 130842,
+      "downloads": 130694,
       "likes": 8,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2025-03-26T01:43:26.000Z",
@@ -275,9 +265,19 @@
       "repoType": "model"
     },
     {
+      "author": "Salesforce",
+      "id": "Salesforce/moirai-2.0-R-small",
+      "downloads": 130655,
+      "likes": 53,
+      "pipeline_tag": "time-series-forecasting",
+      "lastModified": "2026-01-29T02:01:22.000Z",
+      "numParameters": 11387208,
+      "repoType": "model"
+    },
+    {
       "author": "ibm-granite",
       "id": "ibm-granite/granite-timeseries-ttm-r2",
-      "downloads": 104632,
+      "downloads": 108047,
       "likes": 172,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2025-02-26T13:33:01.000Z",
@@ -287,7 +287,7 @@
     {
       "author": "Salesforce",
       "id": "Salesforce/moirai-1.0-R-small",
-      "downloads": 99419,
+      "downloads": 97555,
       "likes": 31,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2025-01-21T09:10:03.000Z",
@@ -297,13 +297,13 @@
     {
       "author": "theforecastingcompany",
       "id": "theforecastingcompany/t0-gamma",
-      "downloads": 87528,
-      "likes": 51,
+      "downloads": 89261,
+      "likes": 52,
       "pipeline_tag": "time-series-forecasting",
       "lastModified": "2026-11-09T10:53:00.000Z",
       "numParameters": 255614293,
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-23T00:01:02.836Z"
+  "fetchedAt": "2026-12-23T23:54:26.158Z"
 }

@@ -1,14 +1,14 @@
 {
   "category": "feature-extraction",
   "sort": "downloads",
-  "totalItems": 23271,
+  "totalItems": 23300,
   "fetchedItems": 30,
   "models": [
     {
       "author": "BAAI",
       "id": "BAAI/bge-small-en-v1.5",
-      "downloads": 37447932,
-      "likes": 593,
+      "downloads": 37144735,
+      "likes": 594,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2024-02-22T03:36:23.000Z",
       "numParameters": 33360512,
@@ -17,8 +17,8 @@
     {
       "author": "BAAI",
       "id": "BAAI/bge-large-en-v1.5",
-      "downloads": 16799567,
-      "likes": 708,
+      "downloads": 15556108,
+      "likes": 709,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2024-02-21T02:51:44.000Z",
       "numParameters": 335142400,
@@ -27,8 +27,8 @@
     {
       "author": "ibm-granite",
       "id": "ibm-granite/granite-embedding-small-english-r2",
-      "downloads": 9669062,
-      "likes": 101,
+      "downloads": 9685424,
+      "likes": 102,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2026-01-21T18:38:43.000Z",
       "numParameters": 47662464,
@@ -37,7 +37,7 @@
     {
       "author": "BAAI",
       "id": "BAAI/bge-base-en-v1.5",
-      "downloads": 8057039,
+      "downloads": 8002502,
       "likes": 470,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2024-02-21T03:00:19.000Z",
@@ -47,7 +47,7 @@
     {
       "author": "intfloat",
       "id": "intfloat/multilingual-e5-large",
-      "downloads": 7795153,
+      "downloads": 7771226,
       "likes": 1272,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2026-04-02T02:16:59.000Z",
@@ -57,7 +57,7 @@
     {
       "author": "Xenova",
       "id": "Xenova/all-MiniLM-L6-v2",
-      "downloads": 7558743,
+      "downloads": 7692996,
       "likes": 181,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2025-07-22T16:42:24.000Z",
@@ -67,7 +67,7 @@
     {
       "author": "Qwen",
       "id": "Qwen/Qwen3-Embedding-0.6B",
-      "downloads": 4619594,
+      "downloads": 4546922,
       "likes": 1332,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2026-04-20T02:45:58.000Z",
@@ -77,7 +77,7 @@
     {
       "author": "Xenova",
       "id": "Xenova/bge-base-en-v1.5",
-      "downloads": 2761232,
+      "downloads": 2762464,
       "likes": 17,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2025-07-29T21:44:26.000Z",
@@ -87,7 +87,7 @@
     {
       "author": "microsoft",
       "id": "microsoft/wavlm-large",
-      "downloads": 2405995,
+      "downloads": 2152125,
       "likes": 128,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2022-02-02T21:21:50.000Z",
@@ -97,7 +97,7 @@
     {
       "author": "intfloat",
       "id": "intfloat/multilingual-e5-large-instruct",
-      "downloads": 1894392,
+      "downloads": 1920327,
       "likes": 650,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2025-07-10T10:12:37.000Z",
@@ -107,7 +107,7 @@
     {
       "author": "mixedbread-ai",
       "id": "mixedbread-ai/mxbai-embed-large-v1",
-      "downloads": 1766081,
+      "downloads": 1754580,
       "likes": 835,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2026-01-23T11:59:58.000Z",
@@ -117,7 +117,7 @@
     {
       "author": "BAAI",
       "id": "BAAI/bge-reranker-large",
-      "downloads": 1732740,
+      "downloads": 1713884,
       "likes": 473,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2024-05-11T13:39:02.000Z",
@@ -126,18 +126,8 @@
     },
     {
       "author": "Qwen",
-      "id": "Qwen/Qwen3-Embedding-8B",
-      "downloads": 1668890,
-      "likes": 883,
-      "pipeline_tag": "feature-extraction",
-      "lastModified": "2025-07-07T09:02:21.000Z",
-      "numParameters": 7567295488,
-      "repoType": "model"
-    },
-    {
-      "author": "Qwen",
       "id": "Qwen/Qwen3-Embedding-4B",
-      "downloads": 1660690,
+      "downloads": 1658620,
       "likes": 357,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2025-06-20T09:30:56.000Z",
@@ -145,9 +135,19 @@
       "repoType": "model"
     },
     {
+      "author": "Qwen",
+      "id": "Qwen/Qwen3-Embedding-8B",
+      "downloads": 1604256,
+      "likes": 883,
+      "pipeline_tag": "feature-extraction",
+      "lastModified": "2025-07-07T09:02:21.000Z",
+      "numParameters": 7567295488,
+      "repoType": "model"
+    },
+    {
       "author": "BAAI",
       "id": "BAAI/bge-small-zh-v1.5",
-      "downloads": 1407941,
+      "downloads": 1392127,
       "likes": 167,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2023-10-12T03:35:59.000Z",
@@ -157,7 +157,7 @@
     {
       "author": "cambridgeltl",
       "id": "cambridgeltl/SapBERT-from-PubMedBERT-fulltext",
-      "downloads": 1384875,
+      "downloads": 1381190,
       "likes": 82,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2023-06-14T19:03:02.000Z",
@@ -167,7 +167,7 @@
     {
       "author": "conservationxlabs",
       "id": "conservationxlabs/miewid-msv3",
-      "downloads": 1241558,
+      "downloads": 1251161,
       "likes": 9,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2025-02-13T01:14:36.000Z",
@@ -177,7 +177,7 @@
     {
       "author": "Xenova",
       "id": "Xenova/bge-small-en-v1.5",
-      "downloads": 1140391,
+      "downloads": 1129853,
       "likes": 20,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2025-07-22T16:45:37.000Z",
@@ -187,7 +187,7 @@
     {
       "author": "unsloth",
       "id": "unsloth/bge-small-en-v1.5",
-      "downloads": 1001573,
+      "downloads": 1022670,
       "likes": 2,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2026-06-01T10:03:06.000Z",
@@ -195,9 +195,19 @@
       "repoType": "model"
     },
     {
+      "author": "laion",
+      "id": "laion/clap-htsat-unfused",
+      "downloads": 993586,
+      "likes": 87,
+      "pipeline_tag": "feature-extraction",
+      "lastModified": "2023-04-24T14:39:57.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "allenai",
       "id": "allenai/specter2_base",
-      "downloads": 996541,
+      "downloads": 983016,
       "likes": 47,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2024-12-04T07:45:10.000Z",
@@ -205,29 +215,9 @@
       "repoType": "model"
     },
     {
-      "author": "WhereIsAI",
-      "id": "WhereIsAI/UAE-Large-V1",
-      "downloads": 989067,
-      "likes": 238,
-      "pipeline_tag": "feature-extraction",
-      "lastModified": "2025-07-29T13:33:12.000Z",
-      "numParameters": 335141888,
-      "repoType": "model"
-    },
-    {
-      "author": "eustlb",
-      "id": "eustlb/higgs-audio-v2-tokenizer",
-      "downloads": 988455,
-      "likes": 12,
-      "pipeline_tag": "feature-extraction",
-      "lastModified": "2026-11-09T15:29:57.000Z",
-      "numParameters": 201400553,
-      "repoType": "model"
-    },
-    {
       "author": "unslothai",
       "id": "unslothai/1",
-      "downloads": 975591,
+      "downloads": 976454,
       "likes": 1,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2024-07-14T03:07:01.000Z",
@@ -235,19 +225,19 @@
       "repoType": "model"
     },
     {
-      "author": "laion",
-      "id": "laion/clap-htsat-unfused",
-      "downloads": 971927,
-      "likes": 88,
+      "author": "eustlb",
+      "id": "eustlb/higgs-audio-v2-tokenizer",
+      "downloads": 960636,
+      "likes": 12,
       "pipeline_tag": "feature-extraction",
-      "lastModified": "2023-04-24T14:39:57.000Z",
-      "numParameters": null,
+      "lastModified": "2026-11-09T15:29:57.000Z",
+      "numParameters": 201400553,
       "repoType": "model"
     },
     {
       "author": "jinaai",
       "id": "jinaai/jina-embeddings-v2-small-en",
-      "downloads": 958729,
+      "downloads": 958374,
       "likes": 144,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2025-01-06T16:26:03.000Z",
@@ -255,9 +245,19 @@
       "repoType": "model"
     },
     {
+      "author": "WhereIsAI",
+      "id": "WhereIsAI/UAE-Large-V1",
+      "downloads": 942738,
+      "likes": 238,
+      "pipeline_tag": "feature-extraction",
+      "lastModified": "2025-07-29T13:33:12.000Z",
+      "numParameters": 335141888,
+      "repoType": "model"
+    },
+    {
       "author": "jinaai",
       "id": "jinaai/jina-embeddings-v3",
-      "downloads": 876268,
+      "downloads": 881207,
       "likes": 1169,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2026-04-08T14:04:08.000Z",
@@ -267,7 +267,7 @@
     {
       "author": "unslothai",
       "id": "unslothai/repeat",
-      "downloads": 850095,
+      "downloads": 854012,
       "likes": 0,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2024-07-07T16:55:04.000Z",
@@ -277,7 +277,7 @@
     {
       "author": "Xenova",
       "id": "Xenova/multilingual-e5-small",
-      "downloads": 769931,
+      "downloads": 772320,
       "likes": 26,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2025-07-22T00:03:05.000Z",
@@ -287,7 +287,7 @@
     {
       "author": "ai-forever",
       "id": "ai-forever/FRIDA",
-      "downloads": 744606,
+      "downloads": 745535,
       "likes": 162,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2026-08-11T16:34:54.000Z",
@@ -297,7 +297,7 @@
     {
       "author": "microsoft",
       "id": "microsoft/wavlm-base-plus",
-      "downloads": 583392,
+      "downloads": 588017,
       "likes": 47,
       "pipeline_tag": "feature-extraction",
       "lastModified": "2021-12-22T17:23:24.000Z",
@@ -305,5 +305,5 @@
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-23T00:00:11.078Z"
+  "fetchedAt": "2026-12-23T23:53:35.997Z"
 }

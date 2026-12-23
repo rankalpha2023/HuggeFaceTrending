@@ -1,13 +1,13 @@
 {
   "category": "image-segmentation",
   "sort": "downloads",
-  "totalItems": 4787,
+  "totalItems": 4824,
   "fetchedItems": 30,
   "models": [
     {
       "author": "mattmdjaga",
       "id": "mattmdjaga/segformer_b2_clothes",
-      "downloads": 1311334,
+      "downloads": 1359980,
       "likes": 521,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2025-09-19T07:21:11.000Z",
@@ -17,7 +17,7 @@
     {
       "author": "ZhengPeng7",
       "id": "ZhengPeng7/BiRefNet",
-      "downloads": 735811,
+      "downloads": 731466,
       "likes": 700,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-12-19T04:34:31.000Z",
@@ -27,7 +27,7 @@
     {
       "author": "nvidia",
       "id": "nvidia/segformer-b2-finetuned-ade-512-512",
-      "downloads": 360681,
+      "downloads": 360268,
       "likes": 11,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2022-08-06T10:07:54.000Z",
@@ -37,7 +37,7 @@
     {
       "author": "facebook",
       "id": "facebook/mask2former-swin-large-ade-semantic",
-      "downloads": 342880,
+      "downloads": 336112,
       "likes": 28,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2023-09-11T20:35:29.000Z",
@@ -47,7 +47,7 @@
     {
       "author": "CIDAS",
       "id": "CIDAS/clipseg-rd64-refined",
-      "downloads": 336517,
+      "downloads": 335282,
       "likes": 141,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2024-12-11T09:46:10.000Z",
@@ -57,7 +57,7 @@
     {
       "author": "jonathandinu",
       "id": "jonathandinu/face-parsing",
-      "downloads": 274134,
+      "downloads": 276988,
       "likes": 233,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-11-20T01:32:04.000Z",
@@ -67,7 +67,7 @@
     {
       "author": "nvidia",
       "id": "nvidia/segformer-b0-finetuned-ade-512-512",
-      "downloads": 267328,
+      "downloads": 263145,
       "likes": 209,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2024-01-14T10:46:46.000Z",
@@ -77,7 +77,7 @@
     {
       "author": "shi-labs",
       "id": "shi-labs/oneformer_cityscapes_swin_large",
-      "downloads": 247827,
+      "downloads": 251591,
       "likes": 3,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2023-01-20T08:28:09.000Z",
@@ -87,8 +87,8 @@
     {
       "author": "briaai",
       "id": "briaai/RMBG-2.0",
-      "downloads": 245831,
-      "likes": 1751,
+      "downloads": 235335,
+      "likes": 1752,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-11-16T17:02:39.000Z",
       "numParameters": 220700242,
@@ -97,8 +97,8 @@
     {
       "author": "briaai",
       "id": "briaai/RMBG-3.0-Comfy",
-      "downloads": 219790,
-      "likes": 47,
+      "downloads": 220440,
+      "likes": 48,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-11-18T19:32:50.000Z",
       "numParameters": null,
@@ -107,8 +107,8 @@
     {
       "author": "briaai",
       "id": "briaai/RMBG-1.4",
-      "downloads": 201686,
-      "likes": 2067,
+      "downloads": 200843,
+      "likes": 2066,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-11-16T17:50:57.000Z",
       "numParameters": 44075590,
@@ -117,8 +117,8 @@
     {
       "author": "PramaLLC",
       "id": "PramaLLC/BEN2",
-      "downloads": 154853,
-      "likes": 257,
+      "downloads": 155135,
+      "likes": 256,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2025-12-31T17:17:52.000Z",
       "numParameters": 94632322,
@@ -127,7 +127,7 @@
     {
       "author": "facebook",
       "id": "facebook/mask2former-swin-large-mapillary-vistas-panoptic",
-      "downloads": 154213,
+      "downloads": 143576,
       "likes": 5,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2023-09-07T15:31:16.000Z",
@@ -135,9 +135,19 @@
       "repoType": "model"
     },
     {
+      "author": "Xenova",
+      "id": "Xenova/modnet",
+      "downloads": 140407,
+      "likes": 87,
+      "pipeline_tag": "image-segmentation",
+      "lastModified": "2025-10-26T21:25:48.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "nvidia",
       "id": "nvidia/segformer-b3-finetuned-ade-512-512",
-      "downloads": 137819,
+      "downloads": 137379,
       "likes": 14,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2022-08-06T10:29:16.000Z",
@@ -146,18 +156,8 @@
     },
     {
       "author": "Xenova",
-      "id": "Xenova/modnet",
-      "downloads": 137266,
-      "likes": 87,
-      "pipeline_tag": "image-segmentation",
-      "lastModified": "2025-10-26T21:25:48.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "Xenova",
       "id": "Xenova/segformer-b0-finetuned-ade-512-512",
-      "downloads": 135538,
+      "downloads": 137080,
       "likes": 3,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2025-07-01T15:39:50.000Z",
@@ -167,7 +167,7 @@
     {
       "author": "facebook",
       "id": "facebook/mask2former-swin-tiny-coco-instance",
-      "downloads": 124466,
+      "downloads": 115608,
       "likes": 19,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2023-09-11T20:46:03.000Z",
@@ -177,7 +177,7 @@
     {
       "author": "facebook",
       "id": "facebook/mask2former-swin-large-mapillary-vistas-semantic",
-      "downloads": 88352,
+      "downloads": 87960,
       "likes": 10,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2023-09-11T20:45:32.000Z",
@@ -187,7 +187,7 @@
     {
       "author": "onnx-community",
       "id": "onnx-community/ormbg-ONNX",
-      "downloads": 57575,
+      "downloads": 59122,
       "likes": 14,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-04-14T13:06:54.000Z",
@@ -197,7 +197,7 @@
     {
       "author": "nvidia",
       "id": "nvidia/segformer-b5-finetuned-ade-640-640",
-      "downloads": 57247,
+      "downloads": 55956,
       "likes": 49,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2022-08-06T10:25:55.000Z",
@@ -207,7 +207,7 @@
     {
       "author": "shi-labs",
       "id": "shi-labs/oneformer_coco_swin_large",
-      "downloads": 54597,
+      "downloads": 55403,
       "likes": 8,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2023-01-19T11:07:35.000Z",
@@ -217,7 +217,7 @@
     {
       "author": "ZhengPeng7",
       "id": "ZhengPeng7/BiRefNet_HR",
-      "downloads": 50493,
+      "downloads": 50513,
       "likes": 88,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-12-19T04:34:19.000Z",
@@ -227,7 +227,7 @@
     {
       "author": "fashn-ai",
       "id": "fashn-ai/fashn-human-parser",
-      "downloads": 48312,
+      "downloads": 48785,
       "likes": 33,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-01-10T20:50:06.000Z",
@@ -235,9 +235,19 @@
       "repoType": "model"
     },
     {
+      "author": "ZhengPeng7",
+      "id": "ZhengPeng7/BiRefNet-matting",
+      "downloads": 47081,
+      "likes": 33,
+      "pipeline_tag": "image-segmentation",
+      "lastModified": "2026-12-19T04:34:01.000Z",
+      "numParameters": 220700242,
+      "repoType": "model"
+    },
+    {
       "author": "shi-labs",
       "id": "shi-labs/oneformer_ade20k_swin_large",
-      "downloads": 46767,
+      "downloads": 46188,
       "likes": 39,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2023-01-19T14:36:03.000Z",
@@ -246,18 +256,8 @@
     },
     {
       "author": "ZhengPeng7",
-      "id": "ZhengPeng7/BiRefNet-matting",
-      "downloads": 46565,
-      "likes": 33,
-      "pipeline_tag": "image-segmentation",
-      "lastModified": "2026-12-19T04:34:01.000Z",
-      "numParameters": 220700242,
-      "repoType": "model"
-    },
-    {
-      "author": "ZhengPeng7",
       "id": "ZhengPeng7/BiRefNet_HR-matting",
-      "downloads": 42115,
+      "downloads": 43456,
       "likes": 21,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-12-19T04:34:26.000Z",
@@ -267,7 +267,7 @@
     {
       "author": "ZhengPeng7",
       "id": "ZhengPeng7/BiRefNet_lite",
-      "downloads": 38404,
+      "downloads": 38813,
       "likes": 26,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2026-12-19T04:34:13.000Z",
@@ -277,7 +277,7 @@
     {
       "author": "shi-labs",
       "id": "shi-labs/oneformer_ade20k_swin_tiny",
-      "downloads": 30930,
+      "downloads": 30994,
       "likes": 17,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2023-01-19T14:35:10.000Z",
@@ -287,7 +287,7 @@
     {
       "author": "nvidia",
       "id": "nvidia/segformer-b0-finetuned-cityscapes-1024-1024",
-      "downloads": 30070,
+      "downloads": 30242,
       "likes": 10,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2022-08-08T13:43:30.000Z",
@@ -297,7 +297,7 @@
     {
       "author": "tue-mps",
       "id": "tue-mps/coco_panoptic_eomt_large_640",
-      "downloads": 29899,
+      "downloads": 30238,
       "likes": 14,
       "pipeline_tag": "image-segmentation",
       "lastModified": "2025-09-18T13:37:03.000Z",
@@ -305,5 +305,5 @@
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-23T00:00:19.978Z"
+  "fetchedAt": "2026-12-23T23:53:44.769Z"
 }

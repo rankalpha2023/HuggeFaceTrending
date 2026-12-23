@@ -1,7 +1,7 @@
 {
   "category": "object-detection",
   "sort": "trending",
-  "totalItems": 8466,
+  "totalItems": 8487,
   "fetchedItems": 30,
   "models": [
     {
@@ -17,10 +17,20 @@
     {
       "author": "Ultralytics",
       "id": "Ultralytics/YOLO26",
-      "downloads": 37098,
+      "downloads": 37443,
       "likes": 295,
       "pipeline_tag": "object-detection",
       "lastModified": "2026-09-06T10:42:49.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "jparedesDS",
+      "id": "jparedesDS/valorant-yolo11m",
+      "downloads": 0,
+      "likes": 74,
+      "pipeline_tag": "object-detection",
+      "lastModified": "2026-11-30T19:13:17.000Z",
       "numParameters": null,
       "repoType": "model"
     },
@@ -45,29 +55,9 @@
       "repoType": "model"
     },
     {
-      "author": "microsoft",
-      "id": "microsoft/table-transformer-structure-recognition",
-      "downloads": 1132969,
-      "likes": 236,
-      "pipeline_tag": "object-detection",
-      "lastModified": "2023-09-06T14:50:49.000Z",
-      "numParameters": 28847819,
-      "repoType": "model"
-    },
-    {
-      "author": "arnabdhar",
-      "id": "arnabdhar/YOLOv8-Face-Detection",
-      "downloads": 0,
-      "likes": 117,
-      "pipeline_tag": "object-detection",
-      "lastModified": "2024-02-20T05:31:20.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "Ultralytics",
       "id": "Ultralytics/YOLOv8",
-      "downloads": 102213,
+      "downloads": 94076,
       "likes": 410,
       "pipeline_tag": "object-detection",
       "lastModified": "2026-06-26T10:23:01.000Z",
@@ -77,7 +67,7 @@
     {
       "author": "Anzhc",
       "id": "Anzhc/Anzhcs_YOLOs",
-      "downloads": 64891,
+      "downloads": 65012,
       "likes": 189,
       "pipeline_tag": "object-detection",
       "lastModified": "2026-02-25T04:09:43.000Z",
@@ -87,31 +77,11 @@
     {
       "author": "FathomNet",
       "id": "FathomNet/trash-detector",
-      "downloads": 207,
+      "downloads": 220,
       "likes": 3,
       "pipeline_tag": "object-detection",
       "lastModified": "2026-07-06T17:40:47.000Z",
       "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "Ultralytics",
-      "id": "Ultralytics/YOLO11",
-      "downloads": 52149,
-      "likes": 213,
-      "pipeline_tag": "object-detection",
-      "lastModified": "2026-06-26T10:23:00.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "Garon16",
-      "id": "Garon16/rtdetr_r50vd_russia_plate_detector",
-      "downloads": 71,
-      "likes": 1,
-      "pipeline_tag": "object-detection",
-      "lastModified": "2024-10-24T07:59:10.000Z",
-      "numParameters": 42861137,
       "repoType": "model"
     },
     {
@@ -121,36 +91,6 @@
       "likes": 2,
       "pipeline_tag": "object-detection",
       "lastModified": "2024-12-23T13:22:31.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "Garon16",
-      "id": "Garon16/rtdetr_r50vd_russia_plate_detector_lightning",
-      "downloads": 49,
-      "likes": 1,
-      "pipeline_tag": "object-detection",
-      "lastModified": "2024-10-26T19:34:20.000Z",
-      "numParameters": 42861137,
-      "repoType": "model"
-    },
-    {
-      "author": "ustc-community",
-      "id": "ustc-community/dfine-xlarge-obj2coco",
-      "downloads": 8131,
-      "likes": 7,
-      "pipeline_tag": "object-detection",
-      "lastModified": "2025-05-05T11:38:46.000Z",
-      "numParameters": 62854784,
-      "repoType": "model"
-    },
-    {
-      "author": "Unlimitedlevel19",
-      "id": "Unlimitedlevel19/k3l-ppe-detection",
-      "downloads": 0,
-      "likes": 1,
-      "pipeline_tag": "object-detection",
-      "lastModified": "2025-04-11T22:44:19.000Z",
       "numParameters": null,
       "repoType": "model"
     },
@@ -167,20 +107,10 @@
     {
       "author": "Piero2411",
       "id": "Piero2411/YOLOV8s-Barcode-Detection",
-      "downloads": 14980,
+      "downloads": 15227,
       "likes": 11,
       "pipeline_tag": "object-detection",
       "lastModified": "2025-09-01T01:04:16.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "Adit-jain",
-      "id": "Adit-jain/Soccana_Keypoint",
-      "downloads": 0,
-      "likes": 2,
-      "pipeline_tag": "object-detection",
-      "lastModified": "2025-08-30T11:31:13.000Z",
       "numParameters": null,
       "repoType": "model"
     },
@@ -205,56 +135,6 @@
       "repoType": "model"
     },
     {
-      "author": "melihuzunoglu",
-      "id": "melihuzunoglu/ppe-detection",
-      "downloads": 382,
-      "likes": 9,
-      "pipeline_tag": "object-detection",
-      "lastModified": "2026-01-15T12:54:16.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "mobadam",
-      "id": "mobadam/football-player-detection",
-      "downloads": 270,
-      "likes": 1,
-      "pipeline_tag": "object-detection",
-      "lastModified": "2026-07-04T10:51:31.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "itsadityabaniya",
-      "id": "itsadityabaniya/yolov8n-ppe-detection-6classes",
-      "downloads": 0,
-      "likes": 1,
-      "pipeline_tag": "object-detection",
-      "lastModified": "2026-02-18T21:10:24.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "DarthRegicid1",
-      "id": "DarthRegicid1/YOLOv5_PPE-Detection",
-      "downloads": 0,
-      "likes": 1,
-      "pipeline_tag": "object-detection",
-      "lastModified": "2026-03-24T14:28:18.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "leoxs22",
-      "id": "leoxs22/manga-panel-detector-yolo26n",
-      "downloads": 2527,
-      "likes": 23,
-      "pipeline_tag": "object-detection",
-      "lastModified": "2026-09-24T20:55:13.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "shaafsalman",
       "id": "shaafsalman/RF-DETR-CXR-VinBigData",
       "downloads": 0,
@@ -267,7 +147,7 @@
     {
       "author": "Roboflow",
       "id": "Roboflow/rf-detr-nano",
-      "downloads": 1879,
+      "downloads": 1968,
       "likes": 1,
       "pipeline_tag": "object-detection",
       "lastModified": "2026-05-20T16:47:04.000Z",
@@ -275,35 +155,155 @@
       "repoType": "model"
     },
     {
-      "author": "ayushgupta7777",
-      "id": "ayushgupta7777/safetyvision-yolov8",
-      "downloads": 975,
+      "author": "ubada11",
+      "id": "ubada11/goat-detection-yolov11",
+      "downloads": 0,
+      "likes": 3,
+      "pipeline_tag": "object-detection",
+      "lastModified": "2026-05-30T13:39:05.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "Halftom",
+      "id": "Halftom/mot20-yolo26s-pedestrian",
+      "downloads": 65,
+      "likes": 1,
+      "pipeline_tag": "object-detection",
+      "lastModified": "2026-06-25T21:16:27.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "sroot",
+      "id": "sroot/lgd-cards-gen4",
+      "downloads": 49,
+      "likes": 2,
+      "pipeline_tag": "object-detection",
+      "lastModified": "2026-07-20T13:37:09.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "Ibrahim125",
+      "id": "Ibrahim125/garbage-object-detection-fasterrcnn-mobilenetv3",
+      "downloads": 7,
+      "likes": 1,
+      "pipeline_tag": "object-detection",
+      "lastModified": "2026-08-03T10:50:51.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "DrAlexLiu",
+      "id": "DrAlexLiu/PiNozCam",
+      "downloads": 235,
+      "likes": 1,
+      "pipeline_tag": "object-detection",
+      "lastModified": "2026-11-29T15:09:51.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "PaddlePaddle",
+      "id": "PaddlePaddle/PP-DocLayoutV4",
+      "downloads": 10398,
+      "likes": 26,
+      "pipeline_tag": "object-detection",
+      "lastModified": "2026-12-03T05:09:01.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "IBDPLab",
+      "id": "IBDPLab/factory-safety-isaac-yolo",
+      "downloads": 0,
+      "likes": 2,
+      "pipeline_tag": "object-detection",
+      "lastModified": "2026-10-06T02:56:52.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "Doilion111",
+      "id": "Doilion111/CytoSPM",
+      "downloads": 0,
+      "likes": 1,
+      "pipeline_tag": "object-detection",
+      "lastModified": "2026-10-12T03:07:30.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "theokiGuyOKI",
+      "id": "theokiGuyOKI/OKIYOLO26X-DEFENSIVE",
+      "downloads": 167,
       "likes": 4,
       "pipeline_tag": "object-detection",
-      "lastModified": "2026-05-28T00:46:06.000Z",
+      "lastModified": "2026-10-13T10:34:09.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
-      "author": "rabahdev",
-      "id": "rabahdev/fire-smoke-yolov8n",
-      "downloads": 5547,
-      "likes": 11,
+      "author": "ReNothingg",
+      "id": "ReNothingg/drone-studio",
+      "downloads": 1668,
+      "likes": 2,
       "pipeline_tag": "object-detection",
-      "lastModified": "2026-06-08T11:55:00.000Z",
+      "lastModified": "2026-12-22T09:42:19.000Z",
       "numParameters": null,
       "repoType": "model"
     },
     {
-      "author": "mudler",
-      "id": "mudler/locate-anything.cpp-gguf",
-      "downloads": 5875,
-      "likes": 49,
+      "author": "vinimuchulski",
+      "id": "vinimuchulski/yunet-face-det-tflite-int8",
+      "downloads": 74,
+      "likes": 1,
       "pipeline_tag": "object-detection",
-      "lastModified": "2026-06-11T22:46:02.000Z",
-      "numParameters": 3830665968,
+      "lastModified": "2026-11-07T17:40:26.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "Shaq2",
+      "id": "Shaq2/kerb-rdd-nano-india",
+      "downloads": 23,
+      "likes": 1,
+      "pipeline_tag": "object-detection",
+      "lastModified": "2026-11-19T16:19:02.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "Shaq2",
+      "id": "Shaq2/kerb-rdd-nano-china-motorbike",
+      "downloads": 28,
+      "likes": 1,
+      "pipeline_tag": "object-detection",
+      "lastModified": "2026-11-19T16:19:40.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "anirudh98492",
+      "id": "anirudh98492/see-you-coming",
+      "downloads": 0,
+      "likes": 1,
+      "pipeline_tag": "object-detection",
+      "lastModified": "2026-12-21T23:13:56.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "Shreya2911",
+      "id": "Shreya2911/ai-vision-litter-yolo11",
+      "downloads": 280,
+      "likes": 1,
+      "pipeline_tag": "object-detection",
+      "lastModified": "2026-11-28T21:06:44.000Z",
+      "numParameters": null,
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-23T00:00:34.744Z"
+  "fetchedAt": "2026-12-23T23:53:58.490Z"
 }

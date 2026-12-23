@@ -1,13 +1,13 @@
 {
   "category": "robotics",
   "sort": "downloads",
-  "totalItems": 44818,
+  "totalItems": 44944,
   "fetchedItems": 30,
   "models": [
     {
       "author": "bageldotcom",
       "id": "bageldotcom/worlddit",
-      "downloads": 784047,
+      "downloads": 785347,
       "likes": 12,
       "pipeline_tag": "robotics",
       "lastModified": "2026-07-31T07:49:45.000Z",
@@ -17,7 +17,7 @@
     {
       "author": "WitneyWW",
       "id": "WitneyWW/acts-sensoronly-ablation",
-      "downloads": 262478,
+      "downloads": 259582,
       "likes": 0,
       "pipeline_tag": "robotics",
       "lastModified": "2026-12-21T00:46:19.000Z",
@@ -25,20 +25,10 @@
       "repoType": "model"
     },
     {
-      "author": "pollen-robotics",
-      "id": "pollen-robotics/microduck-policies",
-      "downloads": 77451,
-      "likes": 61,
-      "pipeline_tag": "robotics",
-      "lastModified": "2026-12-21T11:22:39.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "lerobot",
       "id": "lerobot/smolvla_base",
-      "downloads": 74725,
-      "likes": 515,
+      "downloads": 74963,
+      "likes": 516,
       "pipeline_tag": "robotics",
       "lastModified": "2026-10-06T13:57:08.000Z",
       "numParameters": 450046176,
@@ -47,7 +37,7 @@
     {
       "author": "lerobot",
       "id": "lerobot/smolvla_libero",
-      "downloads": 64022,
+      "downloads": 61527,
       "likes": 9,
       "pipeline_tag": "robotics",
       "lastModified": "2026-11-30T14:41:20.000Z",
@@ -55,19 +45,19 @@
       "repoType": "model"
     },
     {
-      "author": "openvla",
-      "id": "openvla/openvla-7b",
-      "downloads": 50451,
-      "likes": 274,
+      "author": "pollen-robotics",
+      "id": "pollen-robotics/microduck-policies",
+      "downloads": 58235,
+      "likes": 61,
       "pipeline_tag": "robotics",
-      "lastModified": "2026-02-17T03:43:23.000Z",
-      "numParameters": 7541237184,
+      "lastModified": "2026-12-21T11:22:39.000Z",
+      "numParameters": null,
       "repoType": "model"
     },
     {
       "author": "lerobot",
       "id": "lerobot/pi05_libero_finetuned_v044",
-      "downloads": 50310,
+      "downloads": 50629,
       "likes": 31,
       "pipeline_tag": "robotics",
       "lastModified": "2026-10-06T13:56:42.000Z",
@@ -75,9 +65,19 @@
       "repoType": "model"
     },
     {
+      "author": "openvla",
+      "id": "openvla/openvla-7b",
+      "downloads": 50587,
+      "likes": 273,
+      "pipeline_tag": "robotics",
+      "lastModified": "2026-02-17T03:43:23.000Z",
+      "numParameters": 7541237184,
+      "repoType": "model"
+    },
+    {
       "author": "MangoGoes",
       "id": "MangoGoes/libero4in1_wan2.2vae_latent_cosmos_style",
-      "downloads": 44181,
+      "downloads": 44168,
       "likes": 0,
       "pipeline_tag": "robotics",
       "lastModified": "2026-08-26T02:57:08.000Z",
@@ -87,7 +87,7 @@
     {
       "author": "HuggingFaceVLA",
       "id": "HuggingFaceVLA/smolvla_libero",
-      "downloads": 37119,
+      "downloads": 35779,
       "likes": 26,
       "pipeline_tag": "robotics",
       "lastModified": "2025-09-17T07:58:34.000Z",
@@ -97,7 +97,7 @@
     {
       "author": "mradermacher",
       "id": "mradermacher/AgentRoboCritic-Muse-Glimmer-30B-i1-GGUF",
-      "downloads": 27149,
+      "downloads": 30302,
       "likes": 0,
       "pipeline_tag": "robotics",
       "lastModified": "2026-11-22T17:29:06.000Z",
@@ -107,7 +107,7 @@
     {
       "author": "mradermacher",
       "id": "mradermacher/Lento-1.0-GGUF",
-      "downloads": 26151,
+      "downloads": 26346,
       "likes": 0,
       "pipeline_tag": "robotics",
       "lastModified": "2026-12-14T14:08:07.000Z",
@@ -117,17 +117,27 @@
     {
       "author": "nvidia",
       "id": "nvidia/GR00T-N1.7-3B",
-      "downloads": 25504,
-      "likes": 211,
+      "downloads": 25744,
+      "likes": 212,
       "pipeline_tag": "robotics",
       "lastModified": "2026-11-10T22:10:22.000Z",
       "numParameters": 3144016000,
       "repoType": "model"
     },
     {
+      "author": "nvidia",
+      "id": "nvidia/Alpamayo2-Super",
+      "downloads": 25054,
+      "likes": 177,
+      "pipeline_tag": "robotics",
+      "lastModified": "2026-11-30T19:02:14.000Z",
+      "numParameters": 35813934322,
+      "repoType": "model"
+    },
+    {
       "author": "lerobot",
       "id": "lerobot/pi05_base",
-      "downloads": 24427,
+      "downloads": 24450,
       "likes": 132,
       "pipeline_tag": "robotics",
       "lastModified": "2026-10-06T14:11:08.000Z",
@@ -136,19 +146,9 @@
     },
     {
       "author": "nvidia",
-      "id": "nvidia/Alpamayo2-Super",
-      "downloads": 23100,
-      "likes": 175,
-      "pipeline_tag": "robotics",
-      "lastModified": "2026-11-30T19:02:14.000Z",
-      "numParameters": 35813934322,
-      "repoType": "model"
-    },
-    {
-      "author": "nvidia",
       "id": "nvidia/Alpamayo2-Edge",
-      "downloads": 19759,
-      "likes": 143,
+      "downloads": 20172,
+      "likes": 148,
       "pipeline_tag": "robotics",
       "lastModified": "2026-11-10T06:56:17.000Z",
       "numParameters": 2651163378,
@@ -157,7 +157,7 @@
     {
       "author": "lerobot",
       "id": "lerobot/smolvla_libero_plus",
-      "downloads": 16050,
+      "downloads": 16031,
       "likes": 4,
       "pipeline_tag": "robotics",
       "lastModified": "2026-10-12T14:03:42.000Z",
@@ -167,7 +167,7 @@
     {
       "author": "nvidia",
       "id": "nvidia/Alpamayo-1.5-10B",
-      "downloads": 15374,
+      "downloads": 15111,
       "likes": 142,
       "pipeline_tag": "robotics",
       "lastModified": "2026-12-10T23:59:28.000Z",
@@ -177,7 +177,7 @@
     {
       "author": "lerobot",
       "id": "lerobot/xvla-libero",
-      "downloads": 14277,
+      "downloads": 14404,
       "likes": 8,
       "pipeline_tag": "robotics",
       "lastModified": "2026-11-04T21:53:36.000Z",
@@ -187,7 +187,7 @@
     {
       "author": "mradermacher",
       "id": "mradermacher/Adhara2-WSV-Pulsar-12B-i1-GGUF",
-      "downloads": 13891,
+      "downloads": 13896,
       "likes": 0,
       "pipeline_tag": "robotics",
       "lastModified": "2026-12-09T07:52:45.000Z",
@@ -197,7 +197,7 @@
     {
       "author": "mradermacher",
       "id": "mradermacher/SenseNova-RoboRSI-27B-GGUF",
-      "downloads": 12603,
+      "downloads": 12580,
       "likes": 1,
       "pipeline_tag": "robotics",
       "lastModified": "2026-11-24T01:12:29.000Z",
@@ -207,7 +207,7 @@
     {
       "author": "moojink",
       "id": "moojink/openvla-7b-oft-finetuned-libero-spatial-object-goal-10",
-      "downloads": 11590,
+      "downloads": 11562,
       "likes": 10,
       "pipeline_tag": "robotics",
       "lastModified": "2025-06-17T22:34:22.000Z",
@@ -215,19 +215,9 @@
       "repoType": "model"
     },
     {
-      "author": "Efficient-Large-Model",
-      "id": "Efficient-Large-Model/SANA-Robot-AR-RoboDojo",
-      "downloads": 11364,
-      "likes": 0,
-      "pipeline_tag": "robotics",
-      "lastModified": "2026-11-22T02:47:10.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
       "author": "nvidia",
       "id": "nvidia/Alpamayo-R1-10B",
-      "downloads": 11331,
+      "downloads": 11267,
       "likes": 437,
       "pipeline_tag": "robotics",
       "lastModified": "2026-12-11T00:00:02.000Z",
@@ -235,9 +225,19 @@
       "repoType": "model"
     },
     {
+      "author": "Efficient-Large-Model",
+      "id": "Efficient-Large-Model/SANA-Robot-AR-RoboDojo",
+      "downloads": 11084,
+      "likes": 0,
+      "pipeline_tag": "robotics",
+      "lastModified": "2026-11-22T02:47:10.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "open-gigaai",
       "id": "open-gigaai/Giga-World-Policy-0.5",
-      "downloads": 10965,
+      "downloads": 10324,
       "likes": 8,
       "pipeline_tag": "robotics",
       "lastModified": "2026-07-30T06:52:14.000Z",
@@ -247,7 +247,7 @@
     {
       "author": "mradermacher",
       "id": "mradermacher/tempora-1-GGUF",
-      "downloads": 9208,
+      "downloads": 9235,
       "likes": 1,
       "pipeline_tag": "robotics",
       "lastModified": "2026-12-03T06:29:12.000Z",
@@ -255,29 +255,9 @@
       "repoType": "model"
     },
     {
-      "author": "mradermacher",
-      "id": "mradermacher/KuroPhysics-Sim-7B-i1-GGUF",
-      "downloads": 8042,
-      "likes": 1,
-      "pipeline_tag": "robotics",
-      "lastModified": "2026-11-27T15:41:58.000Z",
-      "numParameters": 7615616512,
-      "repoType": "model"
-    },
-    {
-      "author": "allenai",
-      "id": "allenai/MolmoAct2-LIBERO-LeRobot",
-      "downloads": 7896,
-      "likes": 4,
-      "pipeline_tag": "robotics",
-      "lastModified": "2026-05-24T00:37:04.000Z",
-      "numParameters": 5442196272,
-      "repoType": "model"
-    },
-    {
       "author": "lerobot",
       "id": "lerobot/act_aloha_sim_transfer_cube_human",
-      "downloads": 7674,
+      "downloads": 8130,
       "likes": 41,
       "pipeline_tag": "robotics",
       "lastModified": "2026-11-30T14:41:18.000Z",
@@ -285,25 +265,45 @@
       "repoType": "model"
     },
     {
-      "author": "nvidia",
-      "id": "nvidia/GR00T-N1.6-3B",
-      "downloads": 7442,
-      "likes": 91,
+      "author": "allenai",
+      "id": "allenai/MolmoAct2-LIBERO-LeRobot",
+      "downloads": 8117,
+      "likes": 4,
       "pipeline_tag": "robotics",
-      "lastModified": "2025-12-15T23:34:21.000Z",
-      "numParameters": 3286608832,
+      "lastModified": "2026-05-24T00:37:04.000Z",
+      "numParameters": 5442196272,
+      "repoType": "model"
+    },
+    {
+      "author": "mradermacher",
+      "id": "mradermacher/KuroPhysics-Sim-7B-i1-GGUF",
+      "downloads": 8073,
+      "likes": 1,
+      "pipeline_tag": "robotics",
+      "lastModified": "2026-11-27T15:41:58.000Z",
+      "numParameters": 7615616512,
       "repoType": "model"
     },
     {
       "author": "mradermacher",
       "id": "mradermacher/AgentRoboCritic-Muse-Glimmer-30B-GGUF",
-      "downloads": 7188,
+      "downloads": 7404,
       "likes": 1,
       "pipeline_tag": "robotics",
       "lastModified": "2026-11-21T16:35:04.000Z",
       "numParameters": 27854794240,
       "repoType": "model"
+    },
+    {
+      "author": "nvidia",
+      "id": "nvidia/GR00T-N1.6-3B",
+      "downloads": 7402,
+      "likes": 91,
+      "pipeline_tag": "robotics",
+      "lastModified": "2025-12-15T23:34:21.000Z",
+      "numParameters": 3286608832,
+      "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-23T00:00:40.682Z"
+  "fetchedAt": "2026-12-23T23:54:04.320Z"
 }

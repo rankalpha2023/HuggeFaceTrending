@@ -1,14 +1,14 @@
 {
   "category": "audio-to-audio",
   "sort": "likes",
-  "totalItems": 2311,
+  "totalItems": 2323,
   "fetchedItems": 30,
   "models": [
     {
       "author": "nvidia",
       "id": "nvidia/personaplex-7b-v1",
-      "downloads": 298422,
-      "likes": 3097,
+      "downloads": 299057,
+      "likes": 3098,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-03-02T18:03:29.000Z",
       "numParameters": 8371408896,
@@ -17,8 +17,8 @@
     {
       "author": "higurashi-ai",
       "id": "higurashi-ai/Haru-4B",
-      "downloads": 18391,
-      "likes": 1494,
+      "downloads": 18371,
+      "likes": 1496,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-11-13T01:22:38.000Z",
       "numParameters": 5270000897,
@@ -27,8 +27,8 @@
     {
       "author": "inworld",
       "id": "inworld/voice-isolator",
-      "downloads": 105018,
-      "likes": 925,
+      "downloads": 106902,
+      "likes": 924,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-22T18:54:37.000Z",
       "numParameters": null,
@@ -37,8 +37,8 @@
     {
       "author": "google",
       "id": "google/magenta-realtime-3",
-      "downloads": 61521,
-      "likes": 727,
+      "downloads": 65136,
+      "likes": 730,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-07T17:06:51.000Z",
       "numParameters": null,
@@ -47,8 +47,8 @@
     {
       "author": "higurashi-ai",
       "id": "higurashi-ai/Haru-122B-A10B-Preview",
-      "downloads": 1758,
-      "likes": 473,
+      "downloads": 1800,
+      "likes": 472,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-03T18:32:47.000Z",
       "numParameters": 123340813569,
@@ -57,7 +57,7 @@
     {
       "author": "LiquidAI",
       "id": "LiquidAI/LFM2.5-Audio-1.5B",
-      "downloads": 1288,
+      "downloads": 1297,
       "likes": 471,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-11-11T17:09:25.000Z",
@@ -67,7 +67,7 @@
     {
       "author": "RightNowAI",
       "id": "RightNowAI/duplex-v0",
-      "downloads": 1773,
+      "downloads": 1785,
       "likes": 416,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-16T10:48:30.000Z",
@@ -77,7 +77,7 @@
     {
       "author": "LiquidAI",
       "id": "LiquidAI/LFM2-Audio-1.5B",
-      "downloads": 506,
+      "downloads": 505,
       "likes": 364,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-03-27T16:11:29.000Z",
@@ -85,9 +85,19 @@
       "repoType": "model"
     },
     {
+      "author": "facebook",
+      "id": "facebook/DeFormer",
+      "downloads": 0,
+      "likes": 317,
+      "pipeline_tag": "audio-to-audio",
+      "lastModified": "2026-12-18T07:07:58.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
       "author": "fishaudio",
       "id": "fishaudio/fish-agent-v0.1-3b",
-      "downloads": 126,
+      "downloads": 129,
       "likes": 279,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2024-11-01T16:39:56.000Z",
@@ -97,20 +107,10 @@
     {
       "author": "adventists-ai",
       "id": "adventists-ai/Sophon-Realtime-v2-29B",
-      "downloads": 1556,
-      "likes": 272,
+      "downloads": 1641,
+      "likes": 273,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-19T05:14:37.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "facebook",
-      "id": "facebook/DeFormer",
-      "downloads": 0,
-      "likes": 271,
-      "pipeline_tag": "audio-to-audio",
-      "lastModified": "2026-12-18T07:07:58.000Z",
       "numParameters": null,
       "repoType": "model"
     },
@@ -127,8 +127,8 @@
     {
       "author": "neuphonic",
       "id": "neuphonic/neucodec",
-      "downloads": 66432,
-      "likes": 253,
+      "downloads": 67610,
+      "likes": 256,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-09-02T15:30:57.000Z",
       "numParameters": 629937706,
@@ -137,8 +137,8 @@
     {
       "author": "nvidia",
       "id": "nvidia/NVIDIA-NemotronLabs-RE-USE",
-      "downloads": 22564,
-      "likes": 240,
+      "downloads": 22813,
+      "likes": 241,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-10-22T21:41:39.000Z",
       "numParameters": 9607747,
@@ -147,7 +147,7 @@
     {
       "author": "IAHispano",
       "id": "IAHispano/Applio",
-      "downloads": 175,
+      "downloads": 193,
       "likes": 235,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-22T23:45:36.000Z",
@@ -178,7 +178,7 @@
       "author": "mrfakename",
       "id": "mrfakename/overtone",
       "downloads": 0,
-      "likes": 179,
+      "likes": 180,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-18T19:35:40.000Z",
       "numParameters": null,
@@ -187,7 +187,7 @@
     {
       "author": "nvidia",
       "id": "nvidia/RE-USE",
-      "downloads": 11737,
+      "downloads": 11974,
       "likes": 162,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-10-23T02:48:35.000Z",
@@ -197,8 +197,8 @@
     {
       "author": "adventists-ai",
       "id": "adventists-ai/Sophon-Realtime-v1",
-      "downloads": 250,
-      "likes": 143,
+      "downloads": 254,
+      "likes": 142,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-03T00:51:26.000Z",
       "numParameters": null,
@@ -207,7 +207,7 @@
     {
       "author": "sakasegawa",
       "id": "sakasegawa/Haru-4B-GGUF",
-      "downloads": 74601,
+      "downloads": 73627,
       "likes": 140,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-11-15T05:59:04.000Z",
@@ -217,7 +217,7 @@
     {
       "author": "inclusionAI",
       "id": "inclusionAI/Ming-3.0-audio-flash",
-      "downloads": 1309,
+      "downloads": 1235,
       "likes": 132,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-11-18T08:26:48.000Z",
@@ -237,8 +237,8 @@
     {
       "author": "microsoft",
       "id": "microsoft/speecht5_vc",
-      "downloads": 710,
-      "likes": 114,
+      "downloads": 730,
+      "likes": 113,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2023-03-22T20:10:32.000Z",
       "numParameters": null,
@@ -247,8 +247,8 @@
     {
       "author": "adventists-ai",
       "id": "adventists-ai/Sophon-Realtime-4B-Flash",
-      "downloads": 1657,
-      "likes": 106,
+      "downloads": 1593,
+      "likes": 107,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-12-02T02:06:50.000Z",
       "numParameters": null,
@@ -257,7 +257,7 @@
     {
       "author": "tencent",
       "id": "tencent/Covo-Audio-Chat",
-      "downloads": 491,
+      "downloads": 502,
       "likes": 104,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-03-16T09:59:16.000Z",
@@ -265,23 +265,23 @@
       "repoType": "model"
     },
     {
-      "author": "HKUSTAudio",
-      "id": "HKUSTAudio/xcodec2",
-      "downloads": 3223,
-      "likes": 103,
-      "pipeline_tag": "audio-to-audio",
-      "lastModified": "2026-06-25T09:21:17.000Z",
-      "numParameters": 822739130,
-      "repoType": "model"
-    },
-    {
       "author": "Qwen",
       "id": "Qwen/Qwen3-TTS-Tokenizer-12Hz",
-      "downloads": 48219,
+      "downloads": 48357,
       "likes": 103,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-01-29T08:01:28.000Z",
       "numParameters": 170557441,
+      "repoType": "model"
+    },
+    {
+      "author": "HKUSTAudio",
+      "id": "HKUSTAudio/xcodec2",
+      "downloads": 3154,
+      "likes": 102,
+      "pipeline_tag": "audio-to-audio",
+      "lastModified": "2026-06-25T09:21:17.000Z",
+      "numParameters": 822739130,
       "repoType": "model"
     },
     {
@@ -297,7 +297,7 @@
     {
       "author": "YatharthS",
       "id": "YatharthS/LavaSR",
-      "downloads": 2482,
+      "downloads": 2575,
       "likes": 93,
       "pipeline_tag": "audio-to-audio",
       "lastModified": "2026-02-27T16:08:44.000Z",
@@ -305,5 +305,5 @@
       "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-23T00:00:03.640Z"
+  "fetchedAt": "2026-12-23T23:53:28.685Z"
 }
