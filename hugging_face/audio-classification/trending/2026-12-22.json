@@ -1,13 +1,13 @@
 {
   "category": "audio-classification",
   "sort": "trending",
-  "totalItems": 5899,
+  "totalItems": 5911,
   "fetchedItems": 30,
   "models": [
     {
       "author": "superwhisper",
       "id": "superwhisper/s2-bonk",
-      "downloads": 19,
+      "downloads": 23,
       "likes": 15,
       "pipeline_tag": "audio-classification",
       "lastModified": "2026-12-17T21:56:31.000Z",
@@ -17,7 +17,7 @@
     {
       "author": "desert-ant-labs",
       "id": "desert-ant-labs/groove",
-      "downloads": 51,
+      "downloads": 532,
       "likes": 8,
       "pipeline_tag": "audio-classification",
       "lastModified": "2026-12-20T20:44:29.000Z",
@@ -27,17 +27,17 @@
     {
       "author": "FunAudioLLM",
       "id": "FunAudioLLM/Qwen-Audio-3.1-Jev",
-      "downloads": 2138,
+      "downloads": 2201,
       "likes": 137,
       "pipeline_tag": "audio-classification",
-      "lastModified": "2026-12-21T07:43:59.000Z",
+      "lastModified": "2026-12-22T15:23:39.000Z",
       "numParameters": 34836275915,
       "repoType": "model"
     },
     {
       "author": "lab260",
       "id": "lab260/AASIST4",
-      "downloads": 122,
+      "downloads": 152,
       "likes": 7,
       "pipeline_tag": "audio-classification",
       "lastModified": "2026-12-19T14:17:05.000Z",
@@ -47,61 +47,41 @@
     {
       "author": "FunAudioLLM",
       "id": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
-      "downloads": 3988,
-      "likes": 41,
+      "downloads": 4117,
+      "likes": 42,
       "pipeline_tag": "audio-classification",
-      "lastModified": "2026-12-21T07:44:03.000Z",
+      "lastModified": "2026-12-22T15:23:39.000Z",
       "numParameters": 926918027,
       "repoType": "model"
     },
     {
-      "author": "PolyAI",
-      "id": "PolyAI/Dialog-DCN-1-1.7B",
-      "downloads": 468,
-      "likes": 7,
+      "author": "Tesseract3D",
+      "id": "Tesseract3D/AI-Music-and-Vocal-Detection",
+      "downloads": 61,
+      "likes": 3,
       "pipeline_tag": "audio-classification",
-      "lastModified": "2026-12-12T15:02:51.000Z",
-      "numParameters": 2038052480,
+      "lastModified": "2026-12-20T17:31:25.000Z",
+      "numParameters": 34881832,
       "repoType": "model"
     },
     {
-      "author": "Idiap",
-      "id": "Idiap/Optio-Qwen2-Audio-7B",
-      "downloads": 59,
-      "likes": 4,
+      "author": "zencastr",
+      "id": "zencastr/laughter-detection",
+      "downloads": 4373,
+      "likes": 8,
       "pipeline_tag": "audio-classification",
-      "lastModified": "2026-12-15T11:25:55.000Z",
-      "numParameters": 8397094912,
+      "lastModified": "2026-09-28T21:29:59.000Z",
+      "numParameters": 89974274,
       "repoType": "model"
     },
     {
       "author": "neuphonic",
       "id": "neuphonic/neudecide",
-      "downloads": 669,
-      "likes": 93,
+      "downloads": 671,
+      "likes": 94,
       "pipeline_tag": "audio-classification",
       "lastModified": "2026-10-09T13:41:08.000Z",
       "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "Idiap",
-      "id": "Idiap/Optio-Qwen3-Omni-30B-A3B",
-      "downloads": 65,
-      "likes": 3,
-      "pipeline_tag": "audio-classification",
-      "lastModified": "2026-12-15T11:12:12.000Z",
-      "numParameters": null,
-      "repoType": "model"
-    },
-    {
-      "author": "audeering",
-      "id": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
-      "downloads": 273100,
-      "likes": 178,
-      "pipeline_tag": "audio-classification",
-      "lastModified": "2024-09-19T08:07:19.000Z",
-      "numParameters": 165336707,
       "repoType": "model"
     },
     {
@@ -115,39 +95,39 @@
       "repoType": "model"
     },
     {
-      "author": "Suraj527",
-      "id": "Suraj527/srota-turn",
-      "downloads": 657,
-      "likes": 10,
+      "author": "PolyAI",
+      "id": "PolyAI/Dialog-DCN-1-30B-A3B",
+      "downloads": 334,
+      "likes": 4,
       "pipeline_tag": "audio-classification",
-      "lastModified": "2026-12-16T06:48:57.000Z",
-      "numParameters": 199778562,
+      "lastModified": "2026-12-14T09:24:35.000Z",
+      "numParameters": 31719205488,
       "repoType": "model"
     },
     {
-      "author": "masterofaudio2077",
-      "id": "masterofaudio2077/Lisan_v2_Dialect_Classification",
-      "downloads": 81,
-      "likes": 2,
+      "author": "Idiap",
+      "id": "Idiap/Optio-Qwen2-Audio-7B",
+      "downloads": 73,
+      "likes": 4,
       "pipeline_tag": "audio-classification",
-      "lastModified": "2026-12-13T20:50:53.000Z",
-      "numParameters": 357940781,
+      "lastModified": "2026-12-15T11:25:55.000Z",
+      "numParameters": 8397094912,
       "repoType": "model"
     },
     {
-      "author": "Tesseract3D",
-      "id": "Tesseract3D/AI-Music-and-Vocal-Detection",
-      "downloads": 42,
-      "likes": 2,
+      "author": "bookbot",
+      "id": "bookbot/wav2vec2-adult-child-cls",
+      "downloads": 1149,
+      "likes": 6,
       "pipeline_tag": "audio-classification",
-      "lastModified": "2026-12-20T17:31:25.000Z",
-      "numParameters": 34881832,
+      "lastModified": "2023-12-21T02:44:04.000Z",
+      "numParameters": 94569090,
       "repoType": "model"
     },
     {
       "author": "ehcalabres",
       "id": "ehcalabres/wav2vec2-lg-xlsr-en-speech-emotion-recognition",
-      "downloads": 11150,
+      "downloads": 11216,
       "likes": 254,
       "pipeline_tag": "audio-classification",
       "lastModified": "2024-10-24T13:29:57.000Z",
@@ -157,7 +137,7 @@
     {
       "author": "speechbrain",
       "id": "speechbrain/emotion-recognition-wav2vec2-IEMOCAP",
-      "downloads": 6401,
+      "downloads": 6327,
       "likes": 201,
       "pipeline_tag": "audio-classification",
       "lastModified": "2024-07-23T07:52:24.000Z",
@@ -167,7 +147,7 @@
     {
       "author": "speechbrain",
       "id": "speechbrain/lang-id-voxlingua107-ecapa",
-      "downloads": 103450,
+      "downloads": 105548,
       "likes": 171,
       "pipeline_tag": "audio-classification",
       "lastModified": "2024-11-27T20:12:38.000Z",
@@ -175,9 +155,19 @@
       "repoType": "model"
     },
     {
+      "author": "audeering",
+      "id": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+      "downloads": 276583,
+      "likes": 178,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2024-09-19T08:07:19.000Z",
+      "numParameters": 165336707,
+      "repoType": "model"
+    },
+    {
       "author": "MIT",
       "id": "MIT/ast-finetuned-audioset-10-10-0.4593",
-      "downloads": 1843202,
+      "downloads": 1858106,
       "likes": 385,
       "pipeline_tag": "audio-classification",
       "lastModified": "2023-09-06T14:49:15.000Z",
@@ -187,7 +177,7 @@
     {
       "author": "MIT",
       "id": "MIT/ast-finetuned-audioset-14-14-0.443",
-      "downloads": 5463,
+      "downloads": 4898,
       "likes": 7,
       "pipeline_tag": "audio-classification",
       "lastModified": "2024-04-16T16:58:17.000Z",
@@ -197,7 +187,7 @@
     {
       "author": "laion",
       "id": "laion/clap-htsat-fused",
-      "downloads": 7242235,
+      "downloads": 7353506,
       "likes": 119,
       "pipeline_tag": "audio-classification",
       "lastModified": "2026-01-12T00:41:49.000Z",
@@ -207,7 +197,7 @@
     {
       "author": "m-a-p",
       "id": "m-a-p/MERT-v1-330M",
-      "downloads": 61081,
+      "downloads": 60059,
       "likes": 103,
       "pipeline_tag": "audio-classification",
       "lastModified": "2025-05-25T05:04:41.000Z",
@@ -217,7 +207,7 @@
     {
       "author": "bookbot",
       "id": "bookbot/distil-ast-audioset",
-      "downloads": 526,
+      "downloads": 544,
       "likes": 25,
       "pipeline_tag": "audio-classification",
       "lastModified": "2023-09-12T14:17:44.000Z",
@@ -227,7 +217,7 @@
     {
       "author": "xbgoose",
       "id": "xbgoose/hubert-large-speech-emotion-recognition-russian-dusha-finetuned",
-      "downloads": 166043,
+      "downloads": 165509,
       "likes": 19,
       "pipeline_tag": "audio-classification",
       "lastModified": "2024-04-26T20:07:32.000Z",
@@ -237,7 +227,7 @@
     {
       "author": "facebook",
       "id": "facebook/mms-lid-126",
-      "downloads": 12823,
+      "downloads": 13463,
       "likes": 37,
       "pipeline_tag": "audio-classification",
       "lastModified": "2023-06-13T10:15:48.000Z",
@@ -247,7 +237,7 @@
     {
       "author": "dima806",
       "id": "dima806/music_genres_classification",
-      "downloads": 2209,
+      "downloads": 2181,
       "likes": 42,
       "pipeline_tag": "audio-classification",
       "lastModified": "2024-10-19T10:57:45.000Z",
@@ -257,7 +247,7 @@
     {
       "author": "SeyedAli",
       "id": "SeyedAli/Musical-genres-Classification-Hubert-V1",
-      "downloads": 215,
+      "downloads": 213,
       "likes": 18,
       "pipeline_tag": "audio-classification",
       "lastModified": "2023-11-18T20:04:38.000Z",
@@ -267,7 +257,7 @@
     {
       "author": "dima806",
       "id": "dima806/bird_sounds_classification",
-      "downloads": 75,
+      "downloads": 83,
       "likes": 10,
       "pipeline_tag": "audio-classification",
       "lastModified": "2024-10-19T11:00:32.000Z",
@@ -287,7 +277,7 @@
     {
       "author": "wsntxxn",
       "id": "wsntxxn/cnn8rnn-audioset-sed",
-      "downloads": 511,
+      "downloads": 363,
       "likes": 7,
       "pipeline_tag": "audio-classification",
       "lastModified": "2024-12-30T07:06:23.000Z",
@@ -297,13 +287,23 @@
     {
       "author": "firdhokk",
       "id": "firdhokk/speech-emotion-recognition-with-openai-whisper-large-v3",
-      "downloads": 2472,
+      "downloads": 2481,
       "likes": 129,
       "pipeline_tag": "audio-classification",
       "lastModified": "2025-11-01T03:19:07.000Z",
       "numParameters": 637298695,
       "repoType": "model"
+    },
+    {
+      "author": "OpenMuQ",
+      "id": "OpenMuQ/MuQ-MuLan-large",
+      "downloads": 84870,
+      "likes": 33,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2025-08-21T19:00:44.000Z",
+      "numParameters": null,
+      "repoType": "model"
     }
   ],
-  "fetchedAt": "2026-12-22T01:55:08.119Z"
+  "fetchedAt": "2026-12-22T23:59:58.461Z"
 }
