@@ -1,0 +1,309 @@
+{
+  "category": "sentence-similarity",
+  "sort": "trending",
+  "totalItems": 21207,
+  "fetchedItems": 30,
+  "models": [
+    {
+      "author": "sentence-transformers",
+      "id": "sentence-transformers/all-MiniLM-L6-v2",
+      "downloads": 136653868,
+      "likes": 5977,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2026-06-01T06:29:13.000Z",
+      "numParameters": 22713728,
+      "repoType": "model"
+    },
+    {
+      "author": "BILGEM-AI",
+      "id": "BILGEM-AI/Bilge-embedding-1B",
+      "downloads": 5538,
+      "likes": 366,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2026-12-22T22:53:32.000Z",
+      "numParameters": 1268058112,
+      "repoType": "model"
+    },
+    {
+      "author": "BAAI",
+      "id": "BAAI/bge-m3",
+      "downloads": 27868027,
+      "likes": 3715,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2024-07-03T14:50:10.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "intfloat",
+      "id": "intfloat/multilingual-e5-small",
+      "downloads": 10266788,
+      "likes": 455,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2026-04-02T02:16:05.000Z",
+      "numParameters": 117654272,
+      "repoType": "model"
+    },
+    {
+      "author": "google",
+      "id": "google/embeddinggemma-300m",
+      "downloads": 1621638,
+      "likes": 2167,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2025-09-25T15:11:17.000Z",
+      "numParameters": 302863104,
+      "repoType": "model"
+    },
+    {
+      "author": "Linkup-Platform",
+      "id": "Linkup-Platform/linkup-racine-dense",
+      "downloads": 256,
+      "likes": 6,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2026-12-21T11:14:54.000Z",
+      "numParameters": 149015808,
+      "repoType": "model"
+    },
+    {
+      "author": "nomic-ai",
+      "id": "nomic-ai/nomic-embed-text-v1.5",
+      "downloads": 8110783,
+      "likes": 930,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2026-04-07T14:17:02.000Z",
+      "numParameters": 136731648,
+      "repoType": "model"
+    },
+    {
+      "author": "UKPLab",
+      "id": "UKPLab/RDR-8B",
+      "downloads": 415,
+      "likes": 12,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2026-12-16T15:06:07.000Z",
+      "numParameters": 7567295488,
+      "repoType": "model"
+    },
+    {
+      "author": "HrFlowAI",
+      "id": "HrFlowAI/PeopleBERT-0.5B",
+      "downloads": 13,
+      "likes": 5,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2026-12-23T20:10:07.000Z",
+      "numParameters": 567754752,
+      "repoType": "model"
+    },
+    {
+      "author": "Qwen",
+      "id": "Qwen/Qwen3-VL-Embedding-8B",
+      "downloads": 230212,
+      "likes": 508,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2026-04-16T08:55:18.000Z",
+      "numParameters": 8144793840,
+      "repoType": "model"
+    },
+    {
+      "author": "hotchpotch",
+      "id": "hotchpotch/bekko-embedding-v1-a25m",
+      "downloads": 5036,
+      "likes": 43,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2026-08-05T01:30:34.000Z",
+      "numParameters": 123234432,
+      "repoType": "model"
+    },
+    {
+      "author": "Linkup-Platform",
+      "id": "Linkup-Platform/linkup-racine-dense-xs",
+      "downloads": 262,
+      "likes": 3,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2026-12-21T11:14:55.000Z",
+      "numParameters": 16797952,
+      "repoType": "model"
+    },
+    {
+      "author": "sentence-transformers",
+      "id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "downloads": 22751059,
+      "likes": 1409,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2026-01-28T10:02:26.000Z",
+      "numParameters": 117654272,
+      "repoType": "model"
+    },
+    {
+      "author": "sentence-transformers",
+      "id": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+      "downloads": 8767938,
+      "likes": 500,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2025-08-19T10:29:38.000Z",
+      "numParameters": 278044162,
+      "repoType": "model"
+    },
+    {
+      "author": "Snowflake",
+      "id": "Snowflake/snowflake-arctic-embed-m-v2.0",
+      "downloads": 57471,
+      "likes": 115,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2025-04-24T17:37:05.000Z",
+      "numParameters": 305368320,
+      "repoType": "model"
+    },
+    {
+      "author": "nomic-ai",
+      "id": "nomic-ai/nomic-embed-text-v2-moe",
+      "downloads": 467271,
+      "likes": 506,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2025-04-01T13:38:53.000Z",
+      "numParameters": 475292928,
+      "repoType": "model"
+    },
+    {
+      "author": "nvidia",
+      "id": "nvidia/Nemotron-3-Embed-1B-BF16",
+      "downloads": 107068,
+      "likes": 173,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2026-12-09T09:18:33.000Z",
+      "numParameters": 1140918272,
+      "repoType": "model"
+    },
+    {
+      "author": "nvidia",
+      "id": "nvidia/Nemotron-3-Embed-8B-BF16",
+      "downloads": 24144,
+      "likes": 113,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2026-12-09T09:19:52.000Z",
+      "numParameters": 7952683008,
+      "repoType": "model"
+    },
+    {
+      "author": "hyper3labs",
+      "id": "hyper3labs/hyper3-embed-deu",
+      "downloads": 456,
+      "likes": 7,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2026-11-27T14:39:41.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "Linkup-Platform",
+      "id": "Linkup-Platform/linkup-racine-dense-pretrain-xs",
+      "downloads": 45,
+      "likes": 2,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2026-12-21T11:21:58.000Z",
+      "numParameters": 16797952,
+      "repoType": "model"
+    },
+    {
+      "author": "Linkup-Platform",
+      "id": "Linkup-Platform/linkup-racine-dense-pretrain",
+      "downloads": 106,
+      "likes": 2,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2026-12-21T11:21:57.000Z",
+      "numParameters": 149015808,
+      "repoType": "model"
+    },
+    {
+      "author": "hiiamsid",
+      "id": "hiiamsid/sentence_similarity_spanish_es",
+      "downloads": 180084,
+      "likes": 54,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2024-06-20T05:46:33.000Z",
+      "numParameters": 109851392,
+      "repoType": "model"
+    },
+    {
+      "author": "AnnaWegmann",
+      "id": "AnnaWegmann/Style-Embedding",
+      "downloads": 6572,
+      "likes": 29,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2025-10-23T08:53:05.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "intfloat",
+      "id": "intfloat/e5-large",
+      "downloads": 137007,
+      "likes": 85,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2023-08-07T04:59:49.000Z",
+      "numParameters": 335142400,
+      "repoType": "model"
+    },
+    {
+      "author": "l3cube-pune",
+      "id": "l3cube-pune/indic-sentence-similarity-sbert",
+      "downloads": 20847,
+      "likes": 9,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2023-06-11T15:08:45.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "intfloat",
+      "id": "intfloat/e5-large-v2",
+      "downloads": 569086,
+      "likes": 285,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2025-02-17T03:26:51.000Z",
+      "numParameters": 335142400,
+      "repoType": "model"
+    },
+    {
+      "author": "intfloat",
+      "id": "intfloat/multilingual-e5-base",
+      "downloads": 4791034,
+      "likes": 409,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2026-04-02T02:13:31.000Z",
+      "numParameters": 278044162,
+      "repoType": "model"
+    },
+    {
+      "author": "FremyCompany",
+      "id": "FremyCompany/BioLORD-2023",
+      "downloads": 411919,
+      "likes": 59,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2025-01-09T19:25:36.000Z",
+      "numParameters": 109486978,
+      "repoType": "model"
+    },
+    {
+      "author": "nomic-ai",
+      "id": "nomic-ai/nomic-embed-text-v1.5-GGUF",
+      "downloads": 360493,
+      "likes": 147,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2025-04-28T20:14:53.000Z",
+      "numParameters": 136727040,
+      "repoType": "model"
+    },
+    {
+      "author": "dwulff",
+      "id": "dwulff/mpnet-personality",
+      "downloads": 260,
+      "likes": 18,
+      "pipeline_tag": "sentence-similarity",
+      "lastModified": "2026-04-24T13:13:44.000Z",
+      "numParameters": 109486464,
+      "repoType": "model"
+    }
+  ],
+  "fetchedAt": "2026-12-25T23:37:03.304Z"
+}
