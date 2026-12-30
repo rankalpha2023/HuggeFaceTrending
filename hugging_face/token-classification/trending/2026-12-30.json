@@ -1,0 +1,309 @@
+{
+  "category": "token-classification",
+  "sort": "trending",
+  "totalItems": 32509,
+  "fetchedItems": 30,
+  "models": [
+    {
+      "author": "openai",
+      "id": "openai/privacy-filter",
+      "downloads": 131598,
+      "likes": 1869,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2026-04-22T16:50:17.000Z",
+      "numParameters": 1399486865,
+      "repoType": "model"
+    },
+    {
+      "author": "w11wo",
+      "id": "w11wo/indonesian-roberta-base-posp-tagger",
+      "downloads": 3211203,
+      "likes": 36,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2024-02-19T11:03:26.000Z",
+      "numParameters": 124075034,
+      "repoType": "model"
+    },
+    {
+      "author": "Horizon-Labs",
+      "id": "Horizon-Labs/pii-redactor-small",
+      "downloads": 2131,
+      "likes": 8,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2026-11-29T23:17:38.000Z",
+      "numParameters": 140664251,
+      "repoType": "model"
+    },
+    {
+      "author": "sizumita",
+      "id": "sizumita/lexibit-yomi",
+      "downloads": 218,
+      "likes": 5,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2026-12-24T09:02:27.000Z",
+      "numParameters": 2765413,
+      "repoType": "model"
+    },
+    {
+      "author": "leverage-computer",
+      "id": "leverage-computer/lacuna",
+      "downloads": 342,
+      "likes": 4,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2026-12-28T11:24:33.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "nvidia",
+      "id": "nvidia/gliner-PII",
+      "downloads": 15192,
+      "likes": 175,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2025-12-07T21:51:24.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "fastino",
+      "id": "fastino/gliner2-privacy-filter-PII-multi",
+      "downloads": 310738,
+      "likes": 136,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2026-12-08T21:48:52.000Z",
+      "numParameters": 307098645,
+      "repoType": "model"
+    },
+    {
+      "author": "cisco-ai",
+      "id": "cisco-ai/pii-scanner",
+      "downloads": 331,
+      "likes": 2,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2026-12-11T22:23:10.000Z",
+      "numParameters": 140502936,
+      "repoType": "model"
+    },
+    {
+      "author": "skypro1111",
+      "id": "skypro1111/lilstressor-uk",
+      "downloads": 606,
+      "likes": 2,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2026-12-27T19:37:37.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "rakesh5",
+      "id": "rakesh5/aspectiq-ate-distilbert",
+      "downloads": 91,
+      "likes": 3,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2026-12-26T05:37:14.000Z",
+      "numParameters": 66365187,
+      "repoType": "model"
+    },
+    {
+      "author": "emretheus",
+      "id": "emretheus/callmedoe-pii",
+      "downloads": 106,
+      "likes": 2,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2026-12-28T12:33:46.000Z",
+      "numParameters": 140646156,
+      "repoType": "model"
+    },
+    {
+      "author": "dbmdz",
+      "id": "dbmdz/bert-large-cased-finetuned-conll03-english",
+      "downloads": 624241,
+      "likes": 99,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2023-09-06T22:17:56.000Z",
+      "numParameters": 333588489,
+      "repoType": "model"
+    },
+    {
+      "author": "kredor",
+      "id": "kredor/punctuate-all",
+      "downloads": 501352,
+      "likes": 32,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2024-04-26T05:37:58.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "ai4bharat",
+      "id": "ai4bharat/IndicNER",
+      "downloads": 6101,
+      "likes": 44,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2022-12-21T02:45:48.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "microsoft",
+      "id": "microsoft/llmlingua-2-bert-base-multilingual-cased-meetingbank",
+      "downloads": 420531,
+      "likes": 59,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2025-01-08T02:12:02.000Z",
+      "numParameters": 177341186,
+      "repoType": "model"
+    },
+    {
+      "author": "urchade",
+      "id": "urchade/gliner_multi-v2.1",
+      "downloads": 21020,
+      "likes": 176,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2025-12-08T01:16:10.000Z",
+      "numParameters": 288949504,
+      "repoType": "model"
+    },
+    {
+      "author": "urchade",
+      "id": "urchade/gliner_large-v2.1",
+      "downloads": 7293,
+      "likes": 57,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2024-04-10T10:09:30.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "urchade",
+      "id": "urchade/gliner_multi_pii-v1",
+      "downloads": 94015,
+      "likes": 183,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2024-04-20T16:16:50.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "clairedhx",
+      "id": "clairedhx/camenBERT",
+      "downloads": 25,
+      "likes": 1,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2024-04-23T15:19:57.000Z",
+      "numParameters": 110048278,
+      "repoType": "model"
+    },
+    {
+      "author": "NLPclass",
+      "id": "NLPclass/Named-entity-recognition",
+      "downloads": 23,
+      "likes": 1,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2024-07-15T19:48:49.000Z",
+      "numParameters": 122324749,
+      "repoType": "model"
+    },
+    {
+      "author": "Gherman",
+      "id": "Gherman/bert-base-NER-Russian",
+      "downloads": 59885,
+      "likes": 26,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2025-12-16T14:24:12.000Z",
+      "numParameters": 177288994,
+      "repoType": "model"
+    },
+    {
+      "author": "xmarva",
+      "id": "xmarva/bert-ner-en",
+      "downloads": 0,
+      "likes": 1,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2026-12-28T04:39:20.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "knowledgator",
+      "id": "knowledgator/gliner-decoder-small-v1.0",
+      "downloads": 50,
+      "likes": 5,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2025-08-16T09:31:25.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "Famezz",
+      "id": "Famezz/xlmr-sentence-splitter",
+      "downloads": 0,
+      "likes": 2,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2026-04-07T14:46:31.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "sharkdodo",
+      "id": "sharkdodo/Indic-Bert-NER-Model",
+      "downloads": 67,
+      "likes": 1,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2026-04-24T09:23:07.000Z",
+      "numParameters": 32896825,
+      "repoType": "model"
+    },
+    {
+      "author": "lucianfialho",
+      "id": "lucianfialho/privacy-filter-br",
+      "downloads": 205,
+      "likes": 4,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2026-06-03T02:37:34.000Z",
+      "numParameters": 108400985,
+      "repoType": "model"
+    },
+    {
+      "author": "nationaldesignstudio",
+      "id": "nationaldesignstudio/rampart",
+      "downloads": 23848,
+      "likes": 192,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2026-06-30T19:45:17.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "desert-ant-labs",
+      "id": "desert-ant-labs/redact",
+      "downloads": 9480,
+      "likes": 30,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2026-12-23T14:00:22.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "divergentlabs",
+      "id": "divergentlabs/masker-mini",
+      "downloads": 335,
+      "likes": 4,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2026-10-02T15:21:02.000Z",
+      "numParameters": 35399857,
+      "repoType": "model"
+    },
+    {
+      "author": "irotem98",
+      "id": "irotem98/fast-code-pruner",
+      "downloads": 26,
+      "likes": 1,
+      "pipeline_tag": "token-classification",
+      "lastModified": "2026-08-11T08:40:56.000Z",
+      "numParameters": 412492038,
+      "repoType": "model"
+    }
+  ],
+  "fetchedAt": "2026-12-30T00:59:58.546Z"
+}
