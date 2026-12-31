@@ -1,0 +1,309 @@
+{
+  "category": "audio-classification",
+  "sort": "trending",
+  "totalItems": 5991,
+  "fetchedItems": 30,
+  "models": [
+    {
+      "author": "isocue",
+      "id": "isocue/isocue-turn-adapt",
+      "downloads": 0,
+      "likes": 6,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-28T14:51:35.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "FunAudioLLM",
+      "id": "FunAudioLLM/Qwen-Audio-3.1-Jev",
+      "downloads": 2527,
+      "likes": 142,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-27T04:29:10.000Z",
+      "numParameters": 34836275915,
+      "repoType": "model"
+    },
+    {
+      "author": "laion",
+      "id": "laion/clap-htsat-fused",
+      "downloads": 6566653,
+      "likes": 144,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-01-12T00:41:49.000Z",
+      "numParameters": 153558316,
+      "repoType": "model"
+    },
+    {
+      "author": "SilenceKatharos",
+      "id": "SilenceKatharos/pianohear",
+      "downloads": 57,
+      "likes": 5,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-27T16:46:36.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "handy-computer",
+      "id": "handy-computer/silero-vad-v6.2-gguf",
+      "downloads": 450987,
+      "likes": 4,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-10-16T08:29:50.000Z",
+      "numParameters": 309633,
+      "repoType": "model"
+    },
+    {
+      "author": "FunAudioLLM",
+      "id": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
+      "downloads": 5307,
+      "likes": 44,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-29T09:28:05.000Z",
+      "numParameters": 926918027,
+      "repoType": "model"
+    },
+    {
+      "author": "NoonChee-AI",
+      "id": "NoonChee-AI/Ullim-korean-speech-emotion-4class",
+      "downloads": 4,
+      "likes": 2,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-30T07:17:25.000Z",
+      "numParameters": 642540837,
+      "repoType": "model"
+    },
+    {
+      "author": "superwhisper",
+      "id": "superwhisper/s2-bonk",
+      "downloads": 30,
+      "likes": 17,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-17T21:56:31.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "protodotdesign",
+      "id": "protodotdesign/d1-Omni-2B-Turn-Detection",
+      "downloads": 2,
+      "likes": 2,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-27T00:58:06.000Z",
+      "numParameters": 1844079680,
+      "repoType": "model"
+    },
+    {
+      "author": "Luhveres",
+      "id": "Luhveres/filled-pause-w2v-bert-mlx-8bit",
+      "downloads": 0,
+      "likes": 14,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-28T22:56:09.000Z",
+      "numParameters": 164471618,
+      "repoType": "model"
+    },
+    {
+      "author": "audeering",
+      "id": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+      "downloads": 264866,
+      "likes": 179,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2024-09-19T08:07:19.000Z",
+      "numParameters": 165336707,
+      "repoType": "model"
+    },
+    {
+      "author": "MIT",
+      "id": "MIT/ast-finetuned-audioset-10-10-0.4593",
+      "downloads": 1979508,
+      "likes": 389,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2023-09-06T14:49:15.000Z",
+      "numParameters": 86594063,
+      "repoType": "model"
+    },
+    {
+      "author": "lijialudew",
+      "id": "lijialudew/wav2vec_children_ASR",
+      "downloads": 0,
+      "likes": 13,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2024-07-22T02:38:56.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "mispeech",
+      "id": "mispeech/ced-mini",
+      "downloads": 3189,
+      "likes": 6,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-03-30T12:31:07.000Z",
+      "numParameters": 9696783,
+      "repoType": "model"
+    },
+    {
+      "author": "Gustking",
+      "id": "Gustking/wav2vec2-large-xlsr-deepfake-audio-classification",
+      "downloads": 9957,
+      "likes": 8,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2024-05-15T22:35:35.000Z",
+      "numParameters": 315701634,
+      "repoType": "model"
+    },
+    {
+      "author": "MattyB95",
+      "id": "MattyB95/AST-ASVspoof5-Synthetic-Voice-Detection",
+      "downloads": 650,
+      "likes": 5,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2024-07-21T02:15:30.000Z",
+      "numParameters": 86190338,
+      "repoType": "model"
+    },
+    {
+      "author": "classla",
+      "id": "classla/wav2vecbert2-filledPause",
+      "downloads": 2150,
+      "likes": 2,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2025-10-17T08:04:24.000Z",
+      "numParameters": 580495170,
+      "repoType": "model"
+    },
+    {
+      "author": "AI-Music-Detection",
+      "id": "AI-Music-Detection/ai_music_detection_large_60s",
+      "downloads": 908,
+      "likes": 10,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2024-12-14T22:55:53.000Z",
+      "numParameters": 90779906,
+      "repoType": "model"
+    },
+    {
+      "author": "OpenMuQ",
+      "id": "OpenMuQ/MuQ-large-msd-iter",
+      "downloads": 183331,
+      "likes": 29,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2025-08-15T10:45:28.000Z",
+      "numParameters": 333440416,
+      "repoType": "model"
+    },
+    {
+      "author": "thegauravgiri",
+      "id": "thegauravgiri/distilhubert-finetuned-gtzan",
+      "downloads": 28,
+      "likes": 2,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2025-10-13T15:35:47.000Z",
+      "numParameters": 23691402,
+      "repoType": "model"
+    },
+    {
+      "author": "marianbasti",
+      "id": "marianbasti/audio-language-classification",
+      "downloads": 0,
+      "likes": 2,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2025-10-21T21:18:34.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "garystafford",
+      "id": "garystafford/wav2vec2-deepfake-voice-detector",
+      "downloads": 6183,
+      "likes": 7,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2025-12-28T17:14:50.000Z",
+      "numParameters": 315701634,
+      "repoType": "model"
+    },
+    {
+      "author": "muhammadsuleman1533",
+      "id": "muhammadsuleman1533/urdu-ser-model-v3",
+      "downloads": 123,
+      "likes": 1,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-04-26T10:15:22.000Z",
+      "numParameters": 315702919,
+      "repoType": "model"
+    },
+    {
+      "author": "lab260",
+      "id": "lab260/redimnet2-plus",
+      "downloads": 484,
+      "likes": 8,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-09T11:26:24.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "SpeechAntiSpoofingBenchmarks",
+      "id": "SpeechAntiSpoofingBenchmarks/DF_Arena_1B_V_1",
+      "downloads": 314,
+      "likes": 2,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-19T09:23:06.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "audarai",
+      "id": "audarai/Audar-Diarization-V1",
+      "downloads": 0,
+      "likes": 8,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-07-15T09:24:15.000Z",
+      "numParameters": 117746976,
+      "repoType": "model"
+    },
+    {
+      "author": "maxdj",
+      "id": "maxdj/lossprint",
+      "downloads": 0,
+      "likes": 1,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-09-03T22:58:01.000Z",
+      "numParameters": 1428841,
+      "repoType": "model"
+    },
+    {
+      "author": "GoutSIDE",
+      "id": "GoutSIDE/E2E-SD",
+      "downloads": 79,
+      "likes": 1,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-01T08:12:57.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "kimitonatsu",
+      "id": "kimitonatsu/pronunciada",
+      "downloads": 0,
+      "likes": 5,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-30T23:21:48.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "codebucketsolutions",
+      "id": "codebucketsolutions/larger-clap-general-onnx",
+      "downloads": 0,
+      "likes": 1,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-11-21T20:27:52.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    }
+  ],
+  "fetchedAt": "2026-12-31T00:42:32.310Z"
+}
