@@ -1,0 +1,309 @@
+{
+  "category": "image-classification",
+  "sort": "trending",
+  "totalItems": 32557,
+  "fetchedItems": 30,
+  "models": [
+    {
+      "author": "google",
+      "id": "google/vit-base-patch16-224",
+      "downloads": 2489328,
+      "likes": 1059,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2023-09-05T15:27:12.000Z",
+      "numParameters": 86567656,
+      "repoType": "model"
+    },
+    {
+      "author": "timm",
+      "id": "timm/efficientnetv2_rw_s.ra2_in1k",
+      "downloads": 2050759,
+      "likes": 25,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2025-01-21T18:17:29.000Z",
+      "numParameters": 24102144,
+      "repoType": "model"
+    },
+    {
+      "author": "pixai-labs",
+      "id": "pixai-labs/pixai-tagger-v1.0",
+      "downloads": 9254,
+      "likes": 232,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2026-09-22T05:35:47.000Z",
+      "numParameters": 486346909,
+      "repoType": "model"
+    },
+    {
+      "author": "abacusai",
+      "id": "abacusai/Smaug-AI-Image-Detector",
+      "downloads": 8089,
+      "likes": 26,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2026-10-21T06:54:14.000Z",
+      "numParameters": 438760472,
+      "repoType": "model"
+    },
+    {
+      "author": "timm",
+      "id": "timm/tf_efficientnetv2_s.in21k_ft_in1k",
+      "downloads": 11559150,
+      "likes": 23,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2025-01-21T18:20:45.000Z",
+      "numParameters": 21612360,
+      "repoType": "model"
+    },
+    {
+      "author": "facebook",
+      "id": "facebook/convnext-tiny-224",
+      "downloads": 25182,
+      "likes": 31,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2023-06-13T19:40:31.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "facebook",
+      "id": "facebook/deit-base-patch16-224",
+      "downloads": 4170,
+      "likes": 17,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2022-07-13T11:40:44.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "julien-c",
+      "id": "julien-c/hotdog-not-hotdog",
+      "downloads": 550,
+      "likes": 41,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2022-09-05T21:30:21.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "gianlab",
+      "id": "gianlab/swin-tiny-patch4-window7-224-finetuned-plantdisease",
+      "downloads": 135,
+      "likes": 9,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2023-10-18T11:47:14.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "trpakov",
+      "id": "trpakov/vit-face-expression",
+      "downloads": 33371,
+      "likes": 95,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2025-02-20T13:24:56.000Z",
+      "numParameters": 85804039,
+      "repoType": "model"
+    },
+    {
+      "author": "google",
+      "id": "google/efficientnet-b4",
+      "downloads": 2199,
+      "likes": 4,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2023-02-17T10:06:45.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "timm",
+      "id": "timm/mobilevit_s.cvnets_in1k",
+      "downloads": 65511,
+      "likes": 9,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2025-01-21T18:14:29.000Z",
+      "numParameters": 5590888,
+      "repoType": "model"
+    },
+    {
+      "author": "fancyfeast",
+      "id": "fancyfeast/joytag",
+      "downloads": 1165,
+      "likes": 131,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2024-03-09T04:09:40.000Z",
+      "numParameters": 91498430,
+      "repoType": "model"
+    },
+    {
+      "author": "Anwarkh1",
+      "id": "Anwarkh1/Skin_Cancer-Image_Classification",
+      "downloads": 1931,
+      "likes": 46,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2024-03-19T10:58:56.000Z",
+      "numParameters": 85804039,
+      "repoType": "model"
+    },
+    {
+      "author": "husseinelsaadi",
+      "id": "husseinelsaadi/aidetect-vit-b16",
+      "downloads": 65,
+      "likes": 3,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2026-12-31T19:06:22.000Z",
+      "numParameters": 85801729,
+      "repoType": "model"
+    },
+    {
+      "author": "Le-Labs",
+      "id": "Le-Labs/HotDogNotHotDog-Large",
+      "downloads": 116,
+      "likes": 7,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2026-12-19T10:15:54.000Z",
+      "numParameters": 428226753,
+      "repoType": "model"
+    },
+    {
+      "author": "LibreYOLO",
+      "id": "LibreYOLO/LibreYOLO26n-cls",
+      "downloads": 132,
+      "likes": 2,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2026-12-28T19:37:16.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "s-gehring",
+      "id": "s-gehring/openfake-swinv2b",
+      "downloads": 0,
+      "likes": 2,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2026-12-30T08:35:19.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "ngocchau-ai",
+      "id": "ngocchau-ai/BoiCa-v2-npu",
+      "downloads": 0,
+      "likes": 2,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2026-12-28T11:41:56.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "mikoel",
+      "id": "mikoel/pengenalan-huruf-angka",
+      "downloads": 0,
+      "likes": 2,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2026-12-28T13:12:34.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "EchoForgeEF",
+      "id": "EchoForgeEF/Glaux-v1",
+      "downloads": 14,
+      "likes": 2,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2026-12-28T23:41:54.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "lecuong25",
+      "id": "lecuong25/CheXNet-Hybrid-CXR",
+      "downloads": 0,
+      "likes": 2,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2026-12-29T06:21:06.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "PrivateSchool",
+      "id": "PrivateSchool/campus-photo-scorer-siglip2",
+      "downloads": 0,
+      "likes": 2,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2026-12-30T03:22:18.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "yihong1120",
+      "id": "yihong1120/Construction-Hazard-Classification",
+      "downloads": 616,
+      "likes": 2,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2026-12-30T11:05:40.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "iky1e",
+      "id": "iky1e/LibreYOLO26n-cls",
+      "downloads": 6,
+      "likes": 2,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2026-12-30T15:13:39.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "Br1LDu",
+      "id": "Br1LDu/ricevl-r6-gguf-20261230-152717-2cead2",
+      "downloads": 0,
+      "likes": 2,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2026-12-31T06:52:05.000Z",
+      "numParameters": 8190735360,
+      "repoType": "model"
+    },
+    {
+      "author": "Yehuda-Rubin",
+      "id": "Yehuda-Rubin/OpenAerial-Scene-B",
+      "downloads": 4,
+      "likes": 2,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2026-12-30T16:49:11.000Z",
+      "numParameters": 86643497,
+      "repoType": "model"
+    },
+    {
+      "author": "Ab0",
+      "id": "Ab0/foo-model",
+      "downloads": 0,
+      "likes": 3,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2022-12-06T20:49:08.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "Aftabhussain",
+      "id": "Aftabhussain/Tomato_Leaf_Classifier",
+      "downloads": 114,
+      "likes": 4,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2021-09-13T04:14:44.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "AkshatSurolia",
+      "id": "AkshatSurolia/BEiT-FaceMask-Finetuned",
+      "downloads": 49,
+      "likes": 2,
+      "pipeline_tag": "image-classification",
+      "lastModified": "2022-02-18T13:40:53.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    }
+  ],
+  "fetchedAt": "2027-01-01T01:00:10.725Z"
+}

@@ -1,0 +1,309 @@
+{
+  "category": "audio-classification",
+  "sort": "trending",
+  "totalItems": 5999,
+  "fetchedItems": 30,
+  "models": [
+    {
+      "author": "laion",
+      "id": "laion/clap-htsat-fused",
+      "downloads": 6277118,
+      "likes": 147,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-01-12T00:41:49.000Z",
+      "numParameters": 153558316,
+      "repoType": "model"
+    },
+    {
+      "author": "isocue",
+      "id": "isocue/isocue-turn-adapt",
+      "downloads": 0,
+      "likes": 7,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-28T14:51:35.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "FunAudioLLM",
+      "id": "FunAudioLLM/Qwen-Audio-3.1-Jev",
+      "downloads": 2364,
+      "likes": 142,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-27T04:29:10.000Z",
+      "numParameters": 34836275915,
+      "repoType": "model"
+    },
+    {
+      "author": "SilenceKatharos",
+      "id": "SilenceKatharos/pianohear",
+      "downloads": 66,
+      "likes": 6,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-27T16:46:36.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "handy-computer",
+      "id": "handy-computer/silero-vad-v6.2-gguf",
+      "downloads": 460277,
+      "likes": 5,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-10-16T08:29:50.000Z",
+      "numParameters": 309633,
+      "repoType": "model"
+    },
+    {
+      "author": "neilonix88",
+      "id": "neilonix88/DuplexTurn",
+      "downloads": 0,
+      "likes": 3,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-22T20:55:12.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "Luhveres",
+      "id": "Luhveres/filled-pause-w2v-bert-mlx-8bit",
+      "downloads": 0,
+      "likes": 15,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-28T22:56:09.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "isocue",
+      "id": "isocue/isocue-voice-rcs",
+      "downloads": 0,
+      "likes": 3,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-30T14:44:25.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "audeering",
+      "id": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+      "downloads": 260006,
+      "likes": 180,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2024-09-19T08:07:19.000Z",
+      "numParameters": 165336707,
+      "repoType": "model"
+    },
+    {
+      "author": "MIT",
+      "id": "MIT/ast-finetuned-audioset-10-10-0.4593",
+      "downloads": 1990200,
+      "likes": 390,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2023-09-06T14:49:15.000Z",
+      "numParameters": 86594063,
+      "repoType": "model"
+    },
+    {
+      "author": "OpenMuQ",
+      "id": "OpenMuQ/MuQ-large-msd-iter",
+      "downloads": 188809,
+      "likes": 30,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2025-08-15T10:45:28.000Z",
+      "numParameters": 333440416,
+      "repoType": "model"
+    },
+    {
+      "author": "FunAudioLLM",
+      "id": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
+      "downloads": 5098,
+      "likes": 44,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-29T09:28:05.000Z",
+      "numParameters": 926918027,
+      "repoType": "model"
+    },
+    {
+      "author": "RogerioFreitas",
+      "id": "RogerioFreitas/redimnet2-b0-distill-ptbr-onnx",
+      "downloads": 0,
+      "likes": 3,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-12T14:31:48.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "NoonChee-AI",
+      "id": "NoonChee-AI/Ullim-korean-speech-emotion-4class",
+      "downloads": 23,
+      "likes": 2,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-30T07:17:25.000Z",
+      "numParameters": 642540837,
+      "repoType": "model"
+    },
+    {
+      "author": "superwhisper",
+      "id": "superwhisper/s2-bonk",
+      "downloads": 31,
+      "likes": 17,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-17T21:56:31.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "protodotdesign",
+      "id": "protodotdesign/d1-Omni-2B-Turn-Detection",
+      "downloads": 3,
+      "likes": 2,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-27T00:58:06.000Z",
+      "numParameters": 1844079680,
+      "repoType": "model"
+    },
+    {
+      "author": "laion",
+      "id": "laion/humaneness-music-ears",
+      "downloads": 0,
+      "likes": 2,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-28T20:12:20.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "SaiMaruthi",
+      "id": "SaiMaruthi/distilhubert-finetuned-gtzan",
+      "downloads": 72,
+      "likes": 2,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-28T15:15:50.000Z",
+      "numParameters": 23691402,
+      "repoType": "model"
+    },
+    {
+      "author": "ShUnYA200",
+      "id": "ShUnYA200/ShunyaWake-v1",
+      "downloads": 0,
+      "likes": 2,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2026-12-30T17:31:59.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "AkshaySg",
+      "id": "AkshaySg/langid",
+      "downloads": 23,
+      "likes": 9,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2021-11-04T12:38:18.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "Bagus",
+      "id": "Bagus/wav2vec2-xlsr-greek-speech-emotion-recognition",
+      "downloads": 48,
+      "likes": 3,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2021-10-20T05:38:41.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "Bagus",
+      "id": "Bagus/wav2vec2-xlsr-japanese-speech-emotion-recognition",
+      "downloads": 397,
+      "likes": 6,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2023-10-19T01:31:17.000Z",
+      "numParameters": 316492420,
+      "repoType": "model"
+    },
+    {
+      "author": "NhatPham",
+      "id": "NhatPham/wav2vec2-base-finetuned-ks",
+      "downloads": 25,
+      "likes": 1,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2021-11-01T04:32:59.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "Rajaram1996",
+      "id": "Rajaram1996/Hubert_emotion",
+      "downloads": 114,
+      "likes": 34,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2022-11-19T20:10:41.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "TalTechNLP",
+      "id": "TalTechNLP/voxlingua107-epaca-tdnn-ce",
+      "downloads": 28,
+      "likes": 4,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2021-11-04T13:37:25.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "TalTechNLP",
+      "id": "TalTechNLP/voxlingua107-epaca-tdnn",
+      "downloads": 561,
+      "likes": 34,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2024-11-27T20:06:00.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "abdelhalim",
+      "id": "abdelhalim/Shower_Sound_Recognition",
+      "downloads": 31,
+      "likes": 5,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2022-03-03T22:09:48.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "addy88",
+      "id": "addy88/wav2vec2-base-finetuned-ks",
+      "downloads": 25,
+      "likes": 1,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2021-12-12T03:41:52.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "anantoj",
+      "id": "anantoj/wav2vec2-adult-child-cls",
+      "downloads": 31,
+      "likes": 4,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2022-02-23T14:29:03.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "anantoj",
+      "id": "anantoj/wav2vec2-large-xlsr-53-adult-child-cls",
+      "downloads": 32,
+      "likes": 3,
+      "pipeline_tag": "audio-classification",
+      "lastModified": "2022-02-24T15:59:19.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    }
+  ],
+  "fetchedAt": "2027-01-01T00:59:55.100Z"
+}
