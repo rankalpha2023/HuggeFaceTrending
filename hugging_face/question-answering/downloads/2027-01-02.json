@@ -1,0 +1,309 @@
+{
+  "category": "question-answering",
+  "sort": "downloads",
+  "totalItems": 14492,
+  "fetchedItems": 30,
+  "models": [
+    {
+      "author": "deepset",
+      "id": "deepset/roberta-base-squad2",
+      "downloads": 201865,
+      "likes": 967,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2024-09-24T15:48:47.000Z",
+      "numParameters": 124057092,
+      "repoType": "model"
+    },
+    {
+      "author": "deepset",
+      "id": "deepset/bert-large-uncased-whole-word-masking-squad2",
+      "downloads": 185652,
+      "likes": 32,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2024-09-24T15:54:10.000Z",
+      "numParameters": 335143938,
+      "repoType": "model"
+    },
+    {
+      "author": "monologg",
+      "id": "monologg/koelectra-small-v2-distilled-korquad-384",
+      "downloads": 160958,
+      "likes": 8,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2023-06-12T12:30:35.000Z",
+      "numParameters": 13698306,
+      "repoType": "model"
+    },
+    {
+      "author": "distilbert",
+      "id": "distilbert/distilbert-base-cased-distilled-squad",
+      "downloads": 94116,
+      "likes": 283,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2024-05-06T13:46:31.000Z",
+      "numParameters": 65192450,
+      "repoType": "model"
+    },
+    {
+      "author": "monologg",
+      "id": "monologg/koelectra-base-v3-finetuned-korquad",
+      "downloads": 82436,
+      "likes": 8,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2023-06-12T12:29:43.000Z",
+      "numParameters": 112332802,
+      "repoType": "model"
+    },
+    {
+      "author": "deepset",
+      "id": "deepset/xlm-roberta-base-squad2",
+      "downloads": 68810,
+      "likes": 27,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2024-09-26T09:33:03.000Z",
+      "numParameters": 277455108,
+      "repoType": "model"
+    },
+    {
+      "author": "google-bert",
+      "id": "google-bert/bert-large-cased-whole-word-masking-finetuned-squad",
+      "downloads": 51176,
+      "likes": 4,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2024-02-19T11:06:38.000Z",
+      "numParameters": 333581314,
+      "repoType": "model"
+    },
+    {
+      "author": "philschmid",
+      "id": "philschmid/distilbert-onnx",
+      "downloads": 40511,
+      "likes": 4,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2022-02-16T14:51:05.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "deepset",
+      "id": "deepset/bert-base-cased-squad2",
+      "downloads": 30428,
+      "likes": 22,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2024-09-24T15:42:28.000Z",
+      "numParameters": 108311810,
+      "repoType": "model"
+    },
+    {
+      "author": "deepset",
+      "id": "deepset/tinyroberta-squad2",
+      "downloads": 22762,
+      "likes": 116,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2024-09-26T09:12:41.000Z",
+      "numParameters": 81529860,
+      "repoType": "model"
+    },
+    {
+      "author": "timpal0l",
+      "id": "timpal0l/mdeberta-v3-base-squad2",
+      "downloads": 20312,
+      "likes": 262,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2024-11-26T17:14:50.000Z",
+      "numParameters": 278220802,
+      "repoType": "model"
+    },
+    {
+      "author": "sshleifer",
+      "id": "sshleifer/tiny-distilbert-base-cased-distilled-squad",
+      "downloads": 20255,
+      "likes": 2,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2020-05-14T16:54:23.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "distilbert",
+      "id": "distilbert/distilbert-base-uncased-distilled-squad",
+      "downloads": 20254,
+      "likes": 125,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2024-05-06T13:46:39.000Z",
+      "numParameters": 66364418,
+      "repoType": "model"
+    },
+    {
+      "author": "google-bert",
+      "id": "google-bert/bert-large-uncased-whole-word-masking-finetuned-squad",
+      "downloads": 14136,
+      "likes": 193,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2024-02-19T11:08:45.000Z",
+      "numParameters": 335143938,
+      "repoType": "model"
+    },
+    {
+      "author": "csarron",
+      "id": "csarron/mobilebert-uncased-squad-v2",
+      "downloads": 11784,
+      "likes": 9,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2023-07-18T16:52:20.000Z",
+      "numParameters": 24582914,
+      "repoType": "model"
+    },
+    {
+      "author": "deepset",
+      "id": "deepset/minilm-uncased-squad2",
+      "downloads": 9913,
+      "likes": 49,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2024-09-26T07:59:54.000Z",
+      "numParameters": 33360770,
+      "repoType": "model"
+    },
+    {
+      "author": "deepset",
+      "id": "deepset/xlm-roberta-large-squad2",
+      "downloads": 9398,
+      "likes": 58,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2024-09-26T10:53:55.000Z",
+      "numParameters": 559892482,
+      "repoType": "model"
+    },
+    {
+      "author": "dmis-lab",
+      "id": "dmis-lab/biobert-large-cased-v1.1-squad",
+      "downloads": 8410,
+      "likes": 22,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2023-01-04T12:14:48.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "deepset",
+      "id": "deepset/roberta-base-squad2-distilled",
+      "downloads": 8177,
+      "likes": 16,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2024-09-26T08:04:05.000Z",
+      "numParameters": 124057092,
+      "repoType": "model"
+    },
+    {
+      "author": "deepset",
+      "id": "deepset/bert-medium-squad2-distilled",
+      "downloads": 7963,
+      "likes": 5,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2024-09-24T15:56:50.000Z",
+      "numParameters": 41112066,
+      "repoType": "model"
+    },
+    {
+      "author": "csarron",
+      "id": "csarron/bert-base-uncased-squad-v1",
+      "downloads": 5346,
+      "likes": 15,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2023-04-05T17:54:11.000Z",
+      "numParameters": 109483778,
+      "repoType": "model"
+    },
+    {
+      "author": "mradermacher",
+      "id": "mradermacher/LlamaForecaster-8B-GGUF",
+      "downloads": 5308,
+      "likes": 1,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2026-01-10T17:12:26.000Z",
+      "numParameters": 8030261312,
+      "repoType": "model"
+    },
+    {
+      "author": "mrm8488",
+      "id": "mrm8488/bert-tiny-finetuned-squadv2",
+      "downloads": 4892,
+      "likes": 4,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2023-03-24T09:46:52.000Z",
+      "numParameters": 4386178,
+      "repoType": "model"
+    },
+    {
+      "author": "deepset",
+      "id": "deepset/deberta-v3-large-squad2",
+      "downloads": 4802,
+      "likes": 53,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2024-09-24T16:02:07.000Z",
+      "numParameters": 434014722,
+      "repoType": "model"
+    },
+    {
+      "author": "Xenova",
+      "id": "Xenova/distilbert-base-cased-distilled-squad",
+      "downloads": 4739,
+      "likes": 7,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2025-07-11T15:54:28.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "mradermacher",
+      "id": "mradermacher/BioMistral-7B-CPT-SFT-GGUF",
+      "downloads": 4436,
+      "likes": 0,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2026-01-06T02:18:00.000Z",
+      "numParameters": 7241740288,
+      "repoType": "model"
+    },
+    {
+      "author": "Rakib",
+      "id": "Rakib/roberta-base-on-cuad",
+      "downloads": 4429,
+      "likes": 11,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2023-01-18T12:18:53.000Z",
+      "numParameters": null,
+      "repoType": "model"
+    },
+    {
+      "author": "mradermacher",
+      "id": "mradermacher/Lyra-Uz-GGUF",
+      "downloads": 4099,
+      "likes": 0,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2026-11-01T21:47:51.000Z",
+      "numParameters": 7248023552,
+      "repoType": "model"
+    },
+    {
+      "author": "mradermacher",
+      "id": "mradermacher/gemma-4-12b-it-Doktor-QAT-GGUF",
+      "downloads": 4063,
+      "likes": 0,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2026-12-03T11:20:06.000Z",
+      "numParameters": 11907350576,
+      "repoType": "model"
+    },
+    {
+      "author": "mradermacher",
+      "id": "mradermacher/CIPO-Qwen3.5-4B-GGUF",
+      "downloads": 4026,
+      "likes": 1,
+      "pipeline_tag": "question-answering",
+      "lastModified": "2026-12-09T13:12:16.000Z",
+      "numParameters": 4205751296,
+      "repoType": "model"
+    }
+  ],
+  "fetchedAt": "2027-01-02T00:58:10.486Z"
+}
